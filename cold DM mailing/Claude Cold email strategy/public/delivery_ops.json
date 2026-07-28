@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-28T17:01:57.671676+05:30",
+  "generated_at": "2026-07-28T18:03:15.309977+05:30",
   "immediate": {
     "attempted": 391,
     "delivered_no_bounce": 180,
@@ -23,7 +23,7 @@
     "recovery_report": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\undelivered_and_alternative_recovery.md"
   },
   "followup24h": {
-    "generated_at": "2026-07-28T17:01:57.671676+05:30",
+    "generated_at": "2026-07-28T18:03:15.309977+05:30",
     "minimum_wait_hours": 24,
     "status_counts": {
       "SUPPRESSED_FOLLOWUP_ALREADY_SENT": 66,
