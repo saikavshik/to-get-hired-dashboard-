@@ -1,0 +1,10 @@
+node_modules
+.git
+dist
+public/workspace
+public/cold-email
+cold DM mailing/Claude Cold email strategy/node_modules
+**/followup_bodies/**
+**/_cv_*.txt
+**/chrome-profile/**
+**/.next/**

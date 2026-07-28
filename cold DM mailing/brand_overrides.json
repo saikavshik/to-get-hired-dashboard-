@@ -1,0 +1,27 @@
+{
+  "durgaprasada@proarch.com": {
+    "legacy_company": "Enhops",
+    "current_company": "ProArch",
+    "reason": "The recipient domain and verified homepage are ProArch; outreach should use the current brand."
+  },
+  "rahul.bansode@digitalf5.com": {
+    "legacy_company": "Digital Refresh Networks",
+    "current_company": "DigitalF5",
+    "reason": "The recipient domain and verified homepage are DigitalF5; outreach should use the current brand."
+  },
+  "jinu@m2comsys.com": {
+    "legacy_company": "M Squared Software and Services",
+    "current_company": "M2ComSys",
+    "reason": "The current verified website consistently uses the M2ComSys brand."
+  },
+  "neeraj@fourkites.com": {
+    "legacy_company": "FourKites,",
+    "current_company": "FourKites",
+    "reason": "Removed the legacy punctuation artifact and retained the current official FourKites brand."
+  },
+  "monica@pingasolutions.com": {
+    "legacy_company": "Pinga Solution",
+    "current_company": "Pinga Solutions",
+    "reason": "The current company domain and product site use Pinga Solutions and PingaCRM."
+  }
+}

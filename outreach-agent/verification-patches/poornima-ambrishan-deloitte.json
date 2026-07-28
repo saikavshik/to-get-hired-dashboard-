@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Talent Acquisition Lead at Deloitte",
+  "profileLocation": "Mumbai, Maharashtra, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she is a Talent Acquisition Lead at Deloitte.",
+    "She is based in Mumbai and is a current India recruiting lead.",
+    "Deloitte currently lists a Bengaluru Change Management Analyst role requiring 0–3 years of experience."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_DELOITTE_INDIA_TA_LEAD_CONFIRMED",
+    "note": "Useful India recruiting route; ownership of the Bengaluru role is not assumed."
+  },
+  "roleVerification": {
+    "title": "T&T | Analyst | Change Management | Bengaluru | Organizational Transformation",
+    "result": "LIVE_CONFIRMED_ZERO_TO_THREE_YEARS",
+    "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T%26T-HC-OCM-Analyst-Change-Management-Bengaluru-Organizational-Transformation/56642444/",
+    "jobId": "104994",
+    "note": "Official Deloitte South Asia Careers lists the Bengaluru Analyst role, dated July 7, 2026, with 0–3 years of experience and an active Apply now link.",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "liveRole": "Deloitte T&T Analyst, Change Management — Bengaluru — requisition 104994 — 0–3 years",
+  "connectionNote": "Hi Poornima — your Deloitte TA leadership and the live Bengaluru Change Management Analyst role caught my eye. I’m a 2026 AI/ML grad and founder. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Poornima — your Deloitte TA leadership and the live Bengaluru Change Management Analyst role stood out. I’m a 2026 AI/ML grad and founder; I used research, analytics and stakeholder work to build a ₹2.75Cr pipeline from ₹40K. The role accepts 0–3 years (ID 104994). If it’s outside your scope, could you route me to the right recruiter?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Poornima: I can share a one-page case mapping research, stakeholder communication and a 54% CPL reduction to requisition 104994. If you do not own this role, who is the best Deloitte Bengaluru recruiter to contact?",
+  "followUpDmEdited": true,
+  "priorityScore": 88,
+  "priorityReason": "current Deloitte India TA lead; live Bengaluru 0–3 year analyst role; secondary routing contact"
+}

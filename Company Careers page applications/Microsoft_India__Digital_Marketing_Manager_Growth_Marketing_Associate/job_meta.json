@@ -1,0 +1,53 @@
+{
+  "id": 24,
+  "company": "Microsoft India",
+  "role": "Digital Marketing Manager / Growth Marketing Associate",
+  "url": "https://careers.microsoft.com/v2/global/en/search.html?q=digital+marketing+bangalore",
+  "resolved_posting_url": "https://careers.microsoft.com/v2/global/en/search.html?q=digital+marketing+bangalore",
+  "resolved_title": "Digital Marketing Manager / Growth Marketing Associate",
+  "match_score": 0.0,
+  "platform": "generic",
+  "scrape_status": "partial",
+  "scraped_at": "2026-06-14T06:07:16Z",
+  "location": "Bangalore, India (Hybrid)",
+  "salary": "18-30 LPA",
+  "job_type": "Growth Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (18-30 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Microsoft Bangalore hires for Azure, Dynamics, LinkedIn Ads, and Microsoft Advertising marketing roles. Your SaaS marketing (LogicLaunch) + AI/ML background fits Azure SMB marketing. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:47.365778+00:00",
+  "job_id": 24,
+  "source": "career_page"
+}

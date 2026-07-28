@@ -1,0 +1,3 @@
+[2026-06-14T05:59:49Z] start id=2 platform=generic url=https://www.shopify.com/careers/search?q=growth+marketing
+[2026-06-14T05:59:57Z] listing links found: 113
+[2026-06-14T05:59:57Z] best match score=8.0 url=https://www.shopify.com/careers/lead-financial-analyst-ai-infrastructure_622368b1-217f-4cce-a2d4-117d74ffe339?q=growth+marketing

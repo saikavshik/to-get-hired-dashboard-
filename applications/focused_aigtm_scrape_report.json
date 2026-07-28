@@ -1,0 +1,143 @@
+{
+  "ran_at": "2026-07-06T20:01:32.164012+00:00",
+  "goal": "Only AIGTM roles with 0-2 years explicit or entry-level inferred signal",
+  "source_dashboards": [
+    {
+      "platform": "RevPath",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "kind": "job_search_dashboard",
+      "notes": "GTM Strategy & Operations dashboard with recent India GTM roles.",
+      "http_status": 200,
+      "contains_gtm": true,
+      "contains_ai": true
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/ai-gtm-jobs",
+      "kind": "job_search_dashboard",
+      "notes": "LinkedIn AIGTM search dashboard.",
+      "http_status": 200,
+      "contains_gtm": true,
+      "contains_ai": true
+    },
+    {
+      "platform": "Indeed India",
+      "url": "https://in.indeed.com/q-ai-gtm-jobs.html",
+      "kind": "job_search_dashboard",
+      "notes": "Indeed India AIGTM search dashboard.",
+      "http_status": 403,
+      "contains_gtm": true,
+      "contains_ai": true
+    },
+    {
+      "platform": "Naukri",
+      "url": "https://www.naukri.com/ai-gtm-jobs",
+      "kind": "job_search_dashboard",
+      "notes": "Naukri AIGTM search dashboard.",
+      "http_status": 403,
+      "contains_gtm": true,
+      "contains_ai": true
+    },
+    {
+      "platform": "Wellfound",
+      "url": "https://wellfound.com/jobs",
+      "kind": "job_search_dashboard",
+      "notes": "Startup GTM and AI growth role discovery dashboard.",
+      "http_status": 403,
+      "contains_gtm": false,
+      "contains_ai": true
+    }
+  ],
+  "accepted_count": 5,
+  "accepted_jobs": [
+    {
+      "id": 3003,
+      "company": "CredHive",
+      "role": "Founder's Office - GTM",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "experience_signal": "entry_inferred"
+    },
+    {
+      "id": 3004,
+      "company": "SalesMonk.ai",
+      "role": "GTM Engineer",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "experience_signal": "entry_inferred"
+    },
+    {
+      "id": 3005,
+      "company": "10times",
+      "role": "Growth Engineer - AI GTM & Business Development",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "experience_signal": "entry_inferred"
+    },
+    {
+      "id": 3006,
+      "company": "Speechify",
+      "role": "Go-to-Market Engineer - Gurgaon, India",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "experience_signal": "entry_inferred"
+    },
+    {
+      "id": 3007,
+      "company": "Scalient",
+      "role": "Go-to-Market (GTM) Specialist",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "experience_signal": "entry_inferred"
+    }
+  ],
+  "rejected_count": 6,
+  "rejected_jobs": [
+    {
+      "co": "Magna Hire",
+      "role": "AI GTM Engineer",
+      "url": "https://in.linkedin.com/jobs/view/ai-gtm-engineer-at-magna-hire-4304874904",
+      "reason": "Explicit 0-2 fit but LinkedIn page says no longer accepting applications."
+    },
+    {
+      "co": "Signeasy",
+      "role": "AI-GTM Engineer",
+      "url": "https://www.grapevine.in/tal/jobs/47f29b54-320e-4715-ad9b-47e8029ac60d",
+      "reason": "Rejected because the role shows 3-6 years."
+    },
+    {
+      "co": "Forma.ai",
+      "role": "Revenue Operations Associate",
+      "url": "https://job-boards.greenhouse.io/formaaiinc/jobs/4591709005",
+      "reason": "Rejected because the role shows 3-5 years."
+    },
+    {
+      "co": "AlgoSec",
+      "role": "GTM Engineer, India",
+      "region": "New Delhi, India",
+      "loc": "BLR-HYBRID",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "source_portal": "RevPath",
+      "experience_signal": "entry_inferred",
+      "notes": "AIGTM target: GTM engineer role on a recent India GTM operations dashboard. Focus on GTM systems, market research, revenue workflow automation, and signal-led outreach.",
+      "reason": "duplicate_company_role_already_in_manifest"
+    },
+    {
+      "co": "Josh Talks",
+      "role": "GTM - Josh Talks AI",
+      "region": "New Delhi, India",
+      "loc": "BLR-HYBRID",
+      "url": "https://revpath.dealhub.io/jobs/gtm-strategy-operations/in-new-delhi-delhi-india",
+      "source_portal": "RevPath",
+      "experience_signal": "entry_inferred",
+      "notes": "AIGTM target: AI GTM role for Josh Talks AI, aligned to community insights, growth experiments, market research, and automation-backed outreach.",
+      "reason": "no_0_2_signal"
+    },
+    {
+      "co": "Granicus",
+      "role": "Associate AI Solutions Advisor",
+      "region": "Remote",
+      "loc": "REMOTE",
+      "url": "https://careers-granicus.icims.com/jobs/10227/associate-ai-solutions-advisor/job",
+      "source_portal": "iCIMS",
+      "experience_signal": "associate_level",
+      "notes": "AIGTM target: associate AI advisor role supporting AI GTM strategy, demand generation, discovery calls, process automation, and customer pain-point research.",
+      "reason": "duplicate_company_role_already_in_manifest"
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "url": "https://jobs.ashbyhq.com/openai/02ee1352-9c8f-4efc-8127-d8f4eaed4474/application",
+  "title": "Growth Marketing, Creative System and Optimization @ OpenAI",
+  "resultTextStart": "Growth Marketing, Creative System and Optimization\nLocation\n\nSan Francisco; New York City\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nApplied AI\n\nCompensation\n$189K – $265K • Offers Equity\n\nThe base pay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. If the role is non-exempt, overtime pay will be provided consistent with applicable laws. In addition to the salary range listed above, total compensation also includes generous equity, performance-related bonus(es) for eligible employees, and the following benefits.\n\nMedical, dental, and vision insurance for you and your family, with employer contributions to Health Savings Accounts\n\nPre-tax accounts for Health FSA, Dependent Care FSA, and commuter expenses (parking and transit)\n\n401(k) retirement plan with employer match\n\nPaid parental leave (up to 24 weeks for birth parents and 20 weeks for non-birthing parents), plus paid medical and caregiver leave (up to 8 weeks)\n\nPaid time off: flexible PTO for exempt employees and up to 15 days annually for non-exempt employees\n\n13+ paid company holidays, and multiple paid coordinated company office closures throughout the year for focus and recharge, plus paid sick or safe time (1 hour per 30 hours worked, or more, as required by applicable state or local law)\n\nMental health and wellness support\n\nEmployer-paid basic life and disability coverage\n\nAnnual learning and development stipend to fuel your professional growth\n\nDaily meals in our offices, and meal delivery credits as eligible\n\nRelocation support for eligible employees\n\nAdditional taxable fringe benefits, such as charitable donation matching and wellness stipends, may also be provided.\n\nMore details about our benefits are available to candidates during the hiring process.\n\nThis role is at-will and OpenAI reserves the right to modify base pay and other compensation components at any time based on individual performance, team or company results, or market conditions.\n\nOverview\nApplication\nWe couldn't submit your application\n\nYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\n\nLearn more\nAutofill from resume\n\nUpload your resume here to autofill key application fields.\n\nUpload file\nThis job has application limits\n\nPlease Note: we have set up limits for applications across roles. Candidates may not apply more than 5 times in any 18",
+  "resultTextEnd": " hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at www.dol.gov/ofccp.\n\nHow do you know if you have a disability?\n\nA disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability. Disabilities include, but are not limited to:\n\nAlcohol or other substance use disorder (not currently using drugs illegally)\n\nAutoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS\n\nBlind or low vision\n\nCancer (past or present)\n\nCardiovascular or heart disease\n\nCeliac disease\n\nCerebral palsy\n\nDeaf or serious difficulty hearing\n\nDiabetes\n\nDisfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders\n\nEpilepsy or other seizure disorder\n\nGastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome\n\nIntellectual or developmental disability\n\nMental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD\n\nMissing limbs or partially missing limbs\n\nMobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports\n\nNervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)\n\nNeurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities\n\nPartial or complete paralysis (any cause)\n\nPulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema\n\nShort stature (dwarfism)\n\nTraumatic brain injury\n\nPUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete.\n\nDisability Status\nYes, I have a disability, or have had one in the past\nNo, I don't have a disability and have not had one in the past\nI do not want to answer\nSubmit Application\n\nOpenAI may use Artificial Intelligence with this application. Learn more.\n\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure",
+  "preSubmitPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Growth_Marketing_Creative_System_and_Optimization\\pre_submit_4002_OpenAI_Growth_Marketing_Creative_ready.png",
+  "resultPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Growth_Marketing_Creative_System_and_Optimization\\submitted_or_blocked_4002_OpenAI_Growth_Marketing_Creative.png",
+  "validation": [
+    {
+      "index": 0,
+      "tag": "BUTTON",
+      "type": "button",
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Learn more",
+      "visible": true
+    },
+    {
+      "index": 1,
+      "tag": "INPUT",
+      "type": "file",
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 2,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Upload file",
+      "visible": true
+    },
+    {
+      "index": 3,
+      "tag": "INPUT",
+      "type": "text",
+      "name": "_systemfield_name",
+      "id": "_systemfield_name",
+      "required": true,
+      "disabled": false,
+      "value": "V Sai Kavshik",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 4,
+      "tag": "INPUT",
+      "type": "text",
+      "name": "09a328e0-8d57-4f88-86ab-688de1657b17",
+      "id": "09a328e0-8d57-4f88-86ab-688de1657b17",
+      "required": false,
+      "disabled": false,
+      "value": "V Sai Kavshik",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 5,
+      "tag": "INPUT",
+      "type": "email",
+      "name": "_systemfield_email",
+      "id": "_systemfield_email",
+      "required": true,
+      "disabled": false,
+      "value": "vsaikavshik2004@gmail.com",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 6,
+      "tag": "INPUT",
+      "type": "file",
+      "name": null,
+      "id": "_systemfield_resume",
+      "required": true,
+      "disabled": false,
+      "value": "C:\\fakepath\\Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 7,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 8,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Replace",
+      "visible": true
+    },
+    {
+      "index": 9,
+      "tag": "INPUT",
+      "type": "tel",
+      "name": "20f8883c-d278-427c-9465-dc614f612e1f",
+      "id": "20f8883c-d278-427c-9465-dc614f612e1f",
+      "required": true,
+      "disabled": false,
+      "value": "+91 78928 48358",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 10,
+      "tag": "INPUT",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "Bengaluru, Karnataka, India",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 11,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 12,
+      "tag": "INPUT",
+      "type": "text",
+      "name": null,
+      "id": "",
+      "required": true,
+      "disabled": false,
+      "value": "08/01/2026",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 13,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Yes",
+      "visible": true
+    },
+    {
+      "index": 14,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "No",
+      "visible": true
+    },
+    {
+      "index": 16,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Yes",
+      "visible": true
+    },
+    {
+      "index": 17,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "No",
+      "visible": true
+    },
+    {
+      "index": 19,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Yes",
+      "visible": true
+    },
+    {
+      "index": 20,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "No",
+      "visible": true
+    },
+    {
+      "index": 22,
+      "tag": "TEXTAREA",
+      "type": null,
+      "name": "f189fed2-624b-41a1-a76f-0c67a2611d1a",
+      "id": "f189fed2-624b-41a1-a76f-0c67a2611d1a",
+      "required": false,
+      "disabled": false,
+      "value": "I am applying because this role is directly aligned with how I work: performance marketing, creative testing systems, AI-assisted workflows, experimentation, CR",
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 23,
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": "I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement.",
+      "id": "5a26c631-df18-4eb9-858f-2dfbfbd96b01_a90e16d2-baaf-4c31-b3e5-70b53f261040-labeled-checkbox-0",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": true,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 24,
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": "I confirm I have read the above.",
+      "id": "5a26c631-df18-4eb9-858f-2dfbfbd96b01_7fe82de7-a1d7-4d8a-95a5-e5cc9adc84ea-labeled-checkbox-0",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": true,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 25,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_gender",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_gender-labeled-radio-0",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 26,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_gender",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_gender-labeled-radio-1",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 27,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_gender",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_gender-labeled-radio-2",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 28,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-0",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 29,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-1",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 30,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-2",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 31,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-3",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 32,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-4",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 33,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-5",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 34,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-6",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 35,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_race-labeled-radio-7",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 36,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_veteran_status",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_veteran_status-labeled-radio-0",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 37,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_veteran_status",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_veteran_status-labeled-radio-1",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 38,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_veteran_status",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_veteran_status-labeled-radio-2",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 39,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_disability_status",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_disability_status-labeled-radio-0",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 40,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_disability_status",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_disability_status-labeled-radio-1",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 41,
+      "tag": "INPUT",
+      "type": "radio",
+      "name": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_disability_status",
+      "id": "0f0cc969-85b3-47c5-99af-65bdef3fc54f__systemfield_eeoc_disability_status-labeled-radio-2",
+      "required": false,
+      "disabled": false,
+      "value": "on",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "text": "",
+      "visible": true
+    },
+    {
+      "index": 42,
+      "tag": "BUTTON",
+      "type": null,
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Submit Application",
+      "visible": true
+    }
+  ],
+  "responseLog": [
+    {
+      "url": "https://jobs.ashbyhq.com/openai/02ee1352-9c8f-4efc-8127-d8f4eaed4474/application",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/fonts/WhitneySSm/WhitneySSm.css",
+      "status": 200
+    },
+    {
+      "url": "https://app.ashbyhq.com/api/images/org-theme-logo/0c0ad039-c59c-4f86-b7ea-e7bebb8a8041/33531299-c352-4642-8992-b14bae985251/96d48c94-ecca-4519-887a-44950b1fd145.png",
+      "status": 200
+    },
+    {
+      "url": "https://app.ashbyhq.com/api/images/org-theme-wordmark/0c0ad039-c59c-4f86-b7ea-e7bebb8a8041/33531299-c352-4642-8992-b14bae985251/78e5ec79-7459-49b6-9618-340689c89888.png",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/fonts/WhitneySSm/woff2/WhitneySSm-Book_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/fonts/WhitneySSm/woff2/WhitneySSm-Medium_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/e8c3abcf7048b864ae3a5a1924720c49cca6b138/.vite/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/fonts/WhitneySSm/woff2/WhitneySSm-Semibold_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/e8c3abcf7048b864ae3a5a1924720c49cca6b138/assets/index-C45Gder6.css",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/e8c3abcf7048b864ae3a5a1924720c49cca6b138/assets/index-VeOzJ4__.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiJobPosting",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/fonts/WhitneySSm/woff2/WhitneySSm-BookItalic_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiAutocompleteGeoLocation",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&onload=onLoadReCaptcha",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiCreateFileUploadHandle",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/recaptcha__en.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&co=aHR0cHM6Ly9qb2JzLmFzaGJ5aHEuY29tOjQ0Mw..&hl=en&v=A7KpaEASfhDcK0nXxgQEyyYv&size=invisible&anchor-ms=20000&execute-ms=30000&cb=fojye4bu02j1",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/styles__ltr.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/recaptcha__en.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/webworker.js?hl=en&v=A7KpaEASfhDcK0nXxgQEyyYv",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/recaptcha__en.js",
+      "status": 200
+    },
+    {
+      "url": "https://ashbyhq-infra-prd-main-app-uploaded-files-us-east-1.s3.us-east-1.amazonaws.com/",
+      "status": 204
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValueToFile",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiAutocompleteGeoLocation",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/e8c3abcf7048b864ae3a5a1924720c49cca6b138/fonts/WhitneySSm/woff2/WhitneySSm-Bold_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/reload?k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/b3b8e596-87af-43a0-985c-73e81557d50b",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/be0e22f1-9e48-44dc-8549-9fd8b09776f0",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/beac0386-eeff-47b2-a8bc-9682f359bc16",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/7b5aeb2f-b7ab-49d4-adf0-d04a631aa109",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/170dc01e-a2f9-4439-9264-325a7bfe84bd",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/33b5d986-05f9-47a3-9b76-41b8fb02c6f7",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/9bc0d910-b581-4fa5-90b0-0563cea20a8e",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/e88322da-18d8-4cc6-9844-34a8825e1050",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/39a90a7d-3c70-4885-a80f-2f8511aadd8a",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/clr?k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSubmitMultipleFormsAction",
+      "status": 200
+    }
+  ],
+  "submitted": false,
+  "blocked": true
+}

@@ -1,0 +1,53 @@
+{
+  "id": 51,
+  "company": "Intuit India",
+  "role": "Growth Marketing Manager / Product Marketing Analyst",
+  "url": "https://jobs.intuit.com/search-jobs/marketing+growth/india",
+  "resolved_posting_url": "https://jobs.intuit.com/search-jobs/marketing+growth/india",
+  "resolved_title": "Growth Marketing Manager / Product Marketing Analyst",
+  "match_score": 0.0,
+  "platform": "generic",
+  "scrape_status": "partial",
+  "scraped_at": "2026-06-14T06:19:42Z",
+  "location": "Bangalore, India",
+  "salary": "18-28 LPA",
+  "job_type": "Growth Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (18-28 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Intuit (QuickBooks, Mailchimp, TurboTax) runs a major growth and product marketing function from Bangalore. SaaS marketing experience (LogicLaunch) + AI/ML is a strong fit. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:51.136677+00:00",
+  "job_id": 50,
+  "source": "career_page"
+}

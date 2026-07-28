@@ -1,0 +1,6 @@
+[2026-06-14T06:07:34Z] start id=26 platform=generic url=https://jobs.sap.com/search/?createNewAlert=false&q=marketing+analytics&locName=Bangalore
+[2026-06-14T06:07:39Z] listing scrape failed: Scrape ID: 019ec4be-2202-711b-be97-2fda203119bd
+'q' is not recognized as an internal or external command,
+operable program or batch file.
+'locName' is not recognized as an internal or external command,
+operable program or batch file.

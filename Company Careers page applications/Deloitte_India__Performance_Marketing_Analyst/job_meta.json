@@ -1,0 +1,53 @@
+{
+  "id": 59,
+  "company": "Deloitte India",
+  "role": "Performance Marketing Analyst",
+  "url": "https://apply.deloitte.com/careers/SearchJobs/Performance%20Marketing",
+  "resolved_posting_url": "https://apply.deloitte.com/en_US/careers/SearchJobs/Performance%20Marketing/?jobRecordsPerPage=10&jobOffset=50",
+  "resolved_title": "https://apply.deloitte.com/en_US/careers/SearchJobs/Performance%20Marketing/?jobRecordsPerPage=10&jobOffset=50",
+  "match_score": 5.0,
+  "platform": "workday",
+  "scrape_status": "partial",
+  "scraped_at": "2026-06-14T06:17:49Z",
+  "location": "Bangalore / Remote, India",
+  "salary": "13-20 LPA",
+  "job_type": "Performance Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (13-20 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Executes and optimises paid digital campaigns (Meta, Google, LinkedIn, programmatic) for Deloitte's marketing services clients. Requires deep campaign architecture knowledge, ROAS/CPL tracking, and audience segmentation expertise. Source: Job Opportunities Guide (CV-filtered)."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: workday. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:52.048905+00:00",
+  "job_id": 56,
+  "source": "career_page"
+}

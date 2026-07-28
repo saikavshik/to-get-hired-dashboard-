@@ -1,0 +1,10 @@
+{
+  "kanhaiya@cloudthing.com": {
+    "outreach_status": "SKIPPED_STALE_DOMAIN",
+    "reason": "The legacy cloudThing domain now redirects to Kerv; the old recipient address was not treated as current."
+  },
+  "mahesh.bandaru@neewee.ai": {
+    "outreach_status": "SKIPPED_STALE_DOMAIN",
+    "reason": "The legacy Neewee domain now redirects to Bodhee; the old recipient address was not treated as current."
+  }
+}

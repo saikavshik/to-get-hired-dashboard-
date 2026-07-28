@@ -1,0 +1,25 @@
+{
+  "audited_at": "2026-07-28T17:01:03+05:30",
+  "scope": "Authoritative recruitment outreach state, including Gmail in:anywhere, Inbox, and Spam NDR checks",
+  "gmail_searches": {
+    "search_in_anywhere": true,
+    "search_inbox": true,
+    "search_spam": true,
+    "latest_window_hours": 2
+  },
+  "result": {
+    "confirmed_bounces": 188,
+    "confirmed_replies": 5,
+    "confirmed_interviews": 0
+  },
+  "latest_checkpoint": {
+    "new_human_replies": 0,
+    "new_auto_replies": 0,
+    "new_opt_outs": 0,
+    "new_recruiter_redirects": 0,
+    "new_unique_hard_bounces": 0,
+    "new_delivery_delays": 0,
+    "resolved_delivery_delays": 0
+  },
+  "interpretation": "The latest Gmail checkpoint found no new delivery failures, delays, human replies, auto-replies, opt-outs, or recruiter redirects. Broad new outreach remains paused while the 188-address hard-bounce recovery pool is authenticated."
+}

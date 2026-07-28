@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Vice President - Talent Acquisition at Deloitte",
+  "profileLocation": "Hyderabad, Telangana, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms he is Vice President - Talent Acquisition at Deloitte.",
+    "He is based in Hyderabad and is a senior India recruiting leader.",
+    "Deloitte currently lists a Bengaluru Change Management Analyst role requiring 0–3 years of experience."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_DELOITTE_INDIA_VP_TA_CONFIRMED",
+    "note": "Senior India recruiting leader; ownership of the specific role is not assumed."
+  },
+  "roleVerification": {
+    "title": "T&T | Analyst | Change Management | Bengaluru | Organizational Transformation",
+    "result": "LIVE_CONFIRMED_ZERO_TO_THREE_YEARS",
+    "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T%26T-HC-OCM-Analyst-Change-Management-Bengaluru-Organizational-Transformation/56642444/",
+    "jobId": "104994",
+    "note": "Official Deloitte South Asia Careers lists the Bengaluru Analyst role, dated July 7, 2026, with 0–3 years of experience and an active Apply now link.",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "liveRole": "Deloitte T&T Analyst, Change Management — Bengaluru — requisition 104994 — 0–3 years",
+  "connectionNote": "Hi Jagan — your Deloitte TA leadership and the live Bengaluru Change Management Analyst role caught my eye. I’m a 2026 AI/ML grad and founder. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Jagan — your VP Talent Acquisition role at Deloitte and the live Bengaluru Change Management Analyst opening caught my eye. I’m a 2026 AI/ML grad and founder; I used research, analytics and stakeholder work to turn ₹40K into a ₹2.75Cr pipeline. The role accepts 0–3 years (ID 104994). Could my profile merit a short screening call?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Jagan: I can share a one-page case mapping research, stakeholder communication and a 54% CPL reduction to the Change Management Analyst work profile. Would a 10-minute screen for requisition 104994 be useful?",
+  "followUpDmEdited": true,
+  "priorityScore": 96,
+  "priorityReason": "current Deloitte India VP Talent Acquisition; live Bengaluru 0–3 year analyst role; strong analytics and stakeholder evidence"
+}

@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-07-25T06:41:21+05:30",
+  "attempted": 391,
+  "sent_unbounced": 201,
+  "bounced": 142,
+  "failed": 48,
+  "unknown": 0,
+  "status_counts": {
+    "SENT": 201,
+    "BOUNCED": 142,
+    "FAILED": 48
+  },
+  "last_index": 406,
+  "send_log": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\send_results.jsonl",
+  "bounce_log": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\bounce_audit.jsonl",
+  "total_unique_bounces": 164
+}

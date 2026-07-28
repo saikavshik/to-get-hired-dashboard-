@@ -1,0 +1,31 @@
+{
+  "profileHeadline": "Product Manager - Acquisition and Platform",
+  "profileLocation": "Los Gatos, California, United States",
+  "profileFacts": [
+    "Current LinkedIn profile identifies Nitasha Seth as a Netflix Product Manager for Acquisition and Platform.",
+    "No recruiting or talent-acquisition remit is visible.",
+    "The source's classification as a hiring contact is unsupported."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "contactVerification": {
+    "result": "NOT_A_RECRUITER_ADVISORY_ONLY",
+    "note": "Retain only as a product/acquisition practitioner contact; do not use recruiter messaging."
+  },
+  "roleVerification": {
+    "result": "NOT_APPLICABLE_CONTACT_SCOPE_MISMATCH",
+    "note": "No requisition is cited because the profile does not support recruiter routing.",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "connectionNote": "Hi Nitasha — your Netflix product work across acquisition and platform stood out. I’m a 2026 AI/ML grad and founder with hands-on growth analytics experience. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Nitasha — your product work across acquisition and platform at Netflix caught my eye. I’m a 2026 AI/ML grad and founder; I cut CPL 54% and built a ₹2.75Cr pipeline from a ₹40K test. I know you’re a product leader, not a recruiter. From your practitioner lens, what evidence makes an early-career growth-analytics profile credible for a product team?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Nitasha: I can share the one-page acquisition case—signal, experiment, 54% CPL reduction and ₹2.75Cr pipeline. Which product analytics skill would you strengthen first for an early-career candidate?",
+  "followUpDmEdited": true,
+  "priorityScore": 20,
+  "priorityReason": "current Netflix product practitioner, not a recruiter; advisory networking only"
+}

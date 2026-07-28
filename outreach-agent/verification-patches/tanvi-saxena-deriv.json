@@ -1,0 +1,36 @@
+{
+  "company": "Deriv",
+  "companyEdited": true,
+  "profileHeadline": "Head of Talent Acquisition at Deriv | Building AI-First Hiring Systems | Ex-Microsoft",
+  "profileLocation": "Dubai, United Arab Emirates",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she now leads Talent Acquisition at Deriv and is no longer at Microsoft.",
+    "Her visible headline highlights building AI-first hiring systems.",
+    "Deriv's official careers site describes AI roles across engineering, product teams, and business functions, but her Dubai location is outside the Bengaluru priority."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_SOURCE_COMPANY_STALE",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_DERIV_HEAD_OF_TA_DUBAI_CONFIRMED",
+    "note": "Strong AI-first recruiting leader, but the source's Microsoft classification is stale and no India remit is established."
+  },
+  "roleVerification": {
+    "title": "Deriv AI careers across engineering and business functions",
+    "result": "CURRENT_AI_CAREERS_PIPELINE_NO_JUNIOR_REQ_CONFIRMED",
+    "url": "https://careers.deriv.com/",
+    "note": "Deriv's official careers site confirms AI opportunities across product engineering and tech-minded business functions. No junior or India-specific requisition is cited.",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "liveRole": "Deriv AI-first engineering or business-function pipeline — junior route requested",
+  "connectionNote": "Hi Tanvi — your move from Microsoft to leading Deriv’s AI-first hiring systems stood out. I’m a 2026 AI/ML grad and founder. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Tanvi — your move from Microsoft to leading Deriv’s AI-first hiring systems stood out. I’m a 2026 AI/ML grad and founder; I built a ₹2.75Cr pipeline from a ₹40K test and use AI to improve workflows. Deriv’s careers page spans AI engineers and tech-minded domain specialists, but I found no junior req to cite. Which route should I watch?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Tanvi: I can share a one-page proof sheet combining AI/ML projects, workflow automation and the ₹40K-to-₹2.75Cr operating case. If Deriv has no junior route now, which future AI or domain-specialist talent stream should I follow?",
+  "followUpDmEdited": true,
+  "priorityScore": 55,
+  "priorityReason": "current Deriv Head of TA with AI-first focus, but Dubai-based and no junior India role confirmed"
+}

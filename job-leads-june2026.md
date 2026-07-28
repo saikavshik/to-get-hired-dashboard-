@@ -1,0 +1,70 @@
+# Job Leads Dashboard — June 2026
+
+**Total:** 65 leads | Profile: **AI GTM & Product Growth Operator v2**
+**Career pages:** 57 | **Portal discoveries:** 8
+
+- [career_page] **Growth Marketing Associate / Demand Generation Analyst** @ HubSpot — 15-22 LPA — https://www.hubspot.com/careers/jobs?q=marketing
+- [career_page] **Growth Marketing Analyst / Performance Marketing Associate** @ Shopify — CAD 65,000-90,000/yr (~39-54 LPA) — https://www.shopify.com/careers/search?q=growth+marketing
+- [career_page] **Marketing Manager -- AI Solutions / Growth Marketing** @ Databricks — $70,000-$100,000/yr (~58-83 LPA) — https://www.databricks.com/company/careers/all-department/all-location
+- [career_page] **Digital Marketing Analyst / Growth Marketing Associate** @ Snowflake — $65,000-$95,000/yr (~54-79 LPA) — https://careers.snowflake.com/us/en/search-results?qcategory=Marketing
+- [career_page] **Growth Marketing Manager / Digital Marketing Analyst** @ Twilio — $65,000-$90,000/yr (~54-75 LPA) — https://careers.twilio.com/en/listing/
+- [career_page] **Marketing Analyst / Growth Marketing Associate** @ Stripe — $70,000-$100,000/yr (~58-83 LPA) — https://stripe.com/jobs/listing?teams=Marketing
+- [career_page] **Digital Marketing Specialist / MarTech Analyst** @ Zoho Corporation — 14-22 LPA — https://careers.zohocorp.com/jobs/Careers
+- [career_page] **Associate Marketing Manager -- Growth** @ Google (USA) — $85,000-$115,000/yr (~70-95 LPA) — https://careers.google.com/jobs/results/?q=associate+marketing+manager&location=United+States
+- [career_page] **Marketing Science Analyst / Growth Marketing** @ Meta (USA) — $90,000-$120,000/yr (~75-100 LPA) — https://www.metacareers.com/jobs/?q=marketing+science+analyst
+- [career_page] **Marketing Manager / Growth Analyst (Amazon Ads)** @ Amazon (USA) — $80,000-$110,000/yr (~65-90 LPA) — https://amazon.jobs/en/search?base_query=marketing+growth&loc_query=Seattle
+- [career_page] **Marketing Cloud Associate / Growth Marketing** @ Salesforce (USA) — $75,000-$100,000/yr (~62-83 LPA) — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site?q=marketing+associate
+- [career_page] **Digital Marketing Analyst / Marketing Science** @ Adobe (USA) — $75,000-$105,000/yr (~62-87 LPA) — https://careers.adobe.com/us/en/search-results?qcategory=Marketing
+- [career_page] **Marketing Analyst / Growth Associate** @ Google (UK) — GBP 40,000-60,000/yr (~42-63 LPA) — https://careers.google.com/jobs/results/?q=marketing+analyst&location=London%2C+UK
+- [career_page] **Digital Marketing Consultant / Marketing AI Analyst** @ Accenture Song (UK) — GBP 32,000-45,000/yr (~34-47 LPA) — https://www.accenture.com/gb-en/careers/jobsearch?jk=digital+marketing+london
+- [career_page] **Performance Marketing Executive / Analytics Graduate** @ WPP Wavemaker (UK) — GBP 28,000-38,000/yr (~29-40 LPA) — https://www.groupm.com/careers/
+- [career_page] **Analyst -- Marketing and Customer Strategy** @ Deloitte Digital (UK) — GBP 35,000-45,000/yr (~37-47 LPA) — https://jobs2.deloitte.com/uk/en/search-results?keywords=marketing+analytics+digital
+- [career_page] **Marketing Manager / Digital Marketing Analyst** @ Amazon (Canada) — CAD 70,000-95,000/yr (~42-57 LPA) — https://amazon.jobs/en/search?base_query=marketing&loc_query=Toronto
+- [career_page] **Growth Marketing Analyst -- Canada Office** @ Shopify (Canada) — CAD 65,000-90,000/yr (~39-54 LPA) — https://www.shopify.com/careers/search?q=growth+marketing
+- [career_page] **Business Analyst -- Marketing Analytics / AI Consulting** @ Deloitte Canada — CAD 65,000-85,000/yr (~39-51 LPA) — https://jobs2.deloitte.com/ca/en/search-results?keywords=marketing+analytics+AI
+- [career_page] **Digital Marketing Specialist / Marketing Technology Analyst** @ SAP (Prague) — CZK 55,000-80,000/month (~22-32 LPA) — https://jobs.sap.com/search/?q=digital+marketing+specialist&location=Prague
+- [career_page] **Digital Marketing Analyst / Marketing AI Consultant** @ Accenture (Prague) — CZK 50,000-72,000/month (~20-29 LPA) — https://www.accenture.com/cz-en/careers/jobsearch?jk=digital+marketing+prague
+- [career_page] **Marketing Analyst / Digital Marketing Specialist** @ Oracle (Prague) — CZK 50,000-68,000/month (~20-27 LPA) — https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/search?keyword=marketing+analytics&location=Prague
+- [career_page] **Digital Marketing Analyst / Growth Associate** @ Amazon (Prague) — CZK 55,000-75,000/month (~19-26 LPA) — https://amazon.jobs/en/search?base_query=marketing&loc_query=Prague
+- [career_page] **Digital Marketing Manager / Growth Marketing Associate** @ Microsoft India — 18-30 LPA — https://careers.microsoft.com/v2/global/en/search.html?q=digital+marketing+bangalore
+- [career_page] **Marketing Cloud / Growth Marketing Associate** @ Salesforce India — 16-24 LPA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site?q=marketing+bangalore
+- [career_page] **Marketing Analytics Associate / Digital Marketing Specialist** @ SAP India — 14-22 LPA — https://jobs.sap.com/search/?createNewAlert=false&q=marketing+analytics&locName=Bangalore
+- [career_page] **Growth Marketing Manager / Performance Marketing Lead** @ Razorpay — 16-28 LPA — https://razorpay.com/jobs/
+- [career_page] **Digital Marketing Analyst / Performance Marketing Specialist** @ PhonePe — 15-24 LPA — https://careers.phonepe.com/
+- [career_page] **Growth Marketing Associate / Performance Marketing Analyst** @ Swiggy — 14-22 LPA — https://careers.swiggy.com/
+- [career_page] **Marketing Manager -- Growth & Performance** @ Flipkart — 16-26 LPA — https://www.flipkartcareers.com/#!/joblist
+- [career_page] **Growth Marketing Associate / Marketing Analytics Analyst** @ Freshworks — 14-22 LPA — https://careers.freshworks.com/
+- [career_page] **Growth Marketing Manager / Performance Marketing Lead** @ Meesho — 15-25 LPA — https://meesho.io/jobs
+- [career_page] **Digital Marketing Analyst / Performance Marketing Associate** @ CRED — 14-22 LPA — https://careers.cred.club/
+- [career_page] **Growth Marketing Analyst / Performance Marketing Associate** @ Zepto — 14-22 LPA — https://www.zeptonow.com/careers
+- [career_page] **Digital Marketing Analyst / Growth Marketing Associate** @ Groww — 14-22 LPA — https://groww.in/careers
+- [career_page] **Associate Marketing Manager -- Growth & Performance** @ Google India — 18-28 LPA — https://careers.google.com/jobs/results/?q=marketing+associate+bangalore
+- [career_page] **Marketing Science Partner / Growth Analyst** @ Meta India — 20-32 LPA — https://www.metacareers.com/jobs/?offices%5B0%5D=Bangalore&teams%5B0%5D=Marketing
+- [career_page] **Marketing Manager -- Performance & Growth (AWS / Prime / Amazon Ads)** @ Amazon India — 18-30 LPA — https://amazon.jobs/en/search?base_query=marketing+growth+performance&loc_query=Bangalore
+- [career_page] **Digital Marketing Analyst** @ Apple India — 18-26 LPA — https://jobs.apple.com/en-in/search?search=marketing+analyst&sort=newest&location=bangalore-IND
+- [career_page] **Growth Marketing Associate / Marketing Analyst** @ Netflix India — 20-35 LPA — https://jobs.netflix.com/search?q=marketing+growth&location=India
+- [career_page] **Growth Marketing Manager / Performance Marketing Analyst** @ Zomato — 14-22 LPA — https://www.zomato.com/careers
+- [career_page] **Digital Marketing Analyst / Marketing Insights Analyst** @ Adobe India — 17-27 LPA — https://careers.adobe.com/us/en/search-results?qcategory=Marketing&qstate=Bangalore
+- [career_page] **Business Analyst (Marketing & Sales / Digital practice)** @ McKinsey & Company — 18-24 LPA — https://www.mckinsey.com/careers/search-jobs?q=business+analyst+marketing
+- [career_page] **Associate / Junior Consultant -- Marketing & Digital** @ BCG (Boston Consulting Group) — 18-26 LPA — https://careers.bcg.com/job-search-results/?keyword=associate+marketing+digital
+- [career_page] **Analyst -- Digital Marketing / AI & Analytics** @ Accenture India (Song Practice) — 9-15 LPA (Entry) -> 18-28 LPA (Consultant, 2-3 years) — https://www.accenture.com/in-en/careers/jobsearch?jk=digital+marketing+AI+bangalore
+- [career_page] **Analyst -- Marketing Analytics / AI Consulting** @ Deloitte India — 10-16 LPA (Analyst) -> 20-30 LPA (Consultant, 2-3 years) — https://jobs2.deloitte.com/in/en/search-results?keywords=marketing+analytics+AI
+- [career_page] **Digital Marketing Analyst / AI Marketing Consultant** @ IBM India (iX) — 9-14 LPA (Entry) -> 18-25 LPA (2-3 years) — https://www.ibm.com/employment/#jobs?job-category=Marketing%20%26%20Communications&country=India
+- [career_page] **Digital Strategy Analyst / Performance Marketing Associate** @ Publicis Sapient India — 10-15 LPA (Entry) -> 20-28 LPA (2-3 years) — https://careers.publicissapient.com/jobs?q=performance+marketing+digital+strategy
+- [career_page] **Digital Marketing Analyst / Customer Acquisition Analyst** @ American Express India — 16-24 LPA — https://aexp.eightfold.ai/careers?query=digital+marketing+analyst
+- [career_page] **Growth Marketing Manager / Product Marketing Analyst** @ Intuit India — 18-28 LPA — https://jobs.intuit.com/search-jobs/marketing+growth/india
+- [career_page] **Marketing Technology Analyst / Digital Growth Associate** @ Target India — 17-26 LPA (USD-benchmarked) — https://india.target.com/careers/search-jobs?q=marketing+analytics
+- [career_page] **Performance Marketing Executive / Programmatic Analyst** @ WPP India (GroupM / Wavemaker) — 8-14 LPA (Entry) -> 20-30 LPA (3-5 years) — https://www.groupm.com/careers/
+- [career_page] **Performance Marketing Analyst / Growth Analyst** @ Dentsu India (iProspect / Merkle) — 9-15 LPA (Entry) -> 16-24 LPA (2-3 years) — https://careers.dentsu.com/en/search-results?keyword=performance+marketing+bangalore
+- [career_page] **Digital Marketing Consultant** @ Deloitte India — 14-24 LPA (Consultant band) — https://apply.deloitte.com/careers/SearchJobs/?3_57_3=7601
+- [career_page] **Growth Strategy Analyst** @ Deloitte India — 13-20 LPA — https://apply.deloitte.com/careers/SearchJobs/Growth%20Strategy
+- [career_page] **Performance Marketing Analyst** @ Deloitte India — 13-20 LPA — https://apply.deloitte.com/careers/SearchJobs/Performance%20Marketing
+- [career_page] **Management Consultant Analyst** @ Deloitte India — 12-20 LPA (Analyst) -> 22-35 LPA (Consultant, 2 years) — https://apply.deloitte.com/careers/SearchJobs/Management%20Consulting
+- [portal] **AI Marketing Strategist / GTM Consultant (Entry)** @ Accenture Song — 13-22 LPA — https://www.accenture.com/in-en/careers/jobsearch?jk=ai+marketing
+- [portal] **AI Implementation Associate / Marketing Technology Analyst** @ Databricks — 18-28 LPA — https://www.databricks.com/company/careers/open-positions?department=Marketing
+- [portal] **AI Enablement Strategist / Marketing Automation Analyst** @ HubSpot — 15-24 LPA — https://www.hubspot.com/careers/jobs?q=ai+marketing
+- [portal] **AI Implementation Consultant / watsonx Marketing Associate** @ IBM India — 14-22 LPA — https://www.ibm.com/careers/search?query=ai+marketing
+- [portal] **AI GTM Strategist / Marketing Cloud Implementation Analyst** @ Salesforce India — 16-26 LPA — https://careers.salesforce.com/en/jobs/?search=ai+marketing
+- [portal] **AI Workflow Strategist / MarTech Implementation Analyst** @ Zoho Corporation — 12-20 LPA — https://www.zohocorp.com/careers/
+- [portal] **AI Marketing Implementation Associate** @ Freshworks — 14-22 LPA — https://careers.freshworks.com/jobs?query=marketing+ai
+- [portal] **Growth AI Strategist / Performance Marketing Analyst** @ Razorpay — 15-24 LPA — https://razorpay.com/jobs/?search=growth+marketing

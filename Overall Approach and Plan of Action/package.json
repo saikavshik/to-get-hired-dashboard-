@@ -1,0 +1,28 @@
+{
+  "name": "overall-approach-dashboard",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "import:references": "node scripts/import-whatsapp-contacts.mjs",
+    "snapshot": "node scripts/build-workspace-snapshot.mjs",
+    "log:activity": "node scripts/log-activity.mjs",
+    "api:dev": "node scripts/local-api-server.mjs",
+    "dev": "node scripts/build-workspace-snapshot.mjs && vite",
+    "dev:full": "node scripts/build-workspace-snapshot.mjs && concurrently \"node scripts/local-api-server.mjs\" \"vite\"",
+    "build": "node scripts/build-workspace-snapshot.mjs && node scripts/copy-workspace-assets.mjs && node scripts/build-cold-email.mjs && vite build",
+    "build:deploy": "node scripts/build-workspace-snapshot.mjs && node scripts/copy-workspace-assets.mjs && node scripts/build-cold-email.mjs && vite build && npx vercel deploy --prebuilt --prod",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vercel/kv": "^3.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.3",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}

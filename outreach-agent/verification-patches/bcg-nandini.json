@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Recruiting Talent at BCG X | Enabling Growth through People | HR Professional",
+  "profileLocation": "Gurugram, Haryana, India",
+  "profileFacts": [
+    "Current LinkedIn headline confirms BCG X recruiting.",
+    "Profile emphasizes enabling growth through people.",
+    "Visible hiring card is for Delivery AI Scientist at BCG X in Gurgaon."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:41:37.343Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_EMPLOYER_CONFIRMED",
+    "note": "Current BCG X recruiter in India; useful for routing to an entry-level team."
+  },
+  "roleVerification": {
+    "title": "Research Associate - BCG Vantage, Bengaluru",
+    "result": "STALE_SPECIFIC_REQ",
+    "url": "https://careers.bcg.com/ca/fr/job/57581/Research-Associate-BCG-Vantage",
+    "note": "The official BCG careers page states that the Bengaluru role has been filled. Draft does not cite it as open and asks for the current India entry-level analytics/research pipeline.",
+    "verifiedAt": "2026-07-26T11:41:37.343Z"
+  },
+  "liveRole": "BCG X India entry-level analytics/research pipeline — correct team requested",
+  "connectionNote": "Hi Nandini — your BCG X recruiting and growth-through-people focus stood out. I’m a 2026 AI/ML grad and founder exploring entry-level analytics/research routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Nandini — I noticed you’re recruiting at BCG X and currently hiring for an AI Scientist route. I’m earlier-career: a 2026 AI/ML grad and founder with 500+ B2B clients and a ₹2.75Cr pipeline. The prior Bengaluru Research Associate posting is filled; could you point me to the right India entry-level analytics/research pipeline?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Nandini: I can share a one-page case showing how I turned a ₹40K test into a ₹2.75Cr pipeline using analytics and GTM execution. If BCG X isn’t the right entry-level route, which India recruiting team should I approach?",
+  "followUpDmEdited": true,
+  "priorityScore": 88,
+  "priorityReason": "current BCG X recruiter; India routing value; 2026 analytics alignment"
+}

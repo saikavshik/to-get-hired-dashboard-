@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Head of Talent Acquisition, India & SEA ANZ - Netflix & Eyeline Studios | LinkedIn Top Voice",
+  "profileLocation": "Mumbai, Maharashtra, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms she leads Talent Acquisition for Netflix and Eyeline Studios across India, SEA, and ANZ.",
+    "A recent post argues that problem spotting is an underrated leadership skill and often precedes effective problem solving.",
+    "Another recent post marks five years at Netflix and emphasizes candor, changing one's mind, high standards, and empathy."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and recent activity",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_NETFLIX_INDIA_TA_HEAD_CONFIRMED",
+    "note": "Direct India recruiting leader; draft uses her visible problem-spotting leadership theme."
+  },
+  "roleVerification": {
+    "title": "Associate, APAC Revenue Analytics",
+    "jobId": "JR41789",
+    "result": "LIVE_CONFIRMED_NOT_ALIGNED_REQUIRES_5_PLUS_YEARS",
+    "url": "https://explore.jobs.netflix.net/careers/job/790317336766",
+    "note": "Official Netflix careers page confirms the live Mumbai role and explicitly requires 5+ years of analytical and strategy experience. The draft does not claim candidate eligibility and asks for the truthful early-career route.",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "liveRole": "Netflix Mumbai early-career analytics pipeline - correct route requested; JR41789 excluded as a fit because it requires 5+ years",
+  "connectionNote": "Hi Anushree - your point that problem spotting starts with noticing small signals resonated. I'm a 2026 AI/ML grad and founder exploring Netflix India analytics. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Anushree - your point that great leaders spot problems while they are still small signals resonated. I'm a 2026 AI/ML grad and founder; spotting a funnel signal helped me cut CPL 54% and turn Rs 40K into a Rs 2.75Cr pipeline. Netflix's live Mumbai Revenue Analytics Associate role asks for 5+ years, so it isn't an honest fit yet. Which early-career analytics route should I watch?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Anushree: I can share a one-page problem-spotting case - signal, test design, 54% CPL reduction and Rs 2.75Cr pipeline. Since JR41789 needs 5+ years, could you point me to the right early-career analytics talent community or recruiter?",
+  "followUpDmEdited": true,
+  "priorityScore": 92,
+  "priorityReason": "current Netflix India TA head; personalized visible leadership hook; live Mumbai analytics role verified but honestly excluded due to its 5+ year requirement"
+}

@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Talent Acquisition Leader at Adobe | Building proactive hiring programs that protect revenue, not just fill reqs",
+  "profileLocation": "Delhi, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she is a Talent Acquisition Leader at Adobe.",
+    "Her About section says she built Adobe India's proactive hiring program for GTM organizations.",
+    "She reports that 67% of hires were filled proactively and time-to-offer fell to 10 days.",
+    "She currently leads six recruiters across Sales and Marketing, the Sales ecosystem and Corporate Functions."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and visible activity",
+    "verifiedAt": "2026-07-26T13:15:33.073Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_ADOBE_GTM_TA_LEADER_CONFIRMED",
+    "note": "Strong routing contact for Adobe India GTM and corporate graduate pathways; message does not imply ownership of a specific requisition."
+  },
+  "roleVerification": {
+    "title": "Adobe India university and graduate pipeline",
+    "result": "CURRENT_UNIVERSITY_GRADUATE_PIPELINE_NO_LIVE_ALIGNED_INDIA_REQ_CONFIRMED",
+    "url": "https://careers.adobe.com/us/en/university",
+    "note": "Official Adobe careers confirms technical and non-technical graduate routes across engineering, sales, marketing, operations and strategy. No aligned live India graduate requisition was confirmed; previously indexed India internship roles are filled.",
+    "verifiedAt": "2026-07-26T13:15:33.073Z"
+  },
+  "liveRole": "Adobe India university and graduate pipeline - correct GTM or technical route requested",
+  "connectionNote": "Hi Neha - your 67% proactive-hire and 10-day time-to-offer results at Adobe India GTM stood out. I'm a 2026 AI/ML grad and founder exploring Adobe's graduate routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Neha - your Adobe India GTM program filling 67% of hires proactively and cutting time-to-offer to 10 days is the kind of revenue-accountable TA I admire. I'm a 2026 AI/ML grad and founder; a Rs 40K test became a Rs 2.75Cr pipeline at 54% lower CPL. Adobe's university page has technical and GTM routes, but no live India role I can verify. Which pipeline should I enter?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Neha: I can share a one-page revenue case - Rs 40K test, 54% lower CPL and Rs 2.75Cr pipeline - mapped to Adobe's GTM mindset. With no live aligned India graduate req visible, which university stream should I monitor?",
+  "followUpDmEdited": true,
+  "priorityScore": 95,
+  "priorityReason": "current Adobe India GTM TA leader; quantified proactive-hiring results; verified university and graduate pipeline"
+}

@@ -1,0 +1,14 @@
+{
+  "job_id": 26,
+  "company": "SAP India",
+  "generated_at": "2026-07-06T21:12:58.509939+00:00",
+  "posting_count": 1,
+  "postings": [
+    {
+      "title": "Marketing Analytics Associate / Digital Marketing Specialist",
+      "url": "https://jobs.sap.com/search/?createNewAlert=false&q=marketing+analytics&locName=Bangalore",
+      "score": "direct-dashboard"
+    }
+  ],
+  "index_html": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\apply-bot\\packets\\job_26\\index.html"
+}

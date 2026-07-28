@@ -1,0 +1,125 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: To Get Hired · Command Center
+        - heading "Overall Approach & Plan of Action" [level=1] [ref=e8]
+        - paragraph [ref=e9]: Every channel to schedule HR interviews — career pages, portals, LinkedIn DMs, cold email, references, and profile improvement — connected to your workspace results.
+      - generic [ref=e10]:
+        - generic [ref=e11]: SK
+        - generic [ref=e12]:
+          - strong [ref=e13]: V. Sai Kavshik
+          - text: AI GTM & Product Growth Operator · Bangalore
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: "122"
+          - generic [ref=e17]: Applications
+        - generic [ref=e18]:
+          - generic [ref=e19]: "31"
+          - generic [ref=e20]: Emails Sent
+        - generic [ref=e21]:
+          - generic [ref=e22]: "29"
+          - generic [ref=e23]: Primary Refs
+        - generic [ref=e24]:
+          - generic [ref=e25]: "41"
+          - generic [ref=e26]: Needs Human
+  - navigation [ref=e27]:
+    - generic [ref=e28]:
+      - button "Overview" [ref=e29] [cursor=pointer]
+      - button "Career Pages" [ref=e30] [cursor=pointer]
+      - button "Third-Party" [ref=e31] [cursor=pointer]
+      - button "LinkedIn DMs" [ref=e32] [cursor=pointer]
+      - button "Cold Email" [ref=e33] [cursor=pointer]
+      - button "References" [ref=e34] [cursor=pointer]
+      - button "Learning" [ref=e35] [cursor=pointer]
+      - button "Interview Prep" [ref=e36] [cursor=pointer]
+      - button "Tech Parks" [ref=e37] [cursor=pointer]
+  - main [ref=e38]:
+    - generic [ref=e156]:
+      - heading "References & Warm Intros" [level=2] [ref=e157]
+      - paragraph [ref=e158]: Complete important-contacts pool, conservatively split into Primary and Secondary references.
+      - generic [ref=e159]:
+        - generic [ref=e160]:
+          - generic [ref=e161]: "232"
+          - generic [ref=e162]: Total References
+        - generic [ref=e163]:
+          - generic [ref=e164]: "29"
+          - generic [ref=e165]: Primary References
+        - generic [ref=e166]:
+          - generic [ref=e167]: "203"
+          - generic [ref=e168]: Secondary References
+        - generic [ref=e169]:
+          - generic [ref=e170]: "206"
+          - generic [ref=e171]: vCards Analyzed
+        - generic [ref=e172]:
+          - generic [ref=e173]: "192"
+          - generic [ref=e174]: vCard Files
+      - generic [ref=e175]:
+        - strong [ref=e176]: "Primary:"
+        - text: Explicit referral/job/internship/HR evidence, or a relevant professional role with a warm/high-value connection signal.
+        - strong [ref=e177]: "Secondary:"
+        - text: Vendor, supplier, peer, or unclear contact retained for review and possible promotion. Tier changes are saved in this browser.
+    - generic [ref=e178]:
+      - generic [ref=e179]:
+        - generic [ref=e180]:
+          - heading "Reference Directory" [level=2] [ref=e181]
+          - paragraph [ref=e182]: 206 vCards plus chat-only contacts analyzed; 232 deduplicated references available. Search by person, role, organization, phone, email, or chat evidence.
+        - button "Reset Tier Changes" [disabled] [ref=e183] [cursor=pointer]
+      - searchbox "Search all references" [ref=e184]: Raja Ram
+    - generic [ref=e185]:
+      - heading "Primary References 1" [level=2] [ref=e3418]:
+        - text: Primary References
+        - generic [ref=e187]: "1"
+      - paragraph [ref=e188]: Warm, explicit, or role-relevant contacts to validate and approach first.
+      - table [ref=e3419]:
+        - rowgroup [ref=e3420]:
+          - row [ref=e3421]:
+            - columnheader "Contact" [ref=e3422]
+            - columnheader "Connection / Evidence" [ref=e3423]
+            - columnheader "Contact Details" [ref=e3424]
+            - columnheader "Source" [ref=e3425]
+            - columnheader "Tier" [ref=e3426]
+        - rowgroup [ref=e3427]:
+          - row [ref=e3428]:
+            - cell [ref=e3429]:
+              - strong [ref=e3430]: Raja Ram Uncle
+            - cell "Shri Ram uncle’s cousin; Nana contact Explicitly offered to refer the CV within Oracle and also to Google and Amazon. Manually identified in the chat as a warm or job-relevant reference." [ref=e3431]:
+              - text: Shri Ram uncle’s cousin; Nana contact
+              - generic [ref=e3432]: Explicitly offered to refer the CV within Oracle and also to Google and Amazon.
+              - generic [ref=e3433]: Manually identified in the chat as a warm or job-relevant reference.
+            - cell [ref=e3434]:
+              - link "+919600874477" [ref=e3435] [cursor=pointer]:
+                - /url: tel:+919600874477
+            - cell "Chat 2026-07-20" [ref=e3436]:
+              - generic [ref=e3437]: Chat
+              - generic [ref=e3438]: 2026-07-20
+            - cell "PRIMARY Move to Secondary" [ref=e3439]:
+              - generic [ref=e3440]: PRIMARY
+              - button "Move to Secondary" [ref=e3441] [cursor=pointer]
+    - generic [ref=e597]:
+      - heading "Secondary References 0" [level=2] [ref=e3442]:
+        - text: Secondary References
+        - generic [ref=e599]: "0"
+      - paragraph [ref=e600]: All remaining contacts are retained here for review and promotion when warranted.
+      - generic [ref=e601]: No contacts match this search.
+    - generic [ref=e3378]:
+      - heading "Sriram Mama Referral Tree" [level=2] [ref=e3379]
+      - paragraph [ref=e3380]: Broadridge, HCL, Mphasis, TCS, Accenture, SEZ officers
+      - img "Sriram Mama referral tree" [ref=e3381]
+      - generic [ref=e3382]: BroadridgeHCLMphasisTCSAccentureSEZ Officers
+      - generic [ref=e3383]:
+        - link "Open consolidated.md" [ref=e3384] [cursor=pointer]:
+          - /url: ../consolidated.md
+        - link "Tech Parks Report" [ref=e3385] [cursor=pointer]:
+          - /url: ../Reference Basis/Techparks & Companies consolidated Report.md
+    - generic [ref=e3386]:
+      - heading "Referral Outcomes Tracker" [level=2] [ref=e3387]
+      - paragraph [ref=e3388]: Contact → company introduced → interview scheduled?
+      - button "+ Add Outcome" [ref=e3390] [cursor=pointer]
+  - contentinfo [ref=e153]:
+    - text: "Overall Approach Dashboard · Snapshot: 7/25/2026, 5:01:16 AM ·"
+    - link "Cold Email" [ref=e154] [cursor=pointer]:
+      - /url: http://localhost:5174
+    - text: ·
+    - link "Next.js Dashboard" [ref=e155] [cursor=pointer]:
+      - /url: http://localhost:3000

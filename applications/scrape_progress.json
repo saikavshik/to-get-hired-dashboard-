@@ -1,0 +1,1005 @@
+{
+  "completed": {
+    "1": {
+      "id": 1,
+      "company": "HubSpot",
+      "role": "Growth Marketing Associate / Demand Generation Analyst",
+      "folder": "HubSpot__Growth_Marketing_Associate_Demand_Generation_Analyst",
+      "scrape_status": "partial",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\HubSpot__Growth_Marketing_Associate_Demand_Generation_Analyst\\VSaiKavshik_ATS_CV__HubSpot.pdf",
+      "status": "ok"
+    },
+    "2": {
+      "id": 2,
+      "company": "Shopify",
+      "role": "Growth Marketing Analyst / Performance Marketing Associate",
+      "folder": "Shopify__Growth_Marketing_Analyst_Performance_Marketing_Associate",
+      "scrape_status": "resolved",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Shopify__Growth_Marketing_Analyst_Performance_Marketing_Associate\\VSaiKavshik_ATS_CV__Shopify.pdf",
+      "status": "ok"
+    },
+    "3": {
+      "id": 3,
+      "company": "Databricks",
+      "role": "Marketing Manager -- AI Solutions / Growth Marketing",
+      "folder": "Databricks__Marketing_Manager_--_AI_Solutions_Growth_Marketing",
+      "scrape_status": "partial",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Databricks__Marketing_Manager_--_AI_Solutions_Growth_Marketing\\VSaiKavshik_ATS_CV__Databricks.pdf",
+      "status": "ok"
+    },
+    "4": {
+      "id": 4,
+      "company": "Snowflake",
+      "role": "Digital Marketing Analyst / Growth Marketing Associate",
+      "folder": "Snowflake__Digital_Marketing_Analyst_Growth_Marketing_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Snowflake__Digital_Marketing_Analyst_Growth_Marketing_Associate\\VSaiKavshik_ATS_CV__Snowflake.pdf",
+      "status": "ok"
+    },
+    "5": {
+      "id": 5,
+      "company": "Twilio",
+      "role": "Growth Marketing Manager / Digital Marketing Analyst",
+      "folder": "Twilio__Growth_Marketing_Manager_Digital_Marketing_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Twilio__Growth_Marketing_Manager_Digital_Marketing_Analyst\\VSaiKavshik_ATS_CV__Twilio.pdf",
+      "status": "ok"
+    },
+    "6": {
+      "id": 6,
+      "company": "Stripe",
+      "role": "Marketing Analyst / Growth Marketing Associate",
+      "folder": "Stripe__Marketing_Analyst_Growth_Marketing_Associate",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Stripe__Marketing_Analyst_Growth_Marketing_Associate\\VSaiKavshik_ATS_CV__Stripe.pdf",
+      "status": "ok"
+    },
+    "7": {
+      "id": 7,
+      "company": "Zoho Corporation",
+      "role": "Digital Marketing Specialist / MarTech Analyst",
+      "folder": "Zoho_Corporation__Digital_Marketing_Specialist_MarTech_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Zoho_Corporation__Digital_Marketing_Specialist_MarTech_Analyst\\VSaiKavshik_ATS_CV__Zoho.pdf",
+      "status": "ok"
+    },
+    "8": {
+      "id": 8,
+      "company": "Google (USA)",
+      "role": "Associate Marketing Manager -- Growth",
+      "folder": "Google_USA__Associate_Marketing_Manager_--_Growth",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Google_USA__Associate_Marketing_Manager_--_Growth\\VSaiKavshik_ATS_CV__Google.pdf",
+      "status": "ok"
+    },
+    "9": {
+      "id": 9,
+      "company": "Meta (USA)",
+      "role": "Marketing Science Analyst / Growth Marketing",
+      "folder": "Meta_USA__Marketing_Science_Analyst_Growth_Marketing",
+      "scrape_status": "partial",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Meta_USA__Marketing_Science_Analyst_Growth_Marketing\\VSaiKavshik_ATS_CV__Meta.pdf",
+      "status": "ok"
+    },
+    "10": {
+      "id": 10,
+      "company": "Amazon (USA)",
+      "role": "Marketing Manager / Growth Analyst (Amazon Ads)",
+      "folder": "Amazon_USA__Marketing_Manager_Growth_Analyst_Amazon_Ads",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_USA__Marketing_Manager_Growth_Analyst_Amazon_Ads\\VSaiKavshik_ATS_CV__Amazon.pdf",
+      "status": "ok"
+    },
+    "11": {
+      "id": 11,
+      "company": "Salesforce (USA)",
+      "role": "Marketing Cloud Associate / Growth Marketing",
+      "folder": "Salesforce_USA__Marketing_Cloud_Associate_Growth_Marketing",
+      "scrape_status": "resolved",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Salesforce_USA__Marketing_Cloud_Associate_Growth_Marketing\\VSaiKavshik_ATS_CV__Salesforce.pdf",
+      "status": "ok"
+    },
+    "12": {
+      "id": 12,
+      "company": "Adobe (USA)",
+      "role": "Digital Marketing Analyst / Marketing Science",
+      "folder": "Adobe_USA__Digital_Marketing_Analyst_Marketing_Science",
+      "scrape_status": "partial",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Adobe_USA__Digital_Marketing_Analyst_Marketing_Science\\VSaiKavshik_ATS_CV__Adobe.pdf",
+      "status": "ok"
+    },
+    "13": {
+      "id": 13,
+      "company": "Google (UK)",
+      "role": "Marketing Analyst / Growth Associate",
+      "folder": "Google_UK__Marketing_Analyst_Growth_Associate",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.812,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Google_UK__Marketing_Analyst_Growth_Associate\\VSaiKavshik_ATS_CV__Google.pdf",
+      "status": "ok"
+    },
+    "14": {
+      "id": 14,
+      "company": "Accenture Song (UK)",
+      "role": "Digital Marketing Consultant / Marketing AI Analyst",
+      "folder": "Accenture_Song_UK__Digital_Marketing_Consultant_Marketing_AI_Analyst",
+      "scrape_status": "resolved",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Accenture_Song_UK__Digital_Marketing_Consultant_Marketing_AI_Analyst\\VSaiKavshik_ATS_CV__Accenture.pdf",
+      "status": "ok"
+    },
+    "15": {
+      "id": 15,
+      "company": "WPP Wavemaker (UK)",
+      "role": "Performance Marketing Executive / Analytics Graduate",
+      "folder": "WPP_Wavemaker_UK__Performance_Marketing_Executive_Analytics_Graduate",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.824,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\WPP_Wavemaker_UK__Performance_Marketing_Executive_Analytics_Graduate\\VSaiKavshik_ATS_CV__WPP.pdf",
+      "status": "ok"
+    },
+    "16": {
+      "id": 16,
+      "company": "Deloitte Digital (UK)",
+      "role": "Analyst -- Marketing and Customer Strategy",
+      "folder": "Deloitte_Digital_UK__Analyst_--_Marketing_and_Customer_Strategy",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_Digital_UK__Analyst_--_Marketing_and_Customer_Strategy\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "17": {
+      "id": 17,
+      "company": "Amazon (Canada)",
+      "role": "Marketing Manager / Digital Marketing Analyst",
+      "folder": "Amazon_Canada__Marketing_Manager_Digital_Marketing_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_Canada__Marketing_Manager_Digital_Marketing_Analyst\\VSaiKavshik_ATS_CV__Amazon.pdf",
+      "status": "ok"
+    },
+    "18": {
+      "id": 18,
+      "company": "Shopify (Canada)",
+      "role": "Growth Marketing Analyst -- Canada Office",
+      "folder": "Shopify_Canada__Growth_Marketing_Analyst_--_Canada_Office",
+      "scrape_status": "resolved",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Shopify_Canada__Growth_Marketing_Analyst_--_Canada_Office\\VSaiKavshik_ATS_CV__Shopify.pdf",
+      "status": "ok"
+    },
+    "19": {
+      "id": 19,
+      "company": "Deloitte Canada",
+      "role": "Business Analyst -- Marketing Analytics / AI Consulting",
+      "folder": "Deloitte_Canada__Business_Analyst_--_Marketing_Analytics_AI_Consulting",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_Canada__Business_Analyst_--_Marketing_Analytics_AI_Consulting\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "20": {
+      "id": 20,
+      "company": "SAP (Prague)",
+      "role": "Digital Marketing Specialist / Marketing Technology Analyst",
+      "folder": "SAP_Prague__Digital_Marketing_Specialist_Marketing_Technology_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\SAP_Prague__Digital_Marketing_Specialist_Marketing_Technology_Analyst\\VSaiKavshik_ATS_CV__SAP.pdf",
+      "status": "ok"
+    },
+    "21": {
+      "id": 21,
+      "company": "Accenture (Prague)",
+      "role": "Digital Marketing Analyst / Marketing AI Consultant",
+      "folder": "Accenture_Prague__Digital_Marketing_Analyst_Marketing_AI_Consultant",
+      "scrape_status": "resolved",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Accenture_Prague__Digital_Marketing_Analyst_Marketing_AI_Consultant\\VSaiKavshik_ATS_CV__Accenture.pdf",
+      "status": "ok"
+    },
+    "22": {
+      "id": 22,
+      "company": "Oracle (Prague)",
+      "role": "Marketing Analyst / Digital Marketing Specialist",
+      "folder": "Oracle_Prague__Marketing_Analyst_Digital_Marketing_Specialist",
+      "scrape_status": "fallback_metadata",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Oracle_Prague__Marketing_Analyst_Digital_Marketing_Specialist\\VSaiKavshik_ATS_CV__Oracle.pdf",
+      "status": "ok"
+    },
+    "23": {
+      "id": 23,
+      "company": "Amazon (Prague)",
+      "role": "Digital Marketing Analyst / Growth Associate",
+      "folder": "Amazon_Prague__Digital_Marketing_Analyst_Growth_Associate",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_Prague__Digital_Marketing_Analyst_Growth_Associate\\VSaiKavshik_ATS_CV__Amazon.pdf",
+      "status": "ok"
+    },
+    "24": {
+      "id": 24,
+      "company": "Microsoft India",
+      "role": "Digital Marketing Manager / Growth Marketing Associate",
+      "folder": "Microsoft_India__Digital_Marketing_Manager_Growth_Marketing_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Microsoft_India__Digital_Marketing_Manager_Growth_Marketing_Associate\\VSaiKavshik_ATS_CV__Microsoft.pdf",
+      "status": "ok"
+    },
+    "25": {
+      "id": 25,
+      "company": "Salesforce India",
+      "role": "Marketing Cloud / Growth Marketing Associate",
+      "folder": "Salesforce_India__Marketing_Cloud_Growth_Marketing_Associate",
+      "scrape_status": "resolved",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Salesforce_India__Marketing_Cloud_Growth_Marketing_Associate\\VSaiKavshik_ATS_CV__Salesforce.pdf",
+      "status": "ok"
+    },
+    "26": {
+      "id": 26,
+      "company": "SAP India",
+      "role": "Marketing Analytics Associate / Digital Marketing Specialist",
+      "folder": "SAP_India__Marketing_Analytics_Associate_Digital_Marketing_Specialist",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\SAP_India__Marketing_Analytics_Associate_Digital_Marketing_Specialist\\VSaiKavshik_ATS_CV__SAP.pdf",
+      "status": "ok"
+    },
+    "27": {
+      "id": 27,
+      "company": "Razorpay",
+      "role": "Growth Marketing Manager / Performance Marketing Lead",
+      "folder": "Razorpay__Growth_Marketing_Manager_Performance_Marketing_Lead",
+      "scrape_status": "partial",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Razorpay__Growth_Marketing_Manager_Performance_Marketing_Lead\\VSaiKavshik_ATS_CV__Razorpay.pdf",
+      "status": "ok"
+    },
+    "28": {
+      "id": 28,
+      "company": "PhonePe",
+      "role": "Digital Marketing Analyst / Performance Marketing Specialist",
+      "folder": "PhonePe__Digital_Marketing_Analyst_Performance_Marketing_Specialist",
+      "scrape_status": "partial",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\PhonePe__Digital_Marketing_Analyst_Performance_Marketing_Specialist\\VSaiKavshik_ATS_CV__PhonePe.pdf",
+      "status": "ok"
+    },
+    "29": {
+      "id": 29,
+      "company": "Swiggy",
+      "role": "Growth Marketing Associate / Performance Marketing Analyst",
+      "folder": "Swiggy__Growth_Marketing_Associate_Performance_Marketing_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Swiggy__Growth_Marketing_Associate_Performance_Marketing_Analyst\\VSaiKavshik_ATS_CV__Swiggy.pdf",
+      "status": "ok"
+    },
+    "30": {
+      "id": 30,
+      "company": "Flipkart",
+      "role": "Marketing Manager -- Growth & Performance",
+      "folder": "Flipkart__Marketing_Manager_--_Growth_Performance",
+      "scrape_status": "partial",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Flipkart__Marketing_Manager_--_Growth_Performance\\VSaiKavshik_ATS_CV__Flipkart.pdf",
+      "status": "ok"
+    },
+    "31": {
+      "id": 31,
+      "company": "Freshworks",
+      "role": "Growth Marketing Associate / Marketing Analytics Analyst",
+      "folder": "Freshworks__Growth_Marketing_Associate_Marketing_Analytics_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Freshworks__Growth_Marketing_Associate_Marketing_Analytics_Analyst\\VSaiKavshik_ATS_CV__Freshworks.pdf",
+      "status": "ok"
+    },
+    "32": {
+      "id": 32,
+      "company": "Meesho",
+      "role": "Growth Marketing Manager / Performance Marketing Lead",
+      "folder": "Meesho__Growth_Marketing_Manager_Performance_Marketing_Lead",
+      "scrape_status": "partial",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Meesho__Growth_Marketing_Manager_Performance_Marketing_Lead\\VSaiKavshik_ATS_CV__Meesho.pdf",
+      "status": "ok"
+    },
+    "33": {
+      "id": 33,
+      "company": "CRED",
+      "role": "Digital Marketing Analyst / Performance Marketing Associate",
+      "folder": "CRED__Digital_Marketing_Analyst_Performance_Marketing_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\CRED__Digital_Marketing_Analyst_Performance_Marketing_Associate\\VSaiKavshik_ATS_CV__CRED.pdf",
+      "status": "ok"
+    },
+    "34": {
+      "id": 34,
+      "company": "Zepto",
+      "role": "Growth Marketing Analyst / Performance Marketing Associate",
+      "folder": "Zepto__Growth_Marketing_Analyst_Performance_Marketing_Associate",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Zepto__Growth_Marketing_Analyst_Performance_Marketing_Associate\\VSaiKavshik_ATS_CV__Zepto.pdf",
+      "status": "ok"
+    },
+    "35": {
+      "id": 35,
+      "company": "Groww",
+      "role": "Digital Marketing Analyst / Growth Marketing Associate",
+      "folder": "Groww__Digital_Marketing_Analyst_Growth_Marketing_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Groww__Digital_Marketing_Analyst_Growth_Marketing_Associate\\VSaiKavshik_ATS_CV__Groww.pdf",
+      "status": "ok"
+    },
+    "36": {
+      "id": 36,
+      "company": "Google India",
+      "role": "Associate Marketing Manager -- Growth & Performance",
+      "folder": "Google_India__Associate_Marketing_Manager_--_Growth_Performance",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Google_India__Associate_Marketing_Manager_--_Growth_Performance\\VSaiKavshik_ATS_CV__Google.pdf",
+      "status": "ok"
+    },
+    "37": {
+      "id": 37,
+      "company": "Meta India",
+      "role": "Marketing Science Partner / Growth Analyst",
+      "folder": "Meta_India__Marketing_Science_Partner_Growth_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Meta_India__Marketing_Science_Partner_Growth_Analyst\\VSaiKavshik_ATS_CV__Meta.pdf",
+      "status": "ok"
+    },
+    "38": {
+      "id": 38,
+      "company": "Amazon India",
+      "role": "Marketing Manager -- Performance & Growth (AWS / Prime / Amazon Ads)",
+      "folder": "Amazon_India__Marketing_Manager_--_Performance_Growth_AWS_Prime_Amazon_Ads",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_India__Marketing_Manager_--_Performance_Growth_AWS_Prime_Amazon_Ads\\VSaiKavshik_ATS_CV__Amazon.pdf",
+      "status": "ok"
+    },
+    "39": {
+      "id": 39,
+      "company": "Apple India",
+      "role": "Digital Marketing Analyst",
+      "folder": "Apple_India__Digital_Marketing_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.824,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Apple_India__Digital_Marketing_Analyst\\VSaiKavshik_ATS_CV__Apple.pdf",
+      "status": "ok"
+    },
+    "40": {
+      "id": 40,
+      "company": "Netflix India",
+      "role": "Growth Marketing Associate / Marketing Analyst",
+      "folder": "Netflix_India__Growth_Marketing_Associate_Marketing_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.867,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Netflix_India__Growth_Marketing_Associate_Marketing_Analyst\\VSaiKavshik_ATS_CV__Netflix.pdf",
+      "status": "ok"
+    },
+    "41": {
+      "id": 41,
+      "company": "Zomato",
+      "role": "Growth Marketing Manager / Performance Marketing Analyst",
+      "folder": "Zomato__Growth_Marketing_Manager_Performance_Marketing_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Zomato__Growth_Marketing_Manager_Performance_Marketing_Analyst\\VSaiKavshik_ATS_CV__Zomato.pdf",
+      "status": "ok"
+    },
+    "42": {
+      "id": 42,
+      "company": "Adobe India",
+      "role": "Digital Marketing Analyst / Marketing Insights Analyst",
+      "folder": "Adobe_India__Digital_Marketing_Analyst_Marketing_Insights_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Adobe_India__Digital_Marketing_Analyst_Marketing_Insights_Analyst\\VSaiKavshik_ATS_CV__Adobe.pdf",
+      "status": "ok"
+    },
+    "43": {
+      "id": 43,
+      "company": "McKinsey & Company",
+      "role": "Business Analyst (Marketing & Sales / Digital practice)",
+      "folder": "McKinsey_Company__Business_Analyst_Marketing_Sales_Digital_practice",
+      "scrape_status": "resolved",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\McKinsey_Company__Business_Analyst_Marketing_Sales_Digital_practice\\VSaiKavshik_ATS_CV__McKinsey.pdf",
+      "status": "ok"
+    },
+    "44": {
+      "id": 44,
+      "company": "BCG (Boston Consulting Group)",
+      "role": "Associate / Junior Consultant -- Marketing & Digital",
+      "folder": "BCG_Boston_Consulting_Group__Associate_Junior_Consultant_--_Marketing_Digital",
+      "scrape_status": "resolved",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\BCG_Boston_Consulting_Group__Associate_Junior_Consultant_--_Marketing_Digital\\VSaiKavshik_ATS_CV__BCG.pdf",
+      "status": "ok"
+    },
+    "45": {
+      "id": 45,
+      "company": "Accenture India (Song Practice)",
+      "role": "Analyst -- Digital Marketing / AI & Analytics",
+      "folder": "Accenture_India_Song_Practice__Analyst_--_Digital_Marketing_AI_Analytics",
+      "scrape_status": "partial",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Accenture_India_Song_Practice__Analyst_--_Digital_Marketing_AI_Analytics\\VSaiKavshik_ATS_CV__Accenture.pdf",
+      "status": "ok"
+    },
+    "46": {
+      "id": 46,
+      "company": "Deloitte India",
+      "role": "Analyst -- Marketing Analytics / AI Consulting",
+      "folder": "Deloitte_India__Analyst_--_Marketing_Analytics_AI_Consulting",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Analyst_--_Marketing_Analytics_AI_Consulting\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "47": {
+      "id": 47,
+      "company": "IBM India (iX)",
+      "role": "Digital Marketing Analyst / AI Marketing Consultant",
+      "folder": "IBM_India_iX__Digital_Marketing_Analyst_AI_Marketing_Consultant",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\IBM_India_iX__Digital_Marketing_Analyst_AI_Marketing_Consultant\\VSaiKavshik_ATS_CV__IBM.pdf",
+      "status": "ok"
+    },
+    "48": {
+      "id": 48,
+      "company": "Publicis Sapient India",
+      "role": "Digital Strategy Analyst / Performance Marketing Associate",
+      "folder": "Publicis_Sapient_India__Digital_Strategy_Analyst_Performance_Marketing_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Publicis_Sapient_India__Digital_Strategy_Analyst_Performance_Marketing_Associate\\VSaiKavshik_ATS_CV__Publicis.pdf",
+      "status": "ok"
+    },
+    "49": {
+      "id": 49,
+      "company": "American Express India",
+      "role": "Digital Marketing Analyst / Customer Acquisition Analyst",
+      "folder": "American_Express_India__Digital_Marketing_Analyst_Customer_Acquisition_Analyst",
+      "scrape_status": "partial",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\American_Express_India__Digital_Marketing_Analyst_Customer_Acquisition_Analyst\\VSaiKavshik_ATS_CV__American.pdf",
+      "status": "ok"
+    },
+    "50": {
+      "id": 50,
+      "company": "Intuit India",
+      "role": "Growth Marketing Manager / Product Marketing Analyst",
+      "folder": "Intuit_India__Growth_Marketing_Manager_Product_Marketing_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Intuit_India__Growth_Marketing_Manager_Product_Marketing_Analyst\\VSaiKavshik_ATS_CV__Intuit.pdf",
+      "status": "ok"
+    },
+    "51": {
+      "id": 51,
+      "company": "Target India",
+      "role": "Marketing Technology Analyst / Digital Growth Associate",
+      "folder": "Target_India__Marketing_Technology_Analyst_Digital_Growth_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Target_India__Marketing_Technology_Analyst_Digital_Growth_Associate\\VSaiKavshik_ATS_CV__Target.pdf",
+      "status": "ok"
+    },
+    "52": {
+      "id": 52,
+      "company": "WPP India (GroupM / Wavemaker)",
+      "role": "Performance Marketing Executive / Programmatic Analyst",
+      "folder": "WPP_India_GroupM_Wavemaker__Performance_Marketing_Executive_Programmatic_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\WPP_India_GroupM_Wavemaker__Performance_Marketing_Executive_Programmatic_Analyst\\VSaiKavshik_ATS_CV__WPP.pdf",
+      "status": "ok"
+    },
+    "53": {
+      "id": 53,
+      "company": "Dentsu India (iProspect / Merkle)",
+      "role": "Performance Marketing Analyst / Growth Analyst",
+      "folder": "Dentsu_India_iProspect_Merkle__Performance_Marketing_Analyst_Growth_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Dentsu_India_iProspect_Merkle__Performance_Marketing_Analyst_Growth_Analyst\\VSaiKavshik_ATS_CV__Dentsu.pdf",
+      "status": "ok"
+    },
+    "54": {
+      "id": 54,
+      "company": "Deloitte India",
+      "role": "Digital Marketing Consultant",
+      "folder": "Deloitte_India__Digital_Marketing_Consultant",
+      "scrape_status": "resolved",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Digital_Marketing_Consultant\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "55": {
+      "id": 55,
+      "company": "Deloitte India",
+      "role": "Growth Strategy Analyst",
+      "folder": "Deloitte_India__Growth_Strategy_Analyst",
+      "scrape_status": "resolved",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Growth_Strategy_Analyst\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "56": {
+      "id": 56,
+      "company": "Deloitte India",
+      "role": "Performance Marketing Analyst",
+      "folder": "Deloitte_India__Performance_Marketing_Analyst",
+      "scrape_status": "partial",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Performance_Marketing_Analyst\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "57": {
+      "id": 57,
+      "company": "Deloitte India",
+      "role": "Management Consultant Analyst",
+      "folder": "Deloitte_India__Management_Consultant_Analyst",
+      "scrape_status": "resolved",
+      "coverage": 0.722,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Management_Consultant_Analyst\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "1001": {
+      "id": 1001,
+      "company": "Accenture Song",
+      "role": "AI Marketing Strategist / GTM Consultant (Entry)",
+      "folder": "Accenture_Song__AI_Marketing_Strategist_GTM_Consultant_Entry",
+      "scrape_status": "partial",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Accenture_Song__AI_Marketing_Strategist_GTM_Consultant_Entry\\VSaiKavshik_ATS_CV__Accenture.pdf",
+      "status": "ok"
+    },
+    "1002": {
+      "id": 1002,
+      "company": "Databricks",
+      "role": "AI Implementation Associate / Marketing Technology Analyst",
+      "folder": "Databricks__AI_Implementation_Associate_Marketing_Technology_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Databricks__AI_Implementation_Associate_Marketing_Technology_Analyst\\VSaiKavshik_ATS_CV__Databricks.pdf",
+      "status": "ok"
+    },
+    "1003": {
+      "id": 1003,
+      "company": "HubSpot",
+      "role": "AI Enablement Strategist / Marketing Automation Analyst",
+      "folder": "HubSpot__AI_Enablement_Strategist_Marketing_Automation_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\HubSpot__AI_Enablement_Strategist_Marketing_Automation_Analyst\\VSaiKavshik_ATS_CV__HubSpot.pdf",
+      "status": "ok"
+    },
+    "1004": {
+      "id": 1004,
+      "company": "IBM India",
+      "role": "AI Implementation Consultant / watsonx Marketing Associate",
+      "folder": "IBM_India__AI_Implementation_Consultant_watsonx_Marketing_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\IBM_India__AI_Implementation_Consultant_watsonx_Marketing_Associate\\VSaiKavshik_ATS_CV__IBM.pdf",
+      "status": "ok"
+    },
+    "1005": {
+      "id": 1005,
+      "company": "Salesforce India",
+      "role": "AI GTM Strategist / Marketing Cloud Implementation Analyst",
+      "folder": "Salesforce_India__AI_GTM_Strategist_Marketing_Cloud_Implementation_Analyst",
+      "scrape_status": "resolved",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Salesforce_India__AI_GTM_Strategist_Marketing_Cloud_Implementation_Analyst\\VSaiKavshik_ATS_CV__Salesforce.pdf",
+      "status": "ok"
+    },
+    "1006": {
+      "id": 1006,
+      "company": "Zoho Corporation",
+      "role": "AI Workflow Strategist / MarTech Implementation Analyst",
+      "folder": "Zoho_Corporation__AI_Workflow_Strategist_MarTech_Implementation_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Zoho_Corporation__AI_Workflow_Strategist_MarTech_Implementation_Analyst\\VSaiKavshik_ATS_CV__Zoho.pdf",
+      "status": "ok"
+    },
+    "1007": {
+      "id": 1007,
+      "company": "Freshworks",
+      "role": "AI Marketing Implementation Associate",
+      "folder": "Freshworks__AI_Marketing_Implementation_Associate",
+      "scrape_status": "partial",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Freshworks__AI_Marketing_Implementation_Associate\\VSaiKavshik_ATS_CV__Freshworks.pdf",
+      "status": "ok"
+    },
+    "1008": {
+      "id": 1008,
+      "company": "Razorpay",
+      "role": "Growth AI Strategist / Performance Marketing Analyst",
+      "folder": "Razorpay__Growth_AI_Strategist_Performance_Marketing_Analyst",
+      "scrape_status": "partial",
+      "coverage": 0.778,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Razorpay__Growth_AI_Strategist_Performance_Marketing_Analyst\\VSaiKavshik_ATS_CV__Razorpay.pdf",
+      "status": "ok"
+    },
+    "58": {
+      "id": 58,
+      "company": "Walmart Global Tech India",
+      "role": "Associate Product Manager / Marketing Analytics Analyst",
+      "folder": "Walmart_Global_Tech_India__Associate_Product_Manager_Marketing_Analytics_Analyst",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Walmart_Global_Tech_India__Associate_Product_Manager_Marketing_Analytics_Analyst\\VSaiKavshik_ATS_CV__Walmart.pdf",
+      "status": "ok"
+    },
+    "59": {
+      "id": 59,
+      "company": "Deloitte India",
+      "role": "AI & Data Analyst -- USI Practice",
+      "folder": "Deloitte_India__AI_Data_Analyst_--_USI_Practice",
+      "scrape_status": "fallback_metadata",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__AI_Data_Analyst_--_USI_Practice\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "60": {
+      "id": 60,
+      "company": "Deloitte India",
+      "role": "Technology Consulting Analyst",
+      "folder": "Deloitte_India__Technology_Consulting_Analyst",
+      "scrape_status": "resolved",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Technology_Consulting_Analyst\\VSaiKavshik_ATS_CV__Deloitte.pdf",
+      "status": "ok"
+    },
+    "2001": {
+      "id": 2001,
+      "company": "Drivetrain",
+      "role": "Associate - Growth Marketing",
+      "folder": "Drivetrain__Associate_-_Growth_Marketing",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Growth_Marketing\\VSaiKavshik_ATS_CV__Drivetrain.pdf",
+      "status": "ok"
+    },
+    "2002": {
+      "id": 2002,
+      "company": "Drivetrain",
+      "role": "Associate - Product Marketing",
+      "folder": "Drivetrain__Associate_-_Product_Marketing",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Product_Marketing\\VSaiKavshik_ATS_CV__Drivetrain.pdf",
+      "status": "ok"
+    },
+    "2003": {
+      "id": 2003,
+      "company": "CloudSEK",
+      "role": "Marketing Operations and Performance Analyst",
+      "folder": "CloudSEK__Marketing_Operations_and_Performance_Analyst",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\CloudSEK__Marketing_Operations_and_Performance_Analyst\\VSaiKavshik_ATS_CV__CloudSEK.pdf",
+      "status": "ok"
+    },
+    "2004": {
+      "id": 2004,
+      "company": "Scopely",
+      "role": "APAC Marketing Operations Manager",
+      "folder": "Scopely__APAC_Marketing_Operations_Manager",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Scopely__APAC_Marketing_Operations_Manager\\VSaiKavshik_ATS_CV__Scopely.pdf",
+      "status": "ok"
+    },
+    "2005": {
+      "id": 2005,
+      "company": "Shubhashray Housing India",
+      "role": "AI Native Marketing Lead",
+      "folder": "Shubhashray_Housing_India__AI_Native_Marketing_Lead",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Shubhashray_Housing_India__AI_Native_Marketing_Lead\\VSaiKavshik_ATS_CV__Shubhashray.pdf",
+      "status": "ok"
+    },
+    "2006": {
+      "id": 2006,
+      "company": "Saviynt",
+      "role": "AI Program Manager - Customer Experience",
+      "folder": "Saviynt__AI_Program_Manager_-_Customer_Experience",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Saviynt__AI_Program_Manager_-_Customer_Experience\\VSaiKavshik_ATS_CV__Saviynt.pdf",
+      "status": "ok"
+    },
+    "2007": {
+      "id": 2007,
+      "company": "Mindtickle",
+      "role": "Senior Field Marketing Associate",
+      "folder": "Mindtickle__Senior_Field_Marketing_Associate",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Mindtickle__Senior_Field_Marketing_Associate\\VSaiKavshik_ATS_CV__Mindtickle.pdf",
+      "status": "ok"
+    },
+    "3001": {
+      "id": 3001,
+      "company": "AlgoSec",
+      "role": "GTM Engineer, India",
+      "folder": "AlgoSec__GTM_Engineer_India",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\AlgoSec__GTM_Engineer_India\\VSaiKavshik_ATS_CV__AlgoSec.pdf",
+      "status": "ok"
+    },
+    "3002": {
+      "id": 3002,
+      "company": "Granicus",
+      "role": "Associate AI Solutions Advisor",
+      "folder": "Granicus__Associate_AI_Solutions_Advisor",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Granicus__Associate_AI_Solutions_Advisor\\VSaiKavshik_ATS_CV__Granicus.pdf",
+      "status": "ok"
+    },
+    "3003": {
+      "id": 3003,
+      "company": "CredHive",
+      "role": "Founder's Office - GTM",
+      "folder": "CredHive__Founders_Office_-_GTM",
+      "scrape_status": "verified_live",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\CredHive__Founders_Office_-_GTM\\VSaiKavshik_ATS_CV__CredHive.pdf",
+      "status": "ok"
+    },
+    "3004": {
+      "id": 3004,
+      "company": "SalesMonk.ai",
+      "role": "GTM Engineer",
+      "folder": "SalesMonkai__GTM_Engineer",
+      "scrape_status": "verified_live",
+      "coverage": 0.882,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\SalesMonkai__GTM_Engineer\\VSaiKavshik_ATS_CV__SalesMonkai.pdf",
+      "status": "ok"
+    },
+    "3005": {
+      "id": 3005,
+      "company": "10times",
+      "role": "Growth Engineer - AI GTM & Business Development",
+      "folder": "10times__Growth_Engineer_-_AI_GTM_Business_Development",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\10times__Growth_Engineer_-_AI_GTM_Business_Development\\VSaiKavshik_ATS_CV__10times.pdf",
+      "status": "ok"
+    },
+    "3006": {
+      "id": 3006,
+      "company": "Speechify",
+      "role": "Go-to-Market Engineer - Gurgaon, India",
+      "folder": "Speechify__Go-to-Market_Engineer_-_Gurgaon_India",
+      "scrape_status": "verified_live",
+      "coverage": 0.941,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Speechify__Go-to-Market_Engineer_-_Gurgaon_India\\VSaiKavshik_ATS_CV__Speechify.pdf",
+      "status": "ok"
+    },
+    "3007": {
+      "id": 3007,
+      "company": "Scalient",
+      "role": "Go-to-Market (GTM) Specialist",
+      "folder": "Scalient__Go-to-Market_GTM_Specialist",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Scalient__Go-to-Market_GTM_Specialist\\VSaiKavshik_ATS_CV__Scalient.pdf",
+      "status": "ok"
+    },
+    "4001": {
+      "id": 4001,
+      "company": "OpenAI",
+      "role": "GTM Enablement Lead",
+      "folder": "OpenAI__GTM_Enablement_Lead",
+      "scrape_status": "verified_live",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__GTM_Enablement_Lead\\VSaiKavshik_ATS_CV__OpenAI.pdf",
+      "status": "ok"
+    },
+    "4002": {
+      "id": 4002,
+      "company": "OpenAI",
+      "role": "Growth Marketing, Creative System and Optimization",
+      "folder": "OpenAI__Growth_Marketing_Creative_System_and_Optimization",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Growth_Marketing_Creative_System_and_Optimization\\VSaiKavshik_ATS_CV__OpenAI.pdf",
+      "status": "ok"
+    },
+    "4003": {
+      "id": 4003,
+      "company": "OpenAI",
+      "role": "GTM Growth Product Manager, Agentic Systems",
+      "folder": "OpenAI__GTM_Growth_Product_Manager_Agentic_Systems",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__GTM_Growth_Product_Manager_Agentic_Systems\\VSaiKavshik_ATS_CV__OpenAI.pdf",
+      "status": "ok"
+    },
+    "4004": {
+      "id": 4004,
+      "company": "OpenAI",
+      "role": "Developer Marketing Lead, India",
+      "folder": "OpenAI__Developer_Marketing_Lead_India",
+      "scrape_status": "verified_live",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Developer_Marketing_Lead_India\\VSaiKavshik_ATS_CV__OpenAI.pdf",
+      "status": "ok"
+    },
+    "4005": {
+      "id": 4005,
+      "company": "Anthropic",
+      "role": "Startup Partnerships - India",
+      "folder": "Anthropic__Startup_Partnerships_-_India",
+      "scrape_status": "verified_live",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Startup_Partnerships_-_India\\VSaiKavshik_ATS_CV__Anthropic.pdf",
+      "status": "ok"
+    },
+    "4006": {
+      "id": 4006,
+      "company": "Anthropic",
+      "role": "Product Manager, GTM Experiences",
+      "folder": "Anthropic__Product_Manager_GTM_Experiences",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Product_Manager_GTM_Experiences\\VSaiKavshik_ATS_CV__Anthropic.pdf",
+      "status": "ok"
+    },
+    "4007": {
+      "id": 4007,
+      "company": "Anthropic",
+      "role": "Product Manager, API Growth",
+      "folder": "Anthropic__Product_Manager_API_Growth",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Product_Manager_API_Growth\\VSaiKavshik_ATS_CV__Anthropic.pdf",
+      "status": "ok"
+    },
+    "4008": {
+      "id": 4008,
+      "company": "Anthropic",
+      "role": "Data Scientist, GTM",
+      "folder": "Anthropic__Data_Scientist_GTM",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Data_Scientist_GTM\\VSaiKavshik_ATS_CV__Anthropic.pdf",
+      "status": "ok"
+    },
+    "4009": {
+      "id": 4009,
+      "company": "Google",
+      "role": "Sales Operations Senior Associate",
+      "folder": "Google__Sales_Operations_Senior_Associate",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Google__Sales_Operations_Senior_Associate\\VSaiKavshik_ATS_CV__Google.pdf",
+      "status": "ok"
+    },
+    "4010": {
+      "id": 4010,
+      "company": "Google",
+      "role": "Strategy and Operations Senior Associate, APAC, Commercial Deals",
+      "folder": "Google__Strategy_and_Operations_Senior_Associate_APAC_Commercial_Deals",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Google__Strategy_and_Operations_Senior_Associate_APAC_Commercial_Deals\\VSaiKavshik_ATS_CV__Google.pdf",
+      "status": "ok"
+    },
+    "4011": {
+      "id": 4011,
+      "company": "Amazon",
+      "role": "Field Developer Marketing Manager, AWS Developer Experience",
+      "folder": "Amazon__Field_Developer_Marketing_Manager_AWS_Developer_Experience",
+      "scrape_status": "verified_live",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Field_Developer_Marketing_Manager_AWS_Developer_Experience\\VSaiKavshik_ATS_CV__Amazon.pdf",
+      "status": "ok"
+    },
+    "4012": {
+      "id": 4012,
+      "company": "Amazon",
+      "role": "Growth Marketing Manager, Amazon Fashion",
+      "folder": "Amazon__Growth_Marketing_Manager_Amazon_Fashion",
+      "scrape_status": "verified_live",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Growth_Marketing_Manager_Amazon_Fashion\\VSaiKavshik_ATS_CV__Amazon.pdf",
+      "status": "ok"
+    },
+    "4013": {
+      "id": 4013,
+      "company": "KPMG India",
+      "role": "Associate Consultant - Gen AI Business Analyst",
+      "folder": "KPMG_India__Associate_Consultant_-_Gen_AI_Business_Analyst",
+      "scrape_status": "verified_live",
+      "coverage": 0.889,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\KPMG_India__Associate_Consultant_-_Gen_AI_Business_Analyst\\VSaiKavshik_ATS_CV__KPMG.pdf",
+      "status": "ok"
+    },
+    "4014": {
+      "id": 4014,
+      "company": "KPMG India",
+      "role": "Analyst - Digital Strategy: Industry 4.0 and Emerging Tech",
+      "folder": "KPMG_India__Analyst_-_Digital_Strategy_Industry_40_and_Emerging_Tech",
+      "scrape_status": "verified_live",
+      "coverage": 0.944,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\KPMG_India__Analyst_-_Digital_Strategy_Industry_40_and_Emerging_Tech\\VSaiKavshik_ATS_CV__KPMG.pdf",
+      "status": "ok"
+    },
+    "4015": {
+      "id": 4015,
+      "company": "McKinsey & Company",
+      "role": "Capabilities & Insights Analyst - Life Sciences",
+      "folder": "McKinsey_Company__Capabilities_Insights_Analyst_-_Life_Sciences",
+      "scrape_status": "needs_review",
+      "coverage": 1.0,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\McKinsey_Company__Capabilities_Insights_Analyst_-_Life_Sciences\\VSaiKavshik_ATS_CV__McKinsey.pdf",
+      "status": "ok"
+    },
+    "4016": {
+      "id": 4016,
+      "company": "Mistral AI",
+      "role": "Associate AI Deployment Strategist",
+      "folder": "Mistral_AI__Associate_AI_Deployment_Strategist",
+      "scrape_status": "verified_live",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Mistral_AI__Associate_AI_Deployment_Strategist\\VSaiKavshik_ATS_CV__Mistral.pdf",
+      "status": "ok"
+    },
+    "4017": {
+      "id": 4017,
+      "company": "Mistral AI",
+      "role": "AI Deployment Strategist - Singapore",
+      "folder": "Mistral_AI__AI_Deployment_Strategist_-_Singapore",
+      "scrape_status": "verified_live",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Mistral_AI__AI_Deployment_Strategist_-_Singapore\\VSaiKavshik_ATS_CV__Mistral.pdf",
+      "status": "ok"
+    },
+    "4018": {
+      "id": 4018,
+      "company": "SpaceX",
+      "role": "Product Growth Strategy & Analytics Lead - Starlink",
+      "folder": "SpaceX__Product_Growth_Strategy_Analytics_Lead_-_Starlink",
+      "scrape_status": "needs_review",
+      "coverage": 0.833,
+      "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\SpaceX__Product_Growth_Strategy_Analytics_Lead_-_Starlink\\VSaiKavshik_ATS_CV__SpaceX.pdf",
+      "status": "ok"
+    }
+  },
+  "failed": {}
+}

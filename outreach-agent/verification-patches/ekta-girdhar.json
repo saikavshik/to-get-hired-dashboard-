@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Talent Acquisition Partner at KPMG | Hiring for Risk Advisory | Ex-Goldman Sachs",
+  "profileLocation": "Gurugram, Haryana, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms she is a KPMG Talent Acquisition Partner hiring for Risk Advisory.",
+    "Her stated ex-Goldman Sachs background provides a useful risk and financial-services hiring lens.",
+    "KPMG India's official careers and campus pages confirm active hiring and off-campus early-career routes."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_KPMG_RISK_ADVISORY_TA_PARTNER_CONFIRMED",
+    "note": "Direct recruiter for Risk Advisory; no unverified requisition is cited."
+  },
+  "roleVerification": {
+    "title": "KPMG India Risk Advisory Analyst/Associate pipeline",
+    "result": "CURRENT_PIPELINE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+    "url": "https://kpmg.com/in/en/careers.html",
+    "supportingUrl": "https://kpmg.com/in/en/careers/campus-recruitment.html",
+    "note": "Official pages confirm active hiring and an Early Careers team with off-campus routes; no specific junior Risk Advisory requisition was confirmed.",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "liveRole": "KPMG India Risk Advisory Analyst/Associate pipeline — correct current route requested",
+  "connectionNote": "Hi Ekta — your KPMG Risk Advisory hiring scope and ex-Goldman Sachs lens stood out. I’m a 2026 AI/ML grad exploring analyst routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Ekta — your Risk Advisory hiring scope and ex-Goldman Sachs lens stood out. I’m a 2026 AI/ML grad and founder; a ₹40K test generated a ₹2.75Cr pipeline. KPMG’s official careers pages confirm active and off-campus hiring, but I couldn’t verify a junior Risk Advisory req. Which Analyst/Associate route best fits analytics, controls or technology risk?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Ekta: I can share a one-page case showing hypothesis design, anomaly spotting and measurable risk/reward decisions. If no junior Risk Advisory role is open, which KPMG India early-career channel should I monitor?",
+  "followUpDmEdited": true,
+  "priorityScore": 87,
+  "priorityReason": "current KPMG Risk Advisory recruiter; official early-career pipeline; analytics and technology-risk alignment"
+}

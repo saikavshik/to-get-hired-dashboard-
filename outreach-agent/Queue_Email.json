@@ -1,0 +1,39 @@
+[
+  {
+    "id": "email:2d5a106bf128ded6",
+    "channel": "EMAIL",
+    "status": "DRAFT_CREATED",
+    "addedAt": "2026-07-25T01:13:11.915Z",
+    "lastSeenAt": "2026-07-28T11:38:42.786Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "APAC Campus Recruitment Team",
+    "email": "apaccampusrecruitment@blackrock.com",
+    "company": "BlackRock",
+    "tier": "",
+    "openRole": "2026 Fulltime Analyst Program APAC — 2-year rotational, Mumbai/Gurugram hubs — confirmed live",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 40,
+    "priorityReason": "relevant named contact",
+    "emailSubject": "India analyst route — 2026 AI/ML founder",
+    "emailBody": "Dear APAC Campus Recruitment Team,\n\nI’m a 2026 B.Tech CS (AI/ML) graduate from Presidency University Bengaluru and founder of QD & Co. LLP. Across 500+ B2B clients and 10,000+ projects, I’ve combined analytics, GTM execution, and operations; most recently I reduced CPL from ₹580 to ₹266 and built a ₹2.75 Cr+ pipeline from a ₹40K test.\n\nI reviewed BlackRock’s current early-career routes rather than assuming an older requisition is still active. Is there an India-based analyst, analytics, product strategy, growth, or business-management route appropriate for a 2026 graduate?\n\nI’d be grateful for the right program or team contact. My resume is attached.\n\nRegards,\nV. Sai Kavshik\nvsaikavshik2004@gmail.com\nlinkedin.com/in/v-s-kavshik",
+    "emailWordCount": 108,
+    "attachmentPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf",
+    "emailDraftEdited": true,
+    "roleVerification": {
+      "title": "BlackRock APAC 2027 Full-Time Analyst Program",
+      "result": "INDIA_ROUTE_NOT_CONFIRMED",
+      "url": "https://careers.blackrock.com/students-and-graduates-apac",
+      "eligibility": "Published APAC eligibility is September 2026 through August 2027 graduation; India availability was not confirmed on the current program page.",
+      "note": "Draft asks the official APAC campus team for the correct India route and does not claim eligibility.",
+      "verifiedAt": "2026-07-26T12:54:54.318Z"
+    },
+    "updatedAt": "2026-07-26T12:56:19.151Z",
+    "gmailDraftId": "r-4097773018947841872"
+  }
+]

@@ -1,0 +1,8 @@
+[2026-06-18T09:35:18Z] start id=1003 platform=generic url=https://www.hubspot.com/careers/jobs?q=ai+marketing
+[2026-06-18T09:36:23Z] listing links found: 472
+[2026-06-18T09:36:23Z] best match score=5.5 url=https://www.hubspot.com/products/crm/starter?hubs_content=www.hubspot.com/careers/jobs&hubs_content-cta=nav-solutions-smallbiz&q=ai+marketing
+[2026-06-18T09:36:31Z] detail scrape failed: Scrape ID: 019eda16-c1c9-772b-ae07-cb1db55ed79a
+'hubs_content-cta' is not recognized as an internal or external command,
+operable program or batch file.
+'q' is not recognized as an internal or external command,
+operable program or batch file.

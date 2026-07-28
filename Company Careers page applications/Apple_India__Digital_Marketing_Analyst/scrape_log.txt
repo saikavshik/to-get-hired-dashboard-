@@ -1,0 +1,6 @@
+[2026-06-14T06:12:19Z] start id=39 platform=apple url=https://jobs.apple.com/en-in/search?search=marketing+analyst&sort=newest&location=bangalore-IND
+[2026-06-14T06:14:08Z] listing scrape failed: Scrape ID: 019ec4c2-7c90-76e2-9bff-e87224ddb8ff
+=newestThe system cannot find the file specified.
+
+'location' is not recognized as an internal or external command,
+operable program or batch file.

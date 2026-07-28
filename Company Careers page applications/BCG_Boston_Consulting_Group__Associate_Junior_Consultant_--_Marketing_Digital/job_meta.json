@@ -1,0 +1,53 @@
+{
+  "id": 44,
+  "company": "BCG (Boston Consulting Group)",
+  "role": "Associate / Junior Consultant -- Marketing & Digital",
+  "url": "https://careers.bcg.com/job-search-results/?keyword=associate+marketing+digital",
+  "resolved_posting_url": "https://careers.bcg.com/global/en/job-search-results/?keyword=associate+marketing+digital#skipToMainContent",
+  "resolved_title": "https://careers.bcg.com/global/en/job-search-results/?keyword=associate+marketing+digital#skipToMainContent",
+  "match_score": 7.0,
+  "platform": "generic",
+  "scrape_status": "resolved",
+  "scraped_at": "2026-06-14T06:14:53Z",
+  "location": "Bangalore / Mumbai, India",
+  "salary": "18-26 LPA",
+  "job_type": "Strategy & Consulting",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (18-26 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "BCG X and BCG's Digital Advantage practice are hiring AI/ML + marketing hybrid profiles. Your real-world client delivery experience is rare for a fresher applicant. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:50.361728+00:00",
+  "job_id": 44,
+  "source": "career_page"
+}

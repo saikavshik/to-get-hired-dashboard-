@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Talent Acquisition at Adobe | Technology Hiring | Product & Design | Talent Sourcing | Ex-Publicis Sapient",
+  "profileLocation": "Bengaluru, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she works in Talent Acquisition at Adobe.",
+    "Her visible scope includes technology, product, design, and talent sourcing.",
+    "She is based in Bengaluru, aligning with the target geography."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_ADOBE_BENGALURU_TA_CONFIRMED",
+    "note": "Direct Bengaluru recruiter with technology, product, and design scope."
+  },
+  "roleVerification": {
+    "title": "Adobe India technical and non-technical university pipeline",
+    "result": "CURRENT_UNIVERSITY_GRADUATE_PIPELINE_NO_LIVE_ALIGNED_INDIA_REQ_CONFIRMED",
+    "url": "https://careers.adobe.com/us/en/university",
+    "note": "Official Adobe careers confirms technical and non-technical graduate routes. No aligned current India requisition is cited.",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "liveRole": "Adobe India technical, product, and graduate pipeline — correct route requested",
+  "connectionNote": "Hi Shruti — your Adobe technology, product and design hiring scope in Bengaluru caught my eye. I’m a 2026 AI/ML grad and founder. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Shruti — your Adobe technology, product and design hiring scope in Bengaluru caught my eye. I’m a 2026 AI/ML grad and founder; I cut CPL 54% and built a ₹2.75Cr pipeline from a ₹40K test. Adobe’s university page confirms technical and non-technical graduate routes, but no aligned India req is live. Could you point me to the right 2026 pipeline?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Shruti: I can share a one-page proof sheet connecting my AI/ML foundation with a 54% CPL reduction and ₹2.75Cr pipeline. If no aligned Adobe India graduate role is open, which Bengaluru talent stream should I monitor?",
+  "followUpDmEdited": true,
+  "priorityScore": 86,
+  "priorityReason": "current Adobe Bengaluru TA; technology, product, and design scope; verified graduate pipeline"
+}

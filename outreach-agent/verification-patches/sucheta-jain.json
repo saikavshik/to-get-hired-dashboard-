@@ -1,0 +1,38 @@
+{
+  "name": "Sucheta Jain",
+  "nameEdited": true,
+  "company": "Independent Consultant",
+  "companyEdited": true,
+  "profileHeadline": "Talent Acquisition Leader",
+  "profileLocation": "San Francisco Bay Area",
+  "profileFacts": [
+    "The authenticated LinkedIn profile identifies Sucheta Jain as a Talent Acquisition Leader.",
+    "Her current employer is Independent Consultant, not Meta.",
+    "Her profile is based in the San Francisco Bay Area and does not establish an India-specific Meta recruiting remit."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_SOURCE_CLASSIFICATION_STALE",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "contactVerification": {
+    "result": "STALE_META_CLASSIFICATION",
+    "note": "Do not use this contact as a Meta India recruiter."
+  },
+  "roleVerification": {
+    "title": "Meta India marketing or early-career pipeline",
+    "result": "CONTACT_ROUTE_STALE_NO_ROLE_CITED",
+    "url": "https://www.metacareers.com/jobs",
+    "note": "The source's Meta routing claim is contradicted by the current profile. No requisition is cited.",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "liveRole": "None — source contact classification is stale",
+  "connectionNote": "Hi Sucheta — your talent acquisition leadership background caught my eye. I’m a 2026 AI/ML grad and founder exploring early-career recruiting insights. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Sucheta — I noticed your current work as an independent talent acquisition consultant. I’m a 2026 AI/ML grad and founder building my early-career search thoughtfully. I won’t assume you recruit for Meta India; if you share general advice on approaching enterprise TA teams, I’d value it.",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Sucheta: no company-specific ask from me. I’d simply value one practical suggestion on how a 2026 AI/ML graduate with founder and growth-analytics evidence should approach enterprise recruiting teams.",
+  "followUpDmEdited": true,
+  "priorityScore": 0,
+  "priorityReason": "stale Meta classification; current independent consultant in the United States"
+}

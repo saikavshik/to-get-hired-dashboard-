@@ -1,0 +1,236 @@
+{
+  "url": "https://jobs.ashbyhq.com/openai/edcd9e30-f517-4810-b0e0-8e76d31b7d8e/application",
+  "title": "Developer Marketing Lead, India @ OpenAI",
+  "resultTextStart": "Developer Marketing Lead, India\nLocation\n\nIndia - Remote\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nRemote\n\nDepartment\n\nMarketing\n\nOverview\nApplication\nWe couldn't submit your application\n\nYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\n\nLearn more\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure",
+  "resultTextEnd": "Developer Marketing Lead, India\nLocation\n\nIndia - Remote\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nRemote\n\nDepartment\n\nMarketing\n\nOverview\nApplication\nWe couldn't submit your application\n\nYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\n\nLearn more\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure",
+  "preSubmitPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Developer_Marketing_Lead_India\\pre_submit_4004_OpenAI_Developer_Marketing_Lead_ready.png",
+  "resultPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Developer_Marketing_Lead_India\\submitted_or_blocked_4004_OpenAI_Developer_Marketing_Lead.png",
+  "validation": [
+    {
+      "index": 0,
+      "tag": "BUTTON",
+      "type": "button",
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Learn more",
+      "visible": true
+    }
+  ],
+  "responseLog": [
+    {
+      "url": "https://jobs.ashbyhq.com/openai/edcd9e30-f517-4810-b0e0-8e76d31b7d8e/application",
+      "status": 200
+    },
+    {
+      "url": "https://app.ashbyhq.com/api/images/org-theme-logo/0c0ad039-c59c-4f86-b7ea-e7bebb8a8041/33531299-c352-4642-8992-b14bae985251/96d48c94-ecca-4519-887a-44950b1fd145.png",
+      "status": 200
+    },
+    {
+      "url": "https://app.ashbyhq.com/api/images/org-theme-wordmark/0c0ad039-c59c-4f86-b7ea-e7bebb8a8041/33531299-c352-4642-8992-b14bae985251/78e5ec79-7459-49b6-9618-340689c89888.png",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/84c0d4c2aa3559e181fa314b47e41304c41ee939/fonts/WhitneySSm/WhitneySSm.css",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/84c0d4c2aa3559e181fa314b47e41304c41ee939/fonts/WhitneySSm/woff2/WhitneySSm-Book_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/84c0d4c2aa3559e181fa314b47e41304c41ee939/fonts/WhitneySSm/woff2/WhitneySSm-Medium_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/84c0d4c2aa3559e181fa314b47e41304c41ee939/.vite/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/84c0d4c2aa3559e181fa314b47e41304c41ee939/fonts/WhitneySSm/woff2/WhitneySSm-Semibold_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/84c0d4c2aa3559e181fa314b47e41304c41ee939/assets/index-DwaJShSF.css",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/84c0d4c2aa3559e181fa314b47e41304c41ee939/assets/index-BxsS7Pm4.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/84c0d4c2aa3559e181fa314b47e41304c41ee939/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiJobPosting",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiAutocompleteGeoLocation",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api.js?render=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&onload=onLoadReCaptcha",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiCreateFileUploadHandle",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/recaptcha__en.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&co=aHR0cHM6Ly9qb2JzLmFzaGJ5aHEuY29tOjQ0Mw..&hl=en&v=A7KpaEASfhDcK0nXxgQEyyYv&size=invisible&anchor-ms=20000&execute-ms=30000&cb=ktlilf192fok",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/styles__ltr.css",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/recaptcha__en.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/webworker.js?hl=en&v=A7KpaEASfhDcK0nXxgQEyyYv",
+      "status": 200
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/releases/A7KpaEASfhDcK0nXxgQEyyYv/recaptcha__en.js",
+      "status": 200
+    },
+    {
+      "url": "https://ashbyhq-infra-prd-main-app-uploaded-files-us-east-1.s3.us-east-1.amazonaws.com/",
+      "status": 204
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValueToFile",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiAutocompleteGeoLocation",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/84c0d4c2aa3559e181fa314b47e41304c41ee939/fonts/WhitneySSm/woff2/WhitneySSm-Bold_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/reload?k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/c62f4d97-c620-4802-a9b0-eb809ad01476",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/059d08a4-0568-47de-94e4-f23598e2530b",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/e65af480-15e0-4571-aff2-2cb3201bdafe",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/477e963a-95df-4a91-9987-c2a4190d9900",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/9d82d27a-dd1a-4150-b3c0-12564f6e3198",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/33189d27-4be7-4ca9-ba75-d54c2ff559a4",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/8982c362-0b34-49d7-b93b-7e3c920d7c17",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/47f71f71-9b31-4d02-b33d-81bdf66c1d71",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/0d444d1d-8e7a-4c9b-a31e-b58c444d3f29",
+      "status": 200
+    },
+    {
+      "url": "https://www.recaptcha.net/recaptcha/api2/clr?k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSubmitSingleApplicationFormAction",
+      "status": 200
+    }
+  ],
+  "submitted": false,
+  "blocked": true
+}

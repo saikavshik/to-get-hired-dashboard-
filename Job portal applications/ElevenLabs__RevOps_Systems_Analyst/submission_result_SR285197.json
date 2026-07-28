@@ -1,0 +1,196 @@
+{
+  "url": "https://jobs.ashbyhq.com/elevenlabs/b92059ea-d71f-4eef-a184-8510265752fb/application",
+  "title": "Systems Architect @ ElevenLabs",
+  "resultTextStart": "Systems Architect\nLocation\n\nUnited Kingdom; Australia; Brazil; Bulgaria; Canada; Denmark; France; Germany; India; Ireland; Italy; Mexico; Netherlands; Poland; Portugal; Singapore; Sofia; Spain; Sweden; UAE ; Ukraine; United States; Warsaw\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nRemote\n\nDepartment\n\nOperations\nFinance\n\nOverview\nApplication\nWe couldn't submit your application\n\nYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\n\nLearn more\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure",
+  "resultTextEnd": "Systems Architect\nLocation\n\nUnited Kingdom; Australia; Brazil; Bulgaria; Canada; Denmark; France; Germany; India; Ireland; Italy; Mexico; Netherlands; Poland; Portugal; Singapore; Sofia; Spain; Sweden; UAE ; Ukraine; United States; Warsaw\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nRemote\n\nDepartment\n\nOperations\nFinance\n\nOverview\nApplication\nWe couldn't submit your application\n\nYour application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again.\n\nLearn more\nPowered by \n\nPrivacy PolicySecurityVulnerability Disclosure",
+  "preSubmitPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\ElevenLabs__RevOps_Systems_Analyst\\pre_submit_SR285197_ElevenLabs_ready.png",
+  "resultPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\ElevenLabs__RevOps_Systems_Analyst\\submitted_or_blocked_SR285197_ElevenLabs.png",
+  "validation": [
+    {
+      "index": 0,
+      "tag": "BUTTON",
+      "type": "button",
+      "name": null,
+      "id": "",
+      "required": false,
+      "disabled": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "text": "Learn more",
+      "visible": true
+    }
+  ],
+  "responseLog": [
+    {
+      "url": "https://jobs.ashbyhq.com/elevenlabs/b92059ea-d71f-4eef-a184-8510265752fb",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/1770eb0f640137d98033251aa88701137701cacd/fonts/WhitneySSm/WhitneySSm.css",
+      "status": 200
+    },
+    {
+      "url": "https://app.ashbyhq.com/api/images/org-theme-logo/a111821f-6b7a-4825-ad50-c1f4588cd23c/06270063-b4fc-4fa2-a5c7-ca4da452a217/99ed4e54-4fbd-4739-bc74-f63082b2c9ac.png",
+      "status": 200
+    },
+    {
+      "url": "https://app.ashbyhq.com/api/images/org-theme-wordmark/a111821f-6b7a-4825-ad50-c1f4588cd23c/06270063-b4fc-4fa2-a5c7-ca4da452a217/519aa333-9877-4805-b0b7-df5d06744d59.png",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/1770eb0f640137d98033251aa88701137701cacd/fonts/WhitneySSm/woff2/WhitneySSm-Book_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/1770eb0f640137d98033251aa88701137701cacd/fonts/WhitneySSm/woff2/WhitneySSm-Medium_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/1770eb0f640137d98033251aa88701137701cacd/.vite/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/1770eb0f640137d98033251aa88701137701cacd/fonts/WhitneySSm/woff2/WhitneySSm-Semibold_Web.woff2",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/1770eb0f640137d98033251aa88701137701cacd/assets/index-C5PQBK7l.css",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/1770eb0f640137d98033251aa88701137701cacd/assets/index-Byu5IQgU.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/1770eb0f640137d98033251aa88701137701cacd/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/cdn_assets/1770eb0f640137d98033251aa88701137701cacd/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.ashbyprd.com/frontend_non_user/1770eb0f640137d98033251aa88701137701cacd/assets/datadogRecorder-Bq-ktmcd.js",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/a95e592b-9cdf-4bb9-b225-ef4b9beb725b",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiJobPosting",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiOrganizationFromHostedJobsPageName",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiAutocompleteGeoLocation",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiAutocompleteGeoLocation",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiCreateFileUploadHandle",
+      "status": 200
+    },
+    {
+      "url": "https://ashbyhq-infra-prd-main-app-uploaded-files-us-east-1.s3.us-east-1.amazonaws.com/",
+      "status": 204
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValueToFile",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSetFormValue",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/1b24266a-e9c9-4e6f-804f-bb12a1092836",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/1c255595-8bb1-4b5d-a872-0a4ffb3640a2",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/03307018-448d-43af-8ec9-f4c8e725b9bf",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/4db52754-4e52-4db7-93d2-2cffcdae8d7a",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/bebbf27e-5608-4b97-98d6-c120b651bab0",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/ab663409-3641-4607-a2f0-7d8cc62a0342",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/36c34c85-764c-409d-a88b-d6da9e786a37",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/5eefb674-95b6-4d90-9b9d-3ef60685c2e8",
+      "status": 200
+    },
+    {
+      "url": "blob:https://jobs.ashbyhq.com/286a0207-689f-4999-af25-bcd59f5db74c",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiSubmitSingleApplicationFormAction",
+      "status": 200
+    }
+  ],
+  "submitted": false,
+  "blocked": false
+}

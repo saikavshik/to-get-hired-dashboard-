@@ -1,0 +1,61 @@
+flowchart TB
+    SM(["SRI RAM MAMA<br/>Referral Network Hub"])
+
+    subgraph H1["─── Tier 1: Named direct referrals (highest trust) ───"]
+        direction LR
+        R1["Anirudh"]
+        R2["Balaji + Dasappa ji"]
+        R3["Shiva Ramakrishna + Sri Mama"]
+    end
+
+    subgraph H2["─── Tier 2: Sriram Mama network (intro before visit) ───"]
+        direction LR
+        R4["Sriram Mama intro"]
+        R5["Sriram Mama intro"]
+    end
+
+    subgraph H3["─── Tier 3: SEZ access layer (gate routing — not employers) ───"]
+        SEZ["SEZ Officers via Sriram Mama"]
+    end
+
+    SM --> H1
+    SM --> H2
+    SM --> H3
+
+    R1 --> C1["Broadridge<br/>BFSI / capital-markets tech"]
+    R2 --> C2["HCLTech<br/>IT services & digital"]
+    R3 --> C3["Mphasis<br/>BFSI IT services"]
+    R4 --> C4["TCS<br/>IT consulting"]
+    R5 --> C5["Accenture / Accenture Song<br/>Consulting & digital"]
+
+    C1 --> P1["DivyaSree NR Enclave<br/>EPIP Whitefield 560066"]
+    C2 --> P2A["Manyata C4 SEZ · Nagavara"]
+    C2 --> P2B["Karle Town Centre · Nagavara"]
+    C2 --> P2C["RMZ Ecoworld SEZ · Bellandur"]
+    C3 --> P3A["Bagmane Laurel / WTC · CV Raman Nagar"]
+    C3 --> P3B["Mascot 90 · EPIP Whitefield"]
+    C3 --> P3C["Pritech Park SEZ · Bellandur"]
+    C4 --> P4A["Manyata C4 SEZ · Nagavara"]
+    C4 --> P4B["ITPL / EPIP · Whitefield"]
+    C5 --> P5A["Manyata · Nagavara"]
+    C5 --> P5B["Bagmane SEZ 2 · Doddanekundi"]
+    C5 --> P5C["RMZ Ecoworld · Bellandur"]
+    C5 --> P5D["Divyasree Techno Park · Whitefield"]
+    C5 --> P5E["MG Road corridor"]
+
+    SEZ --> P6A["Manyata SEZ"]
+    SEZ --> P6B["NorthGate / Bhartiya City SEZ"]
+    SEZ --> P6C["ITPL / EPIP SEZ"]
+    SEZ --> P6D["Bagmane SEZ"]
+    SEZ --> P6E["Pritech Park SEZ"]
+    SEZ --> P6F["DivyaSree NR Enclave SEZ"]
+
+    classDef hub fill:#1B2D4F,color:#fff,stroke:#0f172a
+    classDef tier fill:#E2E8F0,color:#0f172a
+    classDef company fill:#DBEAFE,color:#1e3a5f
+    classDef campus fill:#F8FAFC,color:#334155
+
+    class SM hub
+    class R1,R2,R3,R4,R5,SEZ tier
+    class C1,C2,C3,C4,C5 company
+    class P1,P2A,P2B,P2C,P3A,P3B,P3C,P4A,P4B,P5A,P5B,P5C,P5D,P5E,P6A,P6B,P6C,P6D,P6E,P6F campus

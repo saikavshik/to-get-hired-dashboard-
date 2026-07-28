@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Recruiting Business Partner at Amazon | Talent Acquisition",
+  "profileLocation": "Bengaluru, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she is a Recruiting Business Partner at Amazon.",
+    "She is based in Bengaluru, matching the live role geography.",
+    "Her visible profile does not establish ownership of the GO-AI opening, so the message asks for routing if needed."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_AMAZON_BENGALURU_RECRUITING_PARTNER_CONFIRMED",
+    "note": "Secondary route; ownership of the specific opening is not assumed."
+  },
+  "roleVerification": {
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "result": "LIVE_CONFIRMED_BACHELORS_NO_YEARS_REQUIREMENT",
+    "url": "https://www.amazon.jobs/de/jobs/10467161/associate-ml-data-operations-go-ai-operations",
+    "jobId": "10467161",
+    "note": "Official Amazon Jobs lists the Bangalore-Virtual role, posted July 7, 2026. Basic qualifications include a bachelor's degree and analytical, detail, and communication skills.",
+    "verifiedAt": "2026-07-26T11:31:48.686Z"
+  },
+  "liveRole": "Amazon Associate, ML Data Operations, GO-AI Operations — Job ID 10467161 — Bangalore Virtual",
+  "connectionNote": "Hi Shraddha — your Amazon recruiting partnership in Bengaluru caught my eye. I’m a 2026 AI/ML grad exploring the live GO-AI Data Operations role. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Shraddha — your Amazon recruiting partnership in Bengaluru caught my eye. I’m a 2026 AI/ML grad and founder with strong data-operations and analytics evidence. Amazon currently lists Associate, ML Data Operations in Bangalore (ID 10467161; bachelor’s required). If this sits outside your hiring scope, could you route me to the right recruiter?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Shraddha: I can share a one-page proof sheet mapping my AI/ML training and high-volume analytical work to GO-AI’s accuracy and productivity needs. If Job ID 10467161 is outside your remit, who is the best recruiter to contact?",
+  "followUpDmEdited": true,
+  "priorityScore": 84,
+  "priorityReason": "current Amazon Bengaluru recruiting partner; live bachelor's-level GO-AI role; secondary routing contact"
+}

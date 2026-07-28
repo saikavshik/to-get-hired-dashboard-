@@ -1,0 +1,4 @@
+[2026-06-14T06:14:55Z] start id=45 platform=generic url=https://www.accenture.com/in-en/careers/jobsearch?jk=digital+marketing+AI+bangalore
+[2026-06-14T06:15:03Z] listing links found: 243
+[2026-06-14T06:15:03Z] best match score=5.0 url=https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01650128_en&title=Digital+Content+Management+Sr+Analyst
+[2026-06-14T06:15:10Z] detail scrape failed: empty scrape output

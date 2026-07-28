@@ -1,0 +1,184 @@
+{
+  "ran_at": "2026-07-06T20:28:02.317216+00:00",
+  "goal": "Priority AI GTM and growth operator opportunities matched to the ATS CV/profile",
+  "accepted_count": 18,
+  "accepted_jobs": [
+    {
+      "id": 4001,
+      "company": "OpenAI",
+      "role": "GTM Enablement Lead",
+      "priority_group": "global_ai",
+      "match_level": "profile_match",
+      "url": "https://openai.com/careers/search/"
+    },
+    {
+      "id": 4002,
+      "company": "OpenAI",
+      "role": "Growth Marketing, Creative System and Optimization",
+      "priority_group": "global_ai",
+      "match_level": "profile_match",
+      "url": "https://openai.com/careers/growth-marketing-creative-system-and-optimization-san-francisco/"
+    },
+    {
+      "id": 4003,
+      "company": "OpenAI",
+      "role": "GTM Growth Product Manager, Agentic Systems",
+      "priority_group": "global_ai",
+      "match_level": "stretch_match",
+      "url": "https://openai.com/careers/gtm-growth-product-manager-agentic-systems-san-francisco/"
+    },
+    {
+      "id": 4004,
+      "company": "OpenAI",
+      "role": "Developer Marketing Lead, India",
+      "priority_group": "global_ai",
+      "match_level": "stretch_match",
+      "url": "https://openai.com/careers/developer-marketing-lead-india-india-remote/"
+    },
+    {
+      "id": 4005,
+      "company": "Anthropic",
+      "role": "Startup Partnerships - India",
+      "priority_group": "global_ai",
+      "match_level": "profile_match",
+      "url": "https://www.anthropic.com/careers/jobs"
+    },
+    {
+      "id": 4006,
+      "company": "Anthropic",
+      "role": "Product Manager, GTM Experiences",
+      "priority_group": "global_ai",
+      "match_level": "stretch_match",
+      "url": "https://www.anthropic.com/careers/jobs"
+    },
+    {
+      "id": 4007,
+      "company": "Anthropic",
+      "role": "Product Manager, API Growth",
+      "priority_group": "global_ai",
+      "match_level": "stretch_match",
+      "url": "https://www.anthropic.com/careers/jobs"
+    },
+    {
+      "id": 4008,
+      "company": "Anthropic",
+      "role": "Data Scientist, GTM",
+      "priority_group": "global_ai",
+      "match_level": "profile_match",
+      "url": "https://www.anthropic.com/careers/jobs?939688b5_page=2&ref=cloudnerve.com"
+    },
+    {
+      "id": 4009,
+      "company": "Google",
+      "role": "Sales Operations Senior Associate",
+      "priority_group": "global_tech",
+      "match_level": "profile_match",
+      "url": "https://careers.google.com/jobs/results/106357561547989702-sales-operations-senior-associate/"
+    },
+    {
+      "id": 4010,
+      "company": "Google",
+      "role": "Strategy and Operations Senior Associate, APAC, Commercial Deals",
+      "priority_group": "global_tech",
+      "match_level": "profile_match",
+      "url": "https://careers.google.com/jobs/results/89712759389725382-strategy-and-operations-senior-associate/"
+    },
+    {
+      "id": 4011,
+      "company": "Amazon",
+      "role": "Field Developer Marketing Manager, AWS Developer Experience",
+      "priority_group": "maang",
+      "match_level": "profile_match",
+      "url": "https://www.amazon.jobs/pt/jobs/10432593/field-developer-marketing-manager-aws-developer-experience-aws-developer-experience"
+    },
+    {
+      "id": 4012,
+      "company": "Amazon",
+      "role": "Growth Marketing Manager, Amazon Fashion",
+      "priority_group": "maang",
+      "match_level": "profile_match",
+      "url": "https://www.amazon.jobs/en/jobs/10464530/growth-marketing-manager-amazon-fashion"
+    },
+    {
+      "id": 4013,
+      "company": "KPMG India",
+      "role": "Associate Consultant - Gen AI Business Analyst",
+      "priority_group": "consulting",
+      "match_level": "profile_match",
+      "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/INTG10041607"
+    },
+    {
+      "id": 4014,
+      "company": "KPMG India",
+      "role": "Analyst - Digital Strategy: Industry 4.0 and Emerging Tech",
+      "priority_group": "consulting",
+      "match_level": "profile_match",
+      "url": "https://builtin.com/job/analyst-digital-strategy-industry-4-0-and-emerging-tech-blockchain-ai-iot-cloud-etc-digital-enterprise/9623334"
+    },
+    {
+      "id": 4015,
+      "company": "McKinsey & Company",
+      "role": "Capabilities & Insights Analyst - Life Sciences",
+      "priority_group": "consulting",
+      "match_level": "adjacent_match",
+      "url": "https://www.mckinsey.com/careers/search-jobs/jobs/capabilitiesinsightsanalyst-lifesciences-104418?appsource=Direct+Sourcing%3A+Other"
+    },
+    {
+      "id": 4016,
+      "company": "Mistral AI",
+      "role": "Associate AI Deployment Strategist",
+      "priority_group": "global_ai",
+      "match_level": "profile_match",
+      "url": "https://jobs.lever.co/mistral"
+    },
+    {
+      "id": 4017,
+      "company": "Mistral AI",
+      "role": "AI Deployment Strategist - Singapore",
+      "priority_group": "global_ai",
+      "match_level": "profile_match",
+      "url": "https://jobs.lever.co/mistral"
+    },
+    {
+      "id": 4018,
+      "company": "SpaceX",
+      "role": "Product Growth Strategy & Analytics Lead - Starlink",
+      "priority_group": "global_tech",
+      "match_level": "stretch_match",
+      "url": "https://www.spacex.com/careers/jobs"
+    }
+  ],
+  "rejected_count": 5,
+  "rejected_jobs": [
+    {
+      "co": "OpenAI",
+      "role": "Strategy & Operations Lead, B2B Marketing",
+      "url": "https://openai.com/careers/strategy-and-operations-lead-b2b-marketing-san-francisco/",
+      "reason": "Rejected for dashboard population: 14+ years required."
+    },
+    {
+      "co": "OpenAI",
+      "role": "Growth, Korea",
+      "url": "https://openai.com/careers/growth-korea-seoul-south-korea/",
+      "reason": "Rejected for dashboard population: 8+ years required."
+    },
+    {
+      "co": "NVIDIA",
+      "role": "Senior Developer Relations Manager",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Senior-Developer-Relations-Manager_JR2009801",
+      "reason": "Rejected: senior manager role and not a clean CV/seniority match."
+    },
+    {
+      "co": "NVIDIA",
+      "role": "ASIC Engineer - New College Graduate 2026",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/ASIC-Engineer---New-College-Graduate-2026_JR2014620-1",
+      "reason": "Rejected: early-career but hardware engineering, not AI GTM or growth operator."
+    },
+    {
+      "co": "EY-Parthenon",
+      "role": "Strategy and Execution - Growth Platforms - AI/ML Engineer - Sr Associate/Consultant",
+      "url": "https://ey.jobs/denver-co/ey-parthenon-strategy-and-execution-growth-platforms-aiml-engineer-sr-associateconsultant/56DDB88691914C869BC6D4FC38B8C5F8/job/",
+      "reason": "Rejected for primary population: senior associate/consultant technical engineering, less aligned than GTM/operator roles."
+    }
+  ]
+}

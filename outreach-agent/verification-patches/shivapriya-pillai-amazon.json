@@ -1,0 +1,37 @@
+{
+  "profileHeadline": "Talent Acquisition at Amazon | Reduced Time-to-Fill by 20–27% | Data, AI & Product Hiring",
+  "profileLocation": "Bengaluru, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she works in Talent Acquisition at Amazon.",
+    "Her visible headline highlights Data, AI, and Product hiring and a 20–27% time-to-fill reduction.",
+    "Her current activity includes Bengaluru Account Integrity hiring at the intersection of data science, product, and risk operations.",
+    "Her About section reports 100% positive candidate-experience metrics and data-backed talent intelligence.",
+    "She is based in Bengaluru, matching the live role geography."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T13:02:27.313Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_AMAZON_BENGALURU_DATA_AI_RECRUITER_CONFIRMED",
+    "note": "Strong recruiter-role match for a live ML data operations opening."
+  },
+  "roleVerification": {
+    "title": "Associate, ML Data Operations, GO-AI Operations",
+    "result": "LIVE_CONFIRMED_BACHELORS_NO_YEARS_REQUIREMENT",
+    "url": "https://www.amazon.jobs/de/jobs/10467161/associate-ml-data-operations-go-ai-operations",
+    "jobId": "10467161",
+    "note": "Amazon's current official listing remains live for Bangalore-Virtual. Basic qualifications include a bachelor's degree, analytical skills, attention to detail, and communication; no minimum years requirement is stated.",
+    "verifiedAt": "2026-07-26T13:02:27.313Z"
+  },
+  "liveRole": "Amazon Associate, ML Data Operations, GO-AI Operations — Job ID 10467161 — Bangalore Virtual",
+  "connectionNote": "Hi Shivapriya — your Account Integrity hiring across data, product and risk ops stood out. I’m a 2026 AI/ML grad exploring Amazon’s live Bengaluru ML Data Operations role. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Shivapriya — your Account Integrity hiring at the intersection of data, product and risk ops stood out. I’m a 2026 AI/ML grad and founder; I turned ₹40K into a ₹2.75Cr pipeline while cutting CPL 54%. Amazon’s live Bengaluru Associate, ML Data Operations role (10467161) matches my analytics and attention-to-detail base. Could my profile merit a brief screen?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Shivapriya: I can send a one-page proof sheet mapping my AI/ML training, high-volume analysis and 54% CPL reduction to GO-AI’s accuracy and productivity needs. Your data-backed candidate-experience focus is why I’m leading with evidence. Worth a 10-minute screen?",
+  "followUpDmEdited": true,
+  "priorityScore": 98,
+  "priorityReason": "current Amazon Bengaluru Data and AI recruiter; active Account Integrity analytics hiring; live bachelor's-level GO-AI role"
+}

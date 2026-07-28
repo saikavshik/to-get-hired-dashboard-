@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Talent Acquisition Manager and Sourcing Lead at Google via AlgoMarketing | Google Gen AI Leader Certified | AI agents and Boolean sourcing",
+  "profileLocation": "London, England, United Kingdom",
+  "profileFacts": [
+    "Current LinkedIn headline identifies Google work as via AlgoMarketing.",
+    "Profile emphasizes Google Gen AI certification, AI agents, Boolean sourcing, and great hires.",
+    "Profile is based in London, not India."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:41:37.343Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_RPO_CONTACT_LOCATION_MISMATCH",
+    "note": "Useful as a sourcing-route contact, but not presented as an India campus recruiter."
+  },
+  "roleVerification": {
+    "title": "Google India Digital Business Marketing Apprenticeship",
+    "result": "STALE_SPECIFIC_PROGRAM",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/",
+    "note": "The specific India marketing apprenticeship could not be confirmed on the current official Google Careers results. Draft asks for the correct India early-career sourcing route without citing the stale program.",
+    "verifiedAt": "2026-07-26T11:41:37.343Z"
+  },
+  "liveRole": "India early-career marketing/data pipeline — correct sourcing contact requested",
+  "connectionNote": "Hi Hass — your Google sourcing work across AI agents, Boolean search and data/marketing roles stood out. I’m a 2026 AI/ML grad and growth founder. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Hass — your AI-agent and Boolean sourcing focus caught my eye. I’m a 2026 CS (AI/ML) grad and founder with 500+ B2B clients; I cut CPL from ₹580 to ₹266 and built a ₹2.75Cr pipeline. I couldn’t confirm the older India marketing apprenticeship, and you’re London-based—could you point me to the right India early-career sourcing contact?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Hass: I can share a one-page proof sheet behind the ₹40K test that produced a ₹2.75Cr pipeline. If you don’t cover India early-career marketing/data hiring, who in Google’s India sourcing team would you recommend?",
+  "followUpDmEdited": true,
+  "priorityScore": 67,
+  "priorityReason": "current sourcing contact; 2026 pipeline relevance; location mismatch handled truthfully"
+}

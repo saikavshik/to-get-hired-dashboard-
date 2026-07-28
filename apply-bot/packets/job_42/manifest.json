@@ -1,0 +1,14 @@
+{
+  "job_id": 42,
+  "company": "Adobe India",
+  "generated_at": "2026-07-06T21:12:58.553853+00:00",
+  "posting_count": 1,
+  "postings": [
+    {
+      "title": "Digital Marketing Analyst / Marketing Insights Analyst",
+      "url": "https://careers.adobe.com/us/en/search-results?qcategory=Marketing&qstate=Bangalore",
+      "score": "direct-dashboard"
+    }
+  ],
+  "index_html": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\apply-bot\\packets\\job_42\\index.html"
+}

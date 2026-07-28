@@ -1,0 +1,4263 @@
+[
+  {
+    "email": "nisha.saini@aurigait.com",
+    "company": "Auriga IT Consulting",
+    "original_message_id": "19f9654837e0704e",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-26T04:22:00+05:30"
+  },
+  {
+    "email": "amit.prayagi@claimgenius.com",
+    "company": "Claim Genius",
+    "original_message_id": "19f9655b3d66fb1a",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-26T04:23:46+05:30"
+  },
+  {
+    "email": "ayush.daryani@niftel.com",
+    "company": "Niftel Communications",
+    "original_message_id": "19f96564def54de2",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:54:23.198000+00:00"
+  },
+  {
+    "email": "vickky.sahoo@lanetteam.com",
+    "company": "La Net Team Software Solution.",
+    "original_message_id": "19f96565f7a5f237",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:54:27.605000+00:00"
+  },
+  {
+    "email": "mbansal@deqode.com",
+    "company": "Deqode",
+    "original_message_id": "19f96566e7730361",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:54:32.321000+00:00"
+  },
+  {
+    "email": "priyanka.basak@cbnits.com",
+    "company": "CBNITS",
+    "original_message_id": "19f9656837c997c6",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:54:36.380000+00:00"
+  },
+  {
+    "email": "drishti@artoonsolutions.com",
+    "company": "Artoon Solutions",
+    "original_message_id": "19f96569434e5135",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:54:41.575000+00:00"
+  },
+  {
+    "email": "leela.madhuri@cashapona.com",
+    "company": "Cashapona Technologies",
+    "original_message_id": "19f9656a8e6523c1",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:54:46.066000+00:00"
+  },
+  {
+    "email": "sangeethab@sidgs.com",
+    "company": "SID Global Solutions",
+    "original_message_id": "19f9656b87f8ab6b",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:54:51.145000+00:00"
+  },
+  {
+    "email": "shweta@valuecoders.com",
+    "company": "ValueCoders",
+    "original_message_id": "19f9656c8baa772f",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:54:55.124000+00:00"
+  },
+  {
+    "email": "saroj.tripathy@muvi.com",
+    "company": "Muvi.com",
+    "original_message_id": "19f9657325b41a12",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:55:21.750000+00:00"
+  },
+  {
+    "email": "rakesh.kumar@anetcorp.com",
+    "company": "Alpha Net",
+    "original_message_id": "19f965742b48eca3",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:55:26.600000+00:00"
+  },
+  {
+    "email": "sourabha.ravi@valuepointsystems.com",
+    "company": "Value Point Systems",
+    "original_message_id": "19f965774d14c742",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:55:31.446000+00:00"
+  },
+  {
+    "email": "joem@itamerica.com",
+    "company": "IT America Inc",
+    "original_message_id": "19f96578a7fbd77f",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:55:43.141000+00:00"
+  },
+  {
+    "email": "smohanty@primusglobal.com",
+    "company": "PRIMUS Global Technologies",
+    "original_message_id": "19f9657a6c427e39",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:55:49.098000+00:00"
+  },
+  {
+    "email": "nilesh.indulkar@trantorinc.com",
+    "company": "Trantor",
+    "original_message_id": "19f9657bbe2f761f",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:55:56.478000+00:00"
+  },
+  {
+    "email": "parneet.waraich@myrealdata.in",
+    "company": "Real Time Data Services",
+    "original_message_id": "19f9657ebd08995c",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:56:01.544000+00:00"
+  },
+  {
+    "email": "charmaine@streamoid.com",
+    "company": "Streamoid",
+    "original_message_id": "19f9657fe0382c80",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:56:13.439000+00:00"
+  },
+  {
+    "email": "bandana@airditsoftware.com",
+    "company": "Airdit Software Services",
+    "original_message_id": "19f9658104d30c59",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:56:18.674000+00:00"
+  },
+  {
+    "email": "faiza.khan@apolisrises.com",
+    "company": "Apolis",
+    "original_message_id": "19f96582186020b1",
+    "eligibility": "SUPPRESSED_DELIVERY_DELAY",
+    "reason": "Gmail is still retrying delivery; wait for the authoritative final status.",
+    "eligible_after": "2026-07-25T22:56:23.170000+00:00"
+  },
+  {
+    "email": "jairaj.jagtap@satincorp.com",
+    "company": "SA Technologies",
+    "original_message_id": "19f96583e22ec6ca",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:56:28.142000+00:00"
+  },
+  {
+    "email": "faisal.siddiqui@uneecops.com",
+    "company": "Uneecops Technologies",
+    "original_message_id": "19f9658520323f33",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:56:35.074000+00:00"
+  },
+  {
+    "email": "soumya@impress.ai",
+    "company": "impress.ai",
+    "original_message_id": "19f965864a529ae4",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:56:39.986000+00:00"
+  },
+  {
+    "email": "arpanaj@umbrellainfocare.com",
+    "company": "Umbrella Infocare",
+    "original_message_id": "19f965875c5f8a4a",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:56:44.921000+00:00"
+  },
+  {
+    "email": "mahendran.s@kovaion.com",
+    "company": "Kovaion Consulting",
+    "original_message_id": "19f9658850ec9ce2",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:56:48.997000+00:00",
+    "name": "Mahendran Subramaniam",
+    "title": "Head HR & RPO Delivery",
+    "reply_message_id": "19f9658850ec9ce2",
+    "subject": "One practical growth idea for Kovaion Consulting",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0025_mahendran.s_at_kovaion.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f38949589095861afbadf84293460363c84d3b78fef420bb7513ec64d185262b",
+    "word_count": 110,
+    "hook_basis": "Kovaion is the trusted Oracle Partner for Business Transformation and Technology Solutions, specializing in PeopleSoft, Oracle HCM/ERP Cloud, AI & ML, and more."
+  },
+  {
+    "email": "devang@strategicerp.com",
+    "company": "StrategicERP Business Automation Solutions",
+    "original_message_id": "19f96589645672c6",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:56:53.003000+00:00"
+  },
+  {
+    "email": "subhash.chandra@silverlinecrm.com",
+    "company": "Silverline",
+    "original_message_id": "19f9658db50f24d8",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:56:58.643000+00:00"
+  },
+  {
+    "email": "dipalichavan@credenceanalytics.com",
+    "company": "Credence Analytics",
+    "original_message_id": "19f9658eded87a24",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:57:15.162000+00:00"
+  },
+  {
+    "email": "imrannd@skoruz.com",
+    "company": "Skoruz Technologies",
+    "original_message_id": "19f965903a81cc39",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:57:20.153000+00:00"
+  },
+  {
+    "email": "ravi.k@crmit.com",
+    "company": "CRMIT Solutions",
+    "original_message_id": "19f9659152aa20bd",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:57:25.009000+00:00"
+  },
+  {
+    "email": "santosh@agilecrm.com",
+    "company": "Agile CRM",
+    "original_message_id": "19f965929acebc44",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:57:30.068000+00:00"
+  },
+  {
+    "email": "parvathy.therembil@sourcebits.com",
+    "company": "Sourcebits Digital",
+    "original_message_id": "19f96593b8c1e4b5",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:57:34.952000+00:00"
+  },
+  {
+    "email": "suman.mukherjee@ultimatesolutions.in",
+    "company": "Ultimate Digital Solutions",
+    "original_message_id": "19f9659582efa6ef",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:57:39.974000+00:00"
+  },
+  {
+    "email": "chandra.prakash@innoverdigital.com",
+    "company": "Innover Digital",
+    "original_message_id": "19f96596a4eeab21",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:57:47.595000+00:00"
+  },
+  {
+    "email": "hemant.pawar@ndsglobal.com",
+    "company": "NextGen Digital Solutions",
+    "original_message_id": "19f96597a42f5d2b",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:57:51.798000+00:00"
+  },
+  {
+    "email": "gargi.rajan@unicommerce.com",
+    "company": "Unicommerce eSolutions",
+    "original_message_id": "19f9659cbe5906ed",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:58:11.877000+00:00"
+  },
+  {
+    "email": "suzanna.tapala@ankercloud.com",
+    "company": "Ankercloud GmbH",
+    "original_message_id": "19f9659ff7eac7c2",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:58:24.784000+00:00"
+  },
+  {
+    "email": "joshua.henry@cloudsek.com",
+    "company": "CloudSEK",
+    "original_message_id": "19f965a159f92041",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:58:30.258000+00:00"
+  },
+  {
+    "email": "arun.kumar@wavicledata.com",
+    "company": "Wavicle Data Solutions",
+    "original_message_id": "19f965a27b382e2c",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:58:35.425000+00:00"
+  },
+  {
+    "email": "nikhil.bhat@lipi.in",
+    "company": "Lipi Data Systems",
+    "original_message_id": "19f965a3aa404bbe",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:58:40.461000+00:00"
+  },
+  {
+    "email": "mchakraborty@phdata.io",
+    "company": "phData",
+    "original_message_id": "19f965a4fa95ab5e",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:58:45.472000+00:00"
+  },
+  {
+    "email": "amrita.singh@cogentinfo.com",
+    "company": "COGENT Infotech",
+    "original_message_id": "19f965a67c688afa",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:58:50.941000+00:00"
+  },
+  {
+    "email": "akishore@dimagi.com",
+    "company": "Dimagi",
+    "original_message_id": "19f965ab1cc21901",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:58:56.678000+00:00"
+  },
+  {
+    "email": "ansumans@mindfiresolutions.com",
+    "company": "Mindfire Solutions",
+    "original_message_id": "19f965ac48f8af49",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:59:15.136000+00:00"
+  },
+  {
+    "email": "archana.kp@kilowott.com",
+    "company": "Kilowott",
+    "original_message_id": "19f965ad742a9ef0",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:59:20.388000+00:00"
+  },
+  {
+    "email": "ashwanib@decisionminds.com",
+    "company": "Decision Minds",
+    "original_message_id": "19f965ae9f49b2d0",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:59:25.012000+00:00"
+  },
+  {
+    "email": "anjali@knackforge.com",
+    "company": "KnackForge",
+    "original_message_id": "19f965b09ffc355c",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:59:31.054000+00:00"
+  },
+  {
+    "email": "ankit@compumatrice.com",
+    "company": "CompuMatrice",
+    "original_message_id": "19f965b2dbb36df6",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:59:37.963000+00:00"
+  },
+  {
+    "email": "anil.moturi@solugenix.com",
+    "company": "Solugenix",
+    "original_message_id": "19f965b3cfbbe010",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:59:47.068000+00:00"
+  },
+  {
+    "email": "ashwani@successive.tech",
+    "company": "Successive Technologies",
+    "original_message_id": "19f965b4d3451622",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T22:59:50.994000+00:00"
+  },
+  {
+    "email": "ambrish.kanungo@beyondkey.com",
+    "company": "Beyond Key",
+    "original_message_id": "19f965b5e34163a0",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T22:59:55.270000+00:00"
+  },
+  {
+    "email": "dinesh.hemdev@logixal.com",
+    "company": "Logixal Inc",
+    "original_message_id": "19f965dc97da1059",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:02:36-07:00"
+  },
+  {
+    "email": "ety@buzzclan.com",
+    "company": "BuzzClan",
+    "original_message_id": "19f965dda3df9d03",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:02:40-07:00"
+  },
+  {
+    "email": "balneet.birah@netsolutions.com",
+    "company": "Net Solutions",
+    "original_message_id": "19f965de953d0503",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:02:44-07:00"
+  },
+  {
+    "email": "deepak.babu@appviewx.com",
+    "company": "AppViewX",
+    "original_message_id": "19f965dfac0a4496",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:02:49+00:00"
+  },
+  {
+    "email": "deepali.verdi@genzeon.com",
+    "company": "Genzeon",
+    "original_message_id": "19f965e16afa221c",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T16:02:56-07:00"
+  },
+  {
+    "email": "gayathri.nagaraj@responsivemts.com",
+    "company": "Responsive Media Tech Services",
+    "original_message_id": "19f965e2507b317c",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:03:00+00:00"
+  },
+  {
+    "email": "haritha.etakula@jnettechnologies.com",
+    "company": "JNET Technologies",
+    "original_message_id": "19f965e9d036991c",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:03:30-07:00"
+  },
+  {
+    "email": "borah.dilip@senrysa.com",
+    "company": "Senrysa Technologies",
+    "original_message_id": "19f965eacf00675d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T16:03:34-07:00"
+  },
+  {
+    "email": "daniel.shaw@kpipartners.com",
+    "company": "KPI Partners",
+    "original_message_id": "19f965eb8ff46475",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:03:38-07:00"
+  },
+  {
+    "email": "deepa.mukherjee@esri.in",
+    "company": "Esri India",
+    "original_message_id": "19f965eca83728ea",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:03:42-07:00"
+  },
+  {
+    "email": "durgaprasada@proarch.com",
+    "company": "ProArch",
+    "original_message_id": "19f965ed907f67ff",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:03:45-07:00"
+  },
+  {
+    "email": "jagadabhi.krishna@leoforce.com",
+    "company": "Leoforce",
+    "original_message_id": "19f965ee9b597586",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T16:03:50-07:00"
+  },
+  {
+    "email": "kalyan.neelagiri@soroco.com",
+    "company": "Soroco",
+    "original_message_id": "19f965f0671d93b9",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T16:03:57-07:00"
+  },
+  {
+    "email": "bindu.krishnan@ospyn.com",
+    "company": "Ospyn Technologies",
+    "original_message_id": "19f965f149ab44ce",
+    "eligibility": "SUPPRESSED_DUPLICATE_SEND",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:04:01-07:00"
+  },
+  {
+    "email": "chinmoy.roy@catalyst-us.com",
+    "company": "Catalyst Business Solutions",
+    "original_message_id": "19f965f23ee50138",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T16:04:05-07:00"
+  },
+  {
+    "email": "chandini@moolya.com",
+    "company": "Moolya",
+    "original_message_id": "19f965d82f188ca1",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:02:15.788000+00:00"
+  },
+  {
+    "email": "divyajaggi@promactinfo.com",
+    "company": "Promact Infotech",
+    "original_message_id": "19f965d94bac62e6",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:02:15.788000+00:00"
+  },
+  {
+    "email": "deepika@appinessworld.com",
+    "company": "Appiness Interactive",
+    "original_message_id": "19f965da5412c4eb",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:02:15.788000+00:00"
+  },
+  {
+    "email": "eswari.v@tringapps.com",
+    "company": "Tringapps",
+    "original_message_id": "19f965db83c0405a",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:02:15.788000+00:00"
+  },
+  {
+    "email": "karthikeyan@hiverhq.com",
+    "company": "Hiver",
+    "original_message_id": "19f965f30df19fd0",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:03:27.368000+00:00"
+  },
+  {
+    "email": "img@imgglobalinfotech.com",
+    "company": "IMG Global Infotech",
+    "original_message_id": "19f965f7b3999004",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "biplob.das@izmoltd.com",
+    "company": "izmo",
+    "original_message_id": "19f965f8b9b4eb18",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "gita.madhuri@covalenseglobal.com",
+    "company": "Covalense Global",
+    "original_message_id": "19f965f9994e4826",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "kunal.wadhwani@pocketfm.com",
+    "company": "Pocket FM",
+    "original_message_id": "19f965fa611c9334",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "hmishra@valethi.com",
+    "company": "Valethi Technologies",
+    "original_message_id": "19f965fb58ecfad9",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "harshada.moharil@freshgravity.com",
+    "company": "Fresh Gravity",
+    "original_message_id": "19f965fc972e2441",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "kanchan.verma@qsstechnosoft.com",
+    "company": "QSS Technosoft",
+    "original_message_id": "19f965feab400bb8",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "mayur.pabari@smartsensesolutions.com",
+    "company": "smartSense Consulting Solutions",
+    "original_message_id": "19f965fffaee1fd9",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "megh@inheritx.com",
+    "company": "InheritX Solutions",
+    "original_message_id": "19f96600cd0fe75e",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "logesh@clumio.com",
+    "company": "Clumio",
+    "original_message_id": "19f966023a630d62",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.935000+00:00"
+  },
+  {
+    "email": "archana.manne@locuz.com",
+    "company": "Locuz",
+    "original_message_id": "19f96603360f6f7b",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "nandini.aggarwal@enhancesys.com",
+    "company": "Enhancesys Innovations",
+    "original_message_id": "19f966042722dc27",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "mmhamankar@yotta.com",
+    "company": "Yotta Infrastructure Solutions",
+    "original_message_id": "19f9660505c9dfb4",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "lakshmi.eyyunni@narvar.com",
+    "company": "Narvar",
+    "original_message_id": "19f966080a57fc79",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "mohammed.rizwan@reverieinc.com",
+    "company": "Reverie Language Technologies",
+    "original_message_id": "19f96608e89cc81d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "akhila@estuate.com",
+    "company": "Estuate,",
+    "original_message_id": "19f96609dc559a43",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "neelima.vaka@minfytech.com",
+    "company": "Minfy",
+    "original_message_id": "19f9660a92b04230",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "nevyg@norwintechnologies.com",
+    "company": "Norwin Technologies",
+    "original_message_id": "19f9660b43da787d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "karthick@ideas2it.com",
+    "company": "Ideas2IT Technologies",
+    "original_message_id": "19f9660c39fa5c08",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "kartik.v@vtechsolution.com",
+    "company": "vTech Solution",
+    "original_message_id": "19f9660d4005ebd0",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:04:23.936000+00:00"
+  },
+  {
+    "email": "nikhil.kulkarni@ncircletech.com",
+    "company": "nCircle Tech",
+    "original_message_id": "19f96613433c02de",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "kishor.p@feuji.com",
+    "company": "Feuji Inc",
+    "original_message_id": "19f9661431145298",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "mallika.poojari@featsystems.com",
+    "company": "Feat Systems",
+    "original_message_id": "19f966152c28fc24",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "neha@multiqos.com",
+    "company": "MultiQoS Technologies",
+    "original_message_id": "19f966162ab28727",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "manik.mondal@qbadvisory.com",
+    "company": "QBA Worldwide",
+    "original_message_id": "19f96616fd8cd83e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "manisha.dash@celigo.com",
+    "company": "Celigo",
+    "original_message_id": "19f96617e96c36f1",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "nandini.tandon@indusface.com",
+    "company": "Indusface",
+    "original_message_id": "19f96618cdbcaf25",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "manjeet.walia@harbingergroup.com",
+    "company": "Harbinger Group",
+    "original_message_id": "19f96619de46808c",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.137000+00:00"
+  },
+  {
+    "email": "karthik.i@springworks.in",
+    "company": "Springworks",
+    "original_message_id": "19f9661aa0f61bd1",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "manasi.kelkar@cropin.com",
+    "company": "CropIn Technology",
+    "original_message_id": "19f9661b9a791839",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "muthukumar.k@technogeninc.com",
+    "company": "TechnoGen,",
+    "original_message_id": "19f9661cae9ec469",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "pallavi.sharma@digimantra.com",
+    "company": "DigiMantra Labs",
+    "original_message_id": "19f96620117bd525",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "payal@safe.security",
+    "company": "Safe Security",
+    "original_message_id": "19f9661da1a49358",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "muthyala.manasa@absyz.com",
+    "company": "ABSYZ Inc",
+    "original_message_id": "19f9661f05213b99",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "jyoti.kajale@ampcus.com",
+    "company": "Ampcus Inc",
+    "original_message_id": "19f9662115cff97f",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "livin.varghese@teqfocus.com",
+    "company": "Teqfocus",
+    "original_message_id": "19f966240476b25e",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "nitin.verma@xicom.biz",
+    "company": "Xicom Technologies",
+    "original_message_id": "19f966255ef2ce55",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "neeraj@fourkites.com",
+    "company": "FourKites",
+    "original_message_id": "19f96626279e1381",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "nishant@smartkargo.com",
+    "company": "SmartKargo",
+    "original_message_id": "19f966271ed68ac9",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "poonam@nuvento.com",
+    "company": "Nuvento Inc",
+    "original_message_id": "19f96627c1538630",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "nitisha.baalay@innovapptive.com",
+    "company": "Innovapptive Inc",
+    "original_message_id": "19f96629e276dec5",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "pradeep.k@mindteck.com",
+    "company": "Mindteck India",
+    "original_message_id": "19f9662b12807c9f",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "pavanv@sidgs.com",
+    "company": "SID Global Solutions",
+    "original_message_id": "19f9662c1cb6f584",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "kiran.s@zerone-consulting.com",
+    "company": "Zerone Consulting",
+    "original_message_id": "19f9662e651206ec",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "pallavi@techmatrixconsulting.com",
+    "company": "TechMatrix Consulting",
+    "original_message_id": "19f9662f7b995cfd",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "prabha.giri@acropolisinfotech.com",
+    "company": "Acropolis Infotech",
+    "original_message_id": "19f96631da259070",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "panchalid@zenoti.com",
+    "company": "Zenoti",
+    "original_message_id": "19f9663446f5bca8",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "nishith.parikh@krishtechnolabs.com",
+    "company": "Krish TechnoLabs",
+    "original_message_id": "19f966359284a316",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "prashant@diverselynx.com",
+    "company": "Diverse Lynx",
+    "original_message_id": "19f96636990eab13",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "pooja.malawade@nanostuffs.com",
+    "company": "Nanostuffs",
+    "original_message_id": "19f966379c83d302",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "pragya.khanna@lirik.io",
+    "company": "Lirik",
+    "original_message_id": "19f9663886d2b204",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "poonam.b@cynetsystems.com",
+    "company": "Cynet Systems Inc",
+    "original_message_id": "19f9663a79f6401c",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.138000+00:00"
+  },
+  {
+    "email": "prakash.b@payoda.com",
+    "company": "Payoda Technology",
+    "original_message_id": "19f96639635a2a4b",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "prabha.masilamani@plivo.com",
+    "company": "Plivo",
+    "original_message_id": "19f9663b93c16d2a",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "priya.bhogineni@yexle.com",
+    "company": "Yexle",
+    "original_message_id": "19f9663ca2581e1e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "philip.manikya@posidex.com",
+    "company": "Posidex",
+    "original_message_id": "19f9663da8e94c51",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "poornima.gowda@fortanix.com",
+    "company": "Fortanix",
+    "original_message_id": "19f9663e6a9603ec",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "pradep.s@zuper.co",
+    "company": "Zuper",
+    "original_message_id": "19f9664042da73cb",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "pradeep@bidgely.com",
+    "company": "Bidgely",
+    "original_message_id": "19f9664120db13d5",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "kshama.patel@intech-systems.com",
+    "company": "Intech Systems",
+    "original_message_id": "19f9664319a7d3fe",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "kavita.y@valiancesolutions.com",
+    "company": "Valiance Solutions",
+    "original_message_id": "19f9664415030004",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "tanvi.s@commerceiq.ai",
+    "company": "CommerceIQ",
+    "original_message_id": "19f96644c7b82a04",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "chainsingh.rathore@thegatewaycorp.com",
+    "company": "Gateway Group of Companies",
+    "original_message_id": "19f96645e49d7660",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "chaitanya.kanthi@smartims.com",
+    "company": "Smart IMS",
+    "original_message_id": "19f96646e85b89fd",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "jaipal.addagatla@mutualmobile.com",
+    "company": "Mutual Mobile",
+    "original_message_id": "19f96647c05a014f",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "gaurav.s@amigainformatics.com",
+    "company": "Amiga Informatics",
+    "original_message_id": "19f966488b0c7d36",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "chaitanya.peeta@polygon.technology",
+    "company": "Polygon",
+    "original_message_id": "19f966499fe27389",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "mrugesh.maisuriya@procuretiger.com",
+    "company": "eProcurement Technologies",
+    "original_message_id": "19f9664a6b49a9ab",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "dinesh.rai@hirexa.com",
+    "company": "Hirexa Solutions",
+    "original_message_id": "19f9664b76241903",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "manav.jain@loconav.com",
+    "company": "LocoNav",
+    "original_message_id": "19f9664c5dc91699",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:06:17.139000+00:00"
+  },
+  {
+    "email": "devanshi@brainerhub.com",
+    "company": "BrainerHub Solutions",
+    "original_message_id": "19f96657978215fe",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "ram.r@kairostech.com",
+    "company": "Kairos Technologies",
+    "original_message_id": "19f9665878d9a44c",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "krishnanp@kaizentek.com",
+    "company": "Kaizen Technologies",
+    "original_message_id": "19f966597b55bc97",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "piyush.naik@digivalet.com",
+    "company": "DigiValet",
+    "original_message_id": "19f9665a77272174",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "pratim.purkait@rtns.in",
+    "company": "RT Network Solutions",
+    "original_message_id": "19f9665b584dc299",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "payyalore.sainath@larvol.com",
+    "company": "LARVOL",
+    "original_message_id": "19f9665c267f2a64",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "ruchi.jain@lighthouseindia.com",
+    "company": "Lighthouse Info Systems",
+    "original_message_id": "19f9665d0a64c38d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "prem.nair@toshiba-tsip.com",
+    "company": "Toshiba Software (India)",
+    "original_message_id": "19f9665dfec95691",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "rishabhkalra@cetpainfotech.com",
+    "company": "CETPA Infotech",
+    "original_message_id": "19f9665ec1cacce4",
+    "eligibility": "SUPPRESSED_FOLLOWUP_ALREADY_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "pjaiswal@paktolus.com",
+    "company": "Paktolus Solutions",
+    "original_message_id": "19f9665fb85e2d99",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "ritika.naithani@infollion.com",
+    "company": "Infollion Research Services",
+    "original_message_id": "19f966606d690141",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Ritika Naithani",
+    "title": "Chief Human Resources Officer",
+    "reply_message_id": "19f966606d690141",
+    "subject": "One practical growth idea for Infollion Research Services",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0167_ritika.naithani_at_infollion.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "5eb6fffa295b742d13ba5bb102f89a63b32ae6355ddff0ba565fa1ef5f837b01",
+    "word_count": 108,
+    "hook_basis": "Expert network on-demand microconsultations and technical L&D programs. Listed | Deep research capability | Expert value-chain maps | Compliant"
+  },
+  {
+    "email": "sajitha.nair@antra.com",
+    "company": "Antra,",
+    "original_message_id": "19f9666302df2b55",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Sajitha Nair",
+    "title": "Associate Vice President Human Resources",
+    "reply_message_id": "19f9666302df2b55",
+    "subject": "One practical growth idea for Antra,",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0168_sajitha.nair_at_antra.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "3783bd9aa5640ea89012acb7cdb13fa7e85ef1ff8ca1b17a29c547a8095af225",
+    "word_count": 108,
+    "hook_basis": "Antra delivers cutting-edge IT & staffing solutions with expertise in Java, PHP, React, Angular, and AWS to drive digital transformation and business growth."
+  },
+  {
+    "email": "shoaib.ahmed@nuware.com",
+    "company": "NuWare",
+    "original_message_id": "19f96663f9773ccd",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "sakshi.goyal@mtxb2b.com",
+    "company": "MTX Group",
+    "original_message_id": "19f96664fbfa6af6",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Sakshi Goyal",
+    "title": "Director, People Operations & Growth",
+    "reply_message_id": "19f96664fbfa6af6",
+    "subject": "One practical growth idea for MTX Group",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0170_sakshi.goyal_at_mtxb2b.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f045d5151fd4047356313139cdf357558ad675483ea95b3b36b259e7745df33f",
+    "word_count": 100,
+    "hook_basis": "MTX designs, builds and innovates with client, customer, and employee experiences in mind."
+  },
+  {
+    "email": "r.nair@suntecgroup.com",
+    "company": "SunTec Business Solutions",
+    "original_message_id": "19f96665fdef656b",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "shoaib.shah@blazeclan.com",
+    "company": "Blazeclan Technologies",
+    "original_message_id": "19f9666744c2b30b",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "satyendu.naik@kcsitglobal.com",
+    "company": "Krish Compusoft Services",
+    "original_message_id": "19f9666808b0e401",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "shamna.libu@naicoits.com",
+    "company": "Naico ITS",
+    "original_message_id": "19f9666930f0875e",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Shamna Libu",
+    "title": "Vice President Human Resources",
+    "reply_message_id": "19f9666930f0875e",
+    "subject": "One practical growth idea for Naico ITS",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0174_shamna.libu_at_naicoits.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "5573409ecb56255258dc1cdaab24f2ec1a0a4eceaf36ff8adbc800978a04b501",
+    "word_count": 114,
+    "hook_basis": "Naico ITS Inc. specializes in custom software development, digital experience, UI/UX design, product design, hosting solutions, quality assurance, test automation, DevOps, AI-enhanced transformation, and AI-centric product development."
+  },
+  {
+    "email": "sadi.hussain@simpplr.com",
+    "company": "Simpplr",
+    "original_message_id": "19f96669e9f4d093",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Sadi Hussain",
+    "title": "Senior Manager Talent Acquisition (TA Head)",
+    "reply_message_id": "19f96669e9f4d093",
+    "subject": "One practical growth idea for Simpplr",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0175_sadi.hussain_at_simpplr.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "84f729af770632ae5ce9ec023deedc336aa68ead953e2b52504506eae20fb3d4",
+    "word_count": 103,
+    "hook_basis": "Transform employee communications and experience with Simpplr's comprehensive platform. Go beyond the intranet, from newsletters to integrated campaigns."
+  },
+  {
+    "email": "shalinib@sixsails.com",
+    "company": "SixSails",
+    "original_message_id": "19f9666acb46875d",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Shalini Bhasin",
+    "title": "Head Of Human Resources",
+    "reply_message_id": "19f9666acb46875d",
+    "subject": "One practical growth idea for SixSails",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0176_shalinib_at_sixsails.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "d32dca0db5df60ef707d4ab290a500dc470e1a94bc538897dfa902d02b993b5a",
+    "word_count": 89,
+    "hook_basis": "SixSails – Knowledge, Applied."
+  },
+  {
+    "email": "sulabh.daigavhane@truminds.com",
+    "company": "Truminds Software Systems",
+    "original_message_id": "19f9666b8a99a7fb",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Sulabh Daigavhane",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f9666b8a99a7fb",
+    "subject": "One practical growth idea for Truminds Software Systems",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0177_sulabh.daigavhane_at_truminds.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "66476c32fa53f164f4c030f800336ec5ad5712dee98174ef3ed3b98c38b5dbaa",
+    "word_count": 114,
+    "hook_basis": "Truminds Software Systems is an Engineering Solutions company for the Digital and Connected World offering expertise in 5G, IoT, AI/ML, Industrial Automation, Media, and Analytics."
+  },
+  {
+    "email": "shipra.rai@niveussolutions.com",
+    "company": "Niveus Solutions",
+    "original_message_id": "19f9666c7a284c9d",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Shipra Rai",
+    "title": "Vice President People Operations",
+    "reply_message_id": "19f9666c7a284c9d",
+    "subject": "One practical growth idea for Niveus Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0178_shipra.rai_at_niveussolutions.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "fbb49da762f0da20d82c2c295defc424a71b3bcfc007b3d47684d50eb32cfdeb",
+    "word_count": 114,
+    "hook_basis": "An award-winning Google Cloud Partner in India, Niveus, a part of NTT DATA is solving complex business problems with Google Cloud Services and solutions, powered by GCP"
+  },
+  {
+    "email": "shailesh.banaeet@nitorinfotech.com",
+    "company": "Nitor Infotech",
+    "original_message_id": "19f9666d38298994",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Shailesh Banaeet",
+    "title": "Associate Director - People Function",
+    "reply_message_id": "19f9666d38298994",
+    "subject": "One practical growth idea for Nitor Infotech",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0179_shailesh.banaeet_at_nitorinfotech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "a71f78b22d7a68d3072d9766cd3faf85eee8d8c4de6c64eb0748d210ae374a05",
+    "word_count": 109,
+    "hook_basis": "Boost innovation with Nitor Infotech’s software productengineering services. As a leading software development company, we craft scalable, cutting-edge solutions | USA| India"
+  },
+  {
+    "email": "shalu.chinai@indianic.com",
+    "company": "IndiaNIC Infotech",
+    "original_message_id": "19f9666df180224c",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "terencea@observe.ai",
+    "company": "Observe.AI",
+    "original_message_id": "19f9666ec57111fb",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "sunaina@u3infotech.com",
+    "company": "U3 Infotech",
+    "original_message_id": "19f9666fa860ca5a",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Sunaina Sisodiya",
+    "title": "Head HR-APAC",
+    "reply_message_id": "19f9666fa860ca5a",
+    "subject": "One practical growth idea for U3 Infotech",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0182_sunaina_at_u3infotech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "c3bd3b40d727cfd6d4c1f58eb7c0b64e26a22da8d8c1e8b4655f1bf1762e5923",
+    "word_count": 106,
+    "hook_basis": "U3 Infotech delivers global IT consulting, talent management, and digital transformation services across banking, healthcare, logistics, and insurance sectors."
+  },
+  {
+    "email": "shalini@intelegain.com",
+    "company": "Intelegain Technologies",
+    "original_message_id": "19f9667090c4ae55",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Shalini Chopra",
+    "title": "Director - Human Resources",
+    "reply_message_id": "19f9667090c4ae55",
+    "subject": "One practical growth idea for Intelegain Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0183_shalini_at_intelegain.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "2368ae71fbbe819cd1644843ffbb50f75cb9abfb33836b16c74468397e3717ed",
+    "word_count": 110,
+    "hook_basis": "Intelegain is a Global IT Consulting and Product Engineering company specializing in AI-driven Enterprise Software Development, Cloud Services, and Microsoft Dynamics 365 Services."
+  },
+  {
+    "email": "r.vaibhav@pixis.ai",
+    "company": "Pyxis One",
+    "original_message_id": "19f966716032a54a",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "sbidwai@saltside.se",
+    "company": "Saltside",
+    "original_message_id": "19f966724a5016ed",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "tanul.jain@cyware.com",
+    "company": "Cyware",
+    "original_message_id": "19f9667351d429e4",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "vishal.naithani@mylofamily.com",
+    "company": "Mylo",
+    "original_message_id": "19f96674cbdd5004",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "vaibhav.khanna@fci-ccm.com",
+    "company": "FCI CCM",
+    "original_message_id": "19f96675dc3ede89",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Vaibhav",
+    "title": "Chief People Officer",
+    "reply_message_id": "19f96675dc3ede89",
+    "subject": "One practical growth idea for FCI CCM",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0188_vaibhav.khanna_at_fci-ccm.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f8d6984fb1f5f978ebb004f78b69b09f25e9d2e35fbcb4df662a3f5e816a30a9",
+    "word_count": 104,
+    "hook_basis": "Turn banking customer data into timely, compliant, personalized engagement with FCI’s VARTA, the insights-led customer communications platform."
+  },
+  {
+    "email": "syed.faizan@rsrit.com",
+    "company": "Reliable Software",
+    "original_message_id": "19f96676e13ea9f5",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "ravi.shankar@crmit.com",
+    "company": "CRMIT Solutions",
+    "original_message_id": "19f96677bfa6636a",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "ravi.kasinadhuni@crmit.com",
+    "company": "CRMIT Solutions",
+    "original_message_id": "19f96678e46cb7e7",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00",
+    "name": "Ravi Kasinadhuni",
+    "title": "Head HR",
+    "reply_message_id": "19f96678e46cb7e7",
+    "subject": "One practical growth idea for CRMIT Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0191_ravi.kasinadhuni_at_crmit.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "8a70401456e91b5b2a28ec5250507dc8bc82881b010098de61f95b34b5a86a57",
+    "word_count": 118,
+    "hook_basis": "CRMIT is a trusted Salesforce consulting partner delivering agentic AI solutions, decision intelligence consulting, and CRM implementation services. We help enterprises convert data into real-time decisions that drive measurable business outcomes."
+  },
+  {
+    "email": "siddharth.balakrishnan@crmit.com",
+    "company": "CRMIT Solutions",
+    "original_message_id": "19f96679d6dd2924",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "amrita.cheema@loconav.com",
+    "company": "LocoNav",
+    "original_message_id": "19f9667acd7a1ffa",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.611000+00:00"
+  },
+  {
+    "email": "ramaprasad.baleguli@v2solutions.com",
+    "company": "V2Solutions",
+    "original_message_id": "19f9667bc1f5094e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "ramya.ramachandran@cloudsek.com",
+    "company": "CloudSEK",
+    "original_message_id": "19f9667cce6ef709",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "rahul.inamdar@infracloud.io",
+    "company": "InfraCloud Technologies",
+    "original_message_id": "19f9667d8cec6759",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "vishva.paneri@lipi.in",
+    "company": "Lipi Data Systems",
+    "original_message_id": "19f9667e658feaa6",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "sasank.pandey@hevodata.com",
+    "company": "Hevo Data",
+    "original_message_id": "19f9667f3c3dd936",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "mtripathi@phdata.io",
+    "company": "phData",
+    "original_message_id": "19f9667fed1e4d47",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "rashmme.eshwar@datacore.com",
+    "company": "DataCore Software",
+    "original_message_id": "19f96680fb009835",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00",
+    "name": "Rashmme Eshwar",
+    "title": "Senior Director - APAC Human Resources",
+    "reply_message_id": "19f96680fb009835",
+    "subject": "One practical growth idea for DataCore Software",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0200_rashmme.eshwar_at_datacore.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "939ec443e3fd3a75d2ce415333a350bb588755367015a6f49ad6b221925ec24b",
+    "word_count": 107,
+    "hook_basis": "Accelerate performance and ensure high availability with DataCore’s powerful data storage and management solutions built for resilience, efficiency, and control."
+  },
+  {
+    "email": "reena.v@adani.com",
+    "company": "AdaniConneX",
+    "original_message_id": "19f96681bdb1b506",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "eyunni.kumar@bdxworld.com",
+    "company": "BDx Data Centers",
+    "original_message_id": "19f96682aa3ebec4",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00",
+    "name": "Eyunni Kumar",
+    "title": "Vice President Global Head HR & Admin",
+    "reply_message_id": "19f96682aa3ebec4",
+    "subject": "One practical growth idea for BDx Data Centers",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0202_eyunni.kumar_at_bdxworld.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "ff6bb00ded3cfe1a9f2529988a424ea5b3862a1911e4fef32ac9cda3c5311471",
+    "word_count": 111,
+    "hook_basis": "Discover BDx Data Center: Leading hyperscale and colocation data center solutions designed for scalability, security, and efficiency to meet your business needs."
+  },
+  {
+    "email": "akanksha.sogani@perennialsys.com",
+    "company": "Perennial Systems",
+    "original_message_id": "19f96684d1a3e707",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00",
+    "name": "Akanksha Sogani",
+    "title": "Head HR",
+    "reply_message_id": "19f96684d1a3e707",
+    "subject": "One practical growth idea for Perennial Systems",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0203_akanksha.sogani_at_perennialsys.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b74b609e9e4549c65e42da6bdb2f4d962486b5d822f4c0a89c1a37923cf1665f",
+    "word_count": 91,
+    "hook_basis": "Home - Perennial Systems"
+  },
+  {
+    "email": "akram.mohammad@colruytgroup.com",
+    "company": "Colruyt India",
+    "original_message_id": "19f9668599e4ffb9",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00",
+    "name": "Akram Mohammad",
+    "title": "Deputy Head Head HR",
+    "reply_message_id": "19f9668599e4ffb9",
+    "subject": "One practical growth idea for Colruyt India",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0204_akram.mohammad_at_colruytgroup.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "9f3d29b687b7fa59e1ac065ef3c6f464e227109f9ddf92fc115a09f8ae5411ef",
+    "word_count": 109,
+    "hook_basis": "Welkom bij Colruyt Group, een Belgisch familiebedrijf dat is uitgegroeid tot een retailgroep met meer dan 33.000 medewerkers, actief in drie landen."
+  },
+  {
+    "email": "ashital@svam.com",
+    "company": "SVAM International",
+    "original_message_id": "19f966866d866070",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00",
+    "name": "Amita Shital",
+    "title": "Head of HR",
+    "reply_message_id": "19f966866d866070",
+    "subject": "One practical growth idea for SVAM International",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0205_ashital_at_svam.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "d08f367dc9cfd90b47ca1d226fe4aaf69d0b3ecc7006de411e2cc18bbf882a19",
+    "word_count": 111,
+    "hook_basis": "SVAM is a global IT services provider that helps companies gain traction by enhancing access to vital data, automating business processes, and increasing collaboration."
+  },
+  {
+    "email": "amritesh.shukla@mygate.com",
+    "company": "MyGate",
+    "original_message_id": "19f966877bfd75f1",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:10:56.612000+00:00"
+  },
+  {
+    "email": "amitesh.verma@cheersin.com",
+    "company": "Cheers Interactive",
+    "original_message_id": "19f9668c3502c40a",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Amitesh Verma",
+    "title": "Associate Director, Talent Acquisition",
+    "reply_message_id": "19f9668c3502c40a",
+    "subject": "One practical growth idea for Cheers Interactive",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0207_amitesh.verma_at_cheersin.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "2557114808c622165a9bcdc71e6380d0cfd8c28f4b739e0c5f6b52943e5a6d1f",
+    "word_count": 91,
+    "hook_basis": "Cheers Interactive - Home"
+  },
+  {
+    "email": "amar.sinha@nitorinfotech.com",
+    "company": "Nitor Infotech",
+    "original_message_id": "19f9668d4cad39c5",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Amar Sinha",
+    "title": "Director Talent Acquisition (People Function)",
+    "reply_message_id": "19f9668d4cad39c5",
+    "subject": "One practical growth idea for Nitor Infotech",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0208_amar.sinha_at_nitorinfotech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b691051ba28bd1e2f8cb091a71e3e82529589f7c764d374c9716c43d20304ac7",
+    "word_count": 109,
+    "hook_basis": "Boost innovation with Nitor Infotech’s software productengineering services. As a leading software development company, we craft scalable, cutting-edge solutions | USA| India"
+  },
+  {
+    "email": "anandhi.s@dsmsoft.com",
+    "company": "DSM SOFT",
+    "original_message_id": "19f9668e20854e49",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Anandhi Srinivasan",
+    "title": "Associate Vice President - Human Resources",
+    "reply_message_id": "19f9668e20854e49",
+    "subject": "One practical growth idea for DSM SOFT",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0209_anandhi.s_at_dsmsoft.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "a71f31a472c7a07a4a97a95b7b1db261435f601cb23c8e740d1e935502364ba5",
+    "word_count": 125,
+    "hook_basis": "DSM Soft, founded in the year 1991 is currently a leading provider of GIS Solutions,Mapping,Photogrammetry,Lidar Services, epublishing,XML/SGML conversion,eBooks development,multi lingual desktop publishing,book & journal designing,tool & reverse engineering services,animation & technical documentaion services,finite element analysis, knowledge based enginee"
+  },
+  {
+    "email": "alok.singh@recro.io",
+    "company": "Recro",
+    "original_message_id": "19f9668efe11e653",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Alok Baghel",
+    "title": "Head Of Talent Management",
+    "reply_message_id": "19f9668efe11e653",
+    "subject": "One practical growth idea for Recro",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0210_alok.singh_at_recro.io.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "bb2a2cc09ac241addc847a856d06e802dd2ee753a14578001f7f94e43cbfa0ec",
+    "word_count": 117,
+    "hook_basis": "Recro is a developer-first platform that connects top talent with fast-growing startups. We match expertise with the right opportunities, empowering developers to grow while giving startups instant access to skilled, high-performing teams."
+  },
+  {
+    "email": "animesh.kumar@novopay.in",
+    "company": "Novopay",
+    "original_message_id": "19f96690086fde85",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Animesh Kumar",
+    "title": "Head HR, Novopay",
+    "reply_message_id": "19f96690086fde85",
+    "subject": "One practical growth idea for Novopay",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0211_animesh.kumar_at_novopay.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "ac526beb9513b5d4089d7a8f77dba9bbbd4398915860e173f7287a525efa0949",
+    "word_count": 99,
+    "hook_basis": "Novopay offers Aadhar ATM, Bill Payments & Recharges for Retailers. Earn commission upto 50000INR"
+  },
+  {
+    "email": "amlan.nag@mjunction.in",
+    "company": "mjunction services",
+    "original_message_id": "19f96690ee0d9990",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Amlan Nag",
+    "title": "General Manager & Head HR",
+    "reply_message_id": "19f96690ee0d9990",
+    "subject": "One practical growth idea for mjunction services",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0212_amlan.nag_at_mjunction.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f3bc274af768077b32b0183532bc557c97cc6fe92ce94d8cf04a3b711cc7157c",
+    "word_count": 116,
+    "hook_basis": "Mjunction provide Best e-auction platforms where buyers and sellers of diverse goods & services, our sourcing platforms promise fair price discovery, brings in transparency and savings to the buyer."
+  },
+  {
+    "email": "anand@capsitech.com",
+    "company": "Capsitech",
+    "original_message_id": "19f966920350c69f",
+    "eligibility": "SUPPRESSED_REPLY",
+    "reason": "Capsitech replied with an explicit instruction to use its official career portal for recruitment review.",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00"
+  },
+  {
+    "email": "anupriya.gandhi@juliacomputing.com",
+    "company": "Julia Computing",
+    "original_message_id": "19f96692c91b8a77",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Anupriya Gandhi",
+    "title": "Global Director People Ops",
+    "reply_message_id": "19f96692c91b8a77",
+    "subject": "One practical growth idea for Julia Computing",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0214_anupriya.gandhi_at_juliacomputing.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b7eda8fb76a70bafa2337d70a5b9c089564a9af2c1e7bffa169557c5028de49f",
+    "word_count": 91,
+    "hook_basis": "JuliaHub - Julia Computing"
+  },
+  {
+    "email": "anna@transactglobal.com",
+    "company": "Transact Global",
+    "original_message_id": "19f966938be59b7d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00"
+  },
+  {
+    "email": "ankita.sinha@mtxb2b.com",
+    "company": "MTX Group",
+    "original_message_id": "19f96694c0a4718e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00"
+  },
+  {
+    "email": "asidhwani@cleo.com",
+    "company": "Cleo",
+    "original_message_id": "19f96695b78c1fff",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.479000+00:00",
+    "name": "Anita Sidhwani",
+    "title": "Head HR",
+    "reply_message_id": "19f96695b78c1fff",
+    "subject": "One practical growth idea for Cleo",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0217_asidhwani_at_cleo.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "7f09feb1453ab37b08e79ae0064be21b87df8ca5be3d69c89c963daa3dc7ef5a",
+    "word_count": 109,
+    "hook_basis": "Expect more with Cleo. Join the world's leading organizations in onboarding partners faster, automating API & EDI integrations, & orchestrating supply chains. Learn how!"
+  },
+  {
+    "email": "aarasina@teksystems.com",
+    "company": "TEKsystems Global Services in India",
+    "original_message_id": "19f96696ca0fb122",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Anchan Arasinaguppe",
+    "title": "Associate Director Talent Acquisition",
+    "reply_message_id": "19f96696ca0fb122",
+    "subject": "One practical growth idea for TEKsystems Global Services in India",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0218_aarasina_at_teksystems.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "437768f177112b28efe9f85ce2ab14c211ad6ccddc3baa48e3502a0ce5302abb",
+    "word_count": 116,
+    "hook_basis": "Unleash growth with TEKsystems, a full-stack technology services provider. We bring real-world expertise to solve complex technology, business and talent challenges—at global scale."
+  },
+  {
+    "email": "qa@artoonsolutions.com",
+    "company": "Artoon Solutions",
+    "original_message_id": "19f96697a239693e",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Artoon Solutions",
+    "title": "Chief Human Resources Officer",
+    "reply_message_id": "19f96697a239693e",
+    "subject": "One practical growth idea for Artoon Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0219_qa_at_artoonsolutions.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "6fc44ec24385ecf9ed2131931e55868b873d0a9e40a0c8bb638c33ec87af55f4",
+    "word_count": 105,
+    "hook_basis": "Artoon Solutions is an IT company specializing in custom software development, web development, and mobile app development company."
+  },
+  {
+    "email": "aradhana@safexpay.com",
+    "company": "SafexPay",
+    "original_message_id": "19f9669adbb3239e",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Aradhana Gupta",
+    "title": "Chief People Officer",
+    "reply_message_id": "19f9669adbb3239e",
+    "subject": "One practical growth idea for SafexPay",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0220_aradhana_at_safexpay.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "59d7ab70e8ade4d9cf9f143953d873119616db48335f9c9c0133be84e6ce7fc9",
+    "word_count": 90,
+    "hook_basis": "Web site created using create-react-app"
+  },
+  {
+    "email": "arathi@suntecgroup.com",
+    "company": "SunTec Business Solutions",
+    "original_message_id": "19f9669c6cfeb257",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "arpita.sarkar@webskitters.com",
+    "company": "WEBSKITTERS TECHNOLOGY SOLUTIONS",
+    "original_message_id": "19f9669ebe50aa54",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Arpita Sarkar",
+    "title": "Director Talent Acquisition",
+    "reply_message_id": "19f9669ebe50aa54",
+    "subject": "One practical growth idea for WEBSKITTERS TECHNOLOGY SOLUTIONS",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0222_arpita.sarkar_at_webskitters.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "2a3c672f7ebbdf727bf23defbd052e4d273ab5c2a11fe459b1559c6dfe1f209e",
+    "word_count": 112,
+    "hook_basis": "Webskitters is an award-winning Web Development Company, providing Website Design, Web & App Development and drive Full Digital Solutions to SMEs & MSMEs."
+  },
+  {
+    "email": "archana.sarda@microlise.com",
+    "company": "Microlise",
+    "original_message_id": "19f9669faca2ae2f",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Archana Sarda",
+    "title": "Head Of Human Resources",
+    "reply_message_id": "19f9669faca2ae2f",
+    "subject": "One practical growth idea for Microlise",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0223_archana.sarda_at_microlise.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "6911ec94cddb0dcc99a1ea87c708daa5153fa5d6e379290e3a8d1f426383bf2e",
+    "word_count": 94,
+    "hook_basis": "Microlise | Telematics & Technology Solutions for Fleet Operators"
+  },
+  {
+    "email": "ashraf.kazi@simplifyhealthcare.com",
+    "company": "Simplify Healthcare",
+    "original_message_id": "19f966a27b49d840",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "ashok.tripathy@bpoconvergence.com",
+    "company": "BPO Convergence",
+    "original_message_id": "19f966a367ada4a9",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Ashok Tripathy",
+    "title": "PRINCIPAL CONSULTANT & GROUP HEAD HR",
+    "reply_message_id": "19f966a367ada4a9",
+    "subject": "One practical growth idea for BPO Convergence",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0225_ashok.tripathy_at_bpoconvergence.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b47560bb402ba8628d9b1e60dea099bb1849918df72f244fca81437799c30873",
+    "word_count": 101,
+    "hook_basis": "Accelerate time-to-market, reduce operational costs, and improve customer experience with BPOC’s AI-powered enterprise solutions."
+  },
+  {
+    "email": "bagrawal@cpg-inc.com",
+    "company": "Computer Power Group",
+    "original_message_id": "19f966a47e41217b",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Barkha Agrawal",
+    "title": "Director-Talent Acquisition",
+    "reply_message_id": "19f966a47e41217b",
+    "subject": "One practical growth idea for Computer Power Group",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0226_bagrawal_at_cpg-inc.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "349ddff8a54043273b6ad3244ebb6602d04f66a70891bd8700b3805913228317",
+    "word_count": 111,
+    "hook_basis": "CPG Inc delivers cloud ERP, cyber security and staff augmentation services from Milwaukee, Jacksonville and Hyderabad — beyond IT services since 2003."
+  },
+  {
+    "email": "avinash@sedintechnologies.com",
+    "company": "Sedin Technologies",
+    "original_message_id": "19f966a5b5ce974b",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "arjun.chatterjee@sunlife.com",
+    "company": "Sun Life",
+    "original_message_id": "19f966a6f5435a5d",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Arjun Chatterjee",
+    "title": "Director & Head of Talent Acquisition",
+    "reply_message_id": "19f966a6f5435a5d",
+    "subject": "One practical growth idea for Sun Life",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0228_arjun.chatterjee_at_sunlife.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "68a06a2f553f00b66e5213510d920b12e7e72e4dfaa02c600815a05597480bbd",
+    "word_count": 104,
+    "hook_basis": "Sun Life is a financial services company providing financial planning, life insurance, health insurance, investments and more."
+  },
+  {
+    "email": "atin.karmokar@pentagon.co.in",
+    "company": "Pentagon System and Services",
+    "original_message_id": "19f966a7bc102816",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Atin Karmokar",
+    "title": "AVP - Head Human Resources & Admin",
+    "reply_message_id": "19f966a7bc102816",
+    "subject": "One practical growth idea for Pentagon System and Services",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0229_atin.karmokar_at_pentagon.co.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "551134490adee117394859bdeb3da6b3e9bdacde06bc991cf3680a0f3ab1ad37",
+    "word_count": 112,
+    "hook_basis": "At Pentagon System & Services we empower organizations to navigate change, unlock opportunity, and solve IT challenges with clarity and confidence."
+  },
+  {
+    "email": "arun@xto10x.com",
+    "company": "xto10x",
+    "original_message_id": "19f966a8a7652c8a",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Arun Vigneswaran",
+    "title": "Head of People Excellence & HR head for xto10x",
+    "reply_message_id": "19f966a8a7652c8a",
+    "subject": "One practical growth idea for xto10x",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0230_arun_at_xto10x.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "e13ab1d853959ee0e2a71b4a9d0023ec6f849f4603409bada328840566e930e4",
+    "word_count": 107,
+    "hook_basis": "Wrestling with many challenges in your scaling journey? We help you crack the code with the 10 core scaling pillars you need."
+  },
+  {
+    "email": "bushra.mehdi@axeno.co",
+    "company": "Axeno",
+    "original_message_id": "19f966a9dc3ab0a3",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Bushra Mehdi",
+    "title": "AVP - Human Resources",
+    "reply_message_id": "19f966a9dc3ab0a3",
+    "subject": "One practical growth idea for Axeno",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0231_bushra.mehdi_at_axeno.co.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "facda7405bc436153a979148ad76d1a5483062cd861abb8f42d541fc8265db02",
+    "word_count": 101,
+    "hook_basis": "Axeno helps enterprises enhance customer experiences with digital solutions, personalization, low-code tools, and scalable content management."
+  },
+  {
+    "email": "cbhattacharya@inventive-it.com",
+    "company": "Inventive IT",
+    "original_message_id": "19f966aaedace74a",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "bharat.bhartia@workindia.in",
+    "company": "WorkIndia",
+    "original_message_id": "19f966abf9462ace",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "chandra@srivensys.com",
+    "company": "Sriven Systems",
+    "original_message_id": "19f966aca6b2df3d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "atul.kanknala@craveinfotech.com",
+    "company": "Crave InfoTech",
+    "original_message_id": "19f966ad9b9e9265",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "chitra.ravi@ample.co.in",
+    "company": "Ample Technologies",
+    "original_message_id": "19f966af9ec77a5e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "bharti.negi@edifecs.com",
+    "company": "Edifecs",
+    "original_message_id": "19f966b0b7a13a44",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Bharti Negi",
+    "title": "Sr. Director, Recruitment, Talent Acquisition",
+    "reply_message_id": "19f966b0b7a13a44",
+    "subject": "One practical growth idea for Edifecs",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0237_bharti.negi_at_edifecs.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "eec5348b98346ff17e7f8207edd24c77d91d8c322d9aca64889b8c017ad555a4",
+    "word_count": 101,
+    "hook_basis": "Edifecs is now Cotiviti, delivering connected, accurate, and efficient healthcare through market-leading interoperability and payment integrity."
+  },
+  {
+    "email": "cverma@fcsltd.com",
+    "company": "FCS Software Solutions",
+    "original_message_id": "19f966b16a23e7cf",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Chetan Verma",
+    "title": "Head Recruitment",
+    "reply_message_id": "19f966b16a23e7cf",
+    "subject": "One practical growth idea for FCS Software Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0238_cverma_at_fcsltd.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "500973f29cd97cc0a99446dcb3d1e99ba1f6b1a328c0749239527d63c1797de2",
+    "word_count": 93,
+    "hook_basis": "FCS Software Solutions Limited"
+  },
+  {
+    "email": "bosky.w@totalitglobal.com",
+    "company": "Total IT Global",
+    "original_message_id": "19f966b261c146e1",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "chhavi.bhatnagar@acnovate.com",
+    "company": "Acnovate Corporation",
+    "original_message_id": "19f966b38f0ceda7",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Chhavi Bhatnagar",
+    "title": "Chief People Officer",
+    "reply_message_id": "19f966b38f0ceda7",
+    "subject": "One practical growth idea for Acnovate Corporation",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0240_chhavi.bhatnagar_at_acnovate.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "74ada5e96d3aa9cc425a6db434ee6cae93e617a02e628334010d0b2c0bf0cbfe",
+    "word_count": 90,
+    "hook_basis": "Acnovate Corporation Website"
+  },
+  {
+    "email": "deepika@webkul.com",
+    "company": "Webkul",
+    "original_message_id": "19f966b49a7b0cda",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Deepika Singh",
+    "title": "Vice President Human Resources",
+    "reply_message_id": "19f966b49a7b0cda",
+    "subject": "One practical growth idea for Webkul",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0241_deepika_at_webkul.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b2b7eeef32676fe7e45a6237c8e9d9e8a1cce34c1be558572ac7144996b08f30",
+    "word_count": 107,
+    "hook_basis": "Top-rated B2B/B2C eCommerce, marketplace, hyperlocal and mobile app development. We worked with fortune 500 in last 15 years - Let's work together."
+  },
+  {
+    "email": "chandra.ratra@navigaglobal.com",
+    "company": "Naviga India",
+    "original_message_id": "19f966b54d1cbdab",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "deepthi.kesireddy@smartims.com",
+    "company": "Smart IMS",
+    "original_message_id": "19f966b63c712e2f",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "celina.joseph@extentia.com",
+    "company": "Extentia Information Technology",
+    "original_message_id": "19f966b74373aa50",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Celina Joseph",
+    "title": "Vice President - Human Resources",
+    "reply_message_id": "19f966b74373aa50",
+    "subject": "One practical growth idea for Extentia Information Technology",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0244_celina.joseph_at_extentia.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "da01e068f02721506d788aa7f25f4b306bfbd1112f490ffbfe70631e902fc704",
+    "word_count": 106,
+    "hook_basis": "Delivering experience-led digital transformation services and technology consulting for enterprises worldwide. Partner with Extentia, a Merkle Company."
+  },
+  {
+    "email": "dinesh.yuvaraj@ivymobility.com",
+    "company": "Ivy Mobility",
+    "original_message_id": "19f966bc927d5ad3",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "deepa.sripathi@konicaminolta.com",
+    "company": "Konica Minolta Business Solutions India",
+    "original_message_id": "19f966bd79eda250",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "chandrashekarr@softura.com",
+    "company": "Softura",
+    "original_message_id": "19f966be42566536",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Chandrashekar R",
+    "title": "Head of Human Resources",
+    "reply_message_id": "19f966be42566536",
+    "subject": "One practical growth idea for Softura",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0247_chandrashekarr_at_softura.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "227bcc7e50f3402086096b585112223784497efd20c93fe5fa38c85377994df4",
+    "word_count": 107,
+    "hook_basis": "Softura enables leadership teams to modernize core systems, scale software development capacity, and execute digital transformation with predictable outcomes and measurable ROI."
+  },
+  {
+    "email": "deepak.pawar@accutech.co.in",
+    "company": "Accutech Power Solutions",
+    "original_message_id": "19f966bf00ea0716",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Deepak Pawar",
+    "title": "Head Of Human Resources",
+    "reply_message_id": "19f966bf00ea0716",
+    "subject": "One practical growth idea for Accutech Power Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0248_deepak.pawar_at_accutech.co.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "54e9c4d8c84fccc07d2aece9e2f4e6fc94801741c7325ff8ac797d4c7f519b27",
+    "word_count": 93,
+    "hook_basis": "Accutech – Building Solutions"
+  },
+  {
+    "email": "divya@taashee.com",
+    "company": "Taashee Linux Services",
+    "original_message_id": "19f966bfe270f43b",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "deepak@uchicago.edu",
+    "company": "IT Services",
+    "original_message_id": "19f966c0ac5dd890",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Deepak Gelda",
+    "title": "Head Of Human Resources",
+    "reply_message_id": "19f966c0ac5dd890",
+    "subject": "One practical growth idea for IT Services",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0250_deepak_at_uchicago.edu.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "ba4b92bf654bb69c709f2f560d17d932f8347182972f49cd9dec017e310c8666",
+    "word_count": 91,
+    "hook_basis": "The University of Chicago"
+  },
+  {
+    "email": "dipti.kothari@satincorp.com",
+    "company": "SA Technologies",
+    "original_message_id": "19f966c180b3a9a1",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Dipti Kothari",
+    "title": "Recruitment Delivery Head",
+    "reply_message_id": "19f966c180b3a9a1",
+    "subject": "One practical growth idea for SA Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0251_dipti.kothari_at_satincorp.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "09dcba35f7fd46cc08944e170a4f47eeb04bb690b8ae4d0867227b2553508b65",
+    "word_count": 110,
+    "hook_basis": "SA Technologies provides comprehensive Global Capability Center solutions that drive innovation and business growth. Expert GCC setup, talent solutions, and digital transformation services."
+  },
+  {
+    "email": "deepak.ramakrishnan@csquare.in",
+    "company": "C-Square Info Solutions",
+    "original_message_id": "19f966c335b842d5",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "b.chintan@introlligent.com",
+    "company": "Introlligent",
+    "original_message_id": "19f966c4347a3c5c",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Chintan Bhatt",
+    "title": "Recruitment Head-US Operations",
+    "reply_message_id": "19f966c4347a3c5c",
+    "subject": "One practical growth idea for Introlligent",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0253_b.chintan_at_introlligent.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "9c0354014d6909ee28bf345e0830d70a21e43d090b97f3380fc4d7ef53e82825",
+    "word_count": 89,
+    "hook_basis": "Introlligent – Introducing Intelligence"
+  },
+  {
+    "email": "da@virsec.com",
+    "company": "Virsec Systems",
+    "original_message_id": "19f966c51a8942cf",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "franklin@thescalers.com",
+    "company": "The Scalers",
+    "original_message_id": "19f966c5fbd5f042",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00"
+  },
+  {
+    "email": "fabiana.sobers@cashapona.com",
+    "company": "Cashapona Technologies",
+    "original_message_id": "19f966c6dbe37848",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:14:32.480000+00:00",
+    "name": "Fabiana Sobers",
+    "title": "Vice President Human Resources",
+    "reply_message_id": "19f966c6dbe37848",
+    "subject": "One practical growth idea for Cashapona Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0256_fabiana.sobers_at_cashapona.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "7ce81f7f80be918a8f88c4056d01a4a13ef86a944819a1722ae1334628204384",
+    "word_count": 96,
+    "hook_basis": "Cashapona – Code is Poetry and Design is Artistry"
+  },
+  {
+    "email": "govind@eoxvantage.com",
+    "company": "EOX Vantage",
+    "original_message_id": "19f966cc22c94a15",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.691000+00:00",
+    "name": "Govind Raj",
+    "title": "Head Of Human Resources",
+    "reply_message_id": "19f966cc22c94a15",
+    "subject": "One practical growth idea for EOX Vantage",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0257_govind_at_eoxvantage.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "af22f2fb8db51da516dca2b75ef9ed46fbbe4eec1e85ca59d309ad32cf8c194e",
+    "word_count": 103,
+    "hook_basis": "EOX Vantage combines expert managed services and BPO teams with Taruvi, our patented workflow automation platform."
+  },
+  {
+    "email": "vineet.shah@facileserv.com",
+    "company": "Facile Services",
+    "original_message_id": "19f966cd53c0182b",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "garima.sangwan@accops.com",
+    "company": "Accops Systems",
+    "original_message_id": "19f966ce41aceae8",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "gunjan@rnftechnologies.com",
+    "company": "RNF Technologies",
+    "original_message_id": "19f966cf423f9e0c",
+    "eligibility": "SUPPRESSED_REPLY",
+    "reason": "Automatic response confirms the recruiter left RNF Technologies and supplied a replacement contact.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "gitanjali.venkatesh@excelenciaconsulting.com",
+    "company": "Excelencia",
+    "original_message_id": "19f966d046c346d0",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Gitanjali Venkatesh",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f966d046c346d0",
+    "subject": "One practical growth idea for Excelencia",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0261_gitanjali.venkatesh_at_excelenciaconsulting.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4b93e4b5b98f926162de7667d7c60bc58a918ea94e8f4dbeef4729fb740742ac",
+    "word_count": 100,
+    "hook_basis": "Excelencia transforms business with Oracle expertise and Digital Engineering, enabling smarter operations and future-ready solutions."
+  },
+  {
+    "email": "giri.babu@neovatic.com",
+    "company": "Neovatic Technologies",
+    "original_message_id": "19f966d172bd74c7",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "hari@zumen.com",
+    "company": "Zumen Inc",
+    "original_message_id": "19f966d27e204eeb",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Harishankar Krishnamurthi",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f966d27e204eeb",
+    "subject": "One practical growth idea for Zumen Inc",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0263_hari_at_zumen.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "433bbc38cde0783948e697a4c5ff455b0b01d785ec93e8def1419e66db3607d1",
+    "word_count": 104,
+    "hook_basis": "Direct procurement and Direct sourcing or Product Manufacturing Companies can be addressed by most comprehensive Source-to-Contract Solution"
+  },
+  {
+    "email": "hariprasadadthale@askbrake.com",
+    "company": "ASK Automotive",
+    "original_message_id": "19f966d36ae09b16",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Hariprasad Adthale",
+    "title": "Head HR & Admin",
+    "reply_message_id": "19f966d36ae09b16",
+    "subject": "One practical growth idea for ASK Automotive",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0264_hariprasadadthale_at_askbrake.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "eb37bb512fd5612694dd19fd6deb79e7bbd9c1e486a0d93f1366f139e200fefe",
+    "word_count": 100,
+    "hook_basis": "India’s largest brake shoe and Advanced Braking Systems manufacturer for two-wheelers in India."
+  },
+  {
+    "email": "gazal@imarkinfotech.com",
+    "company": "iMark Infotech",
+    "original_message_id": "19f966d44eb583bc",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Gazal Singhania",
+    "title": "Head Of Human Resources",
+    "reply_message_id": "19f966d44eb583bc",
+    "subject": "One practical growth idea for iMark Infotech",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0265_gazal_at_imarkinfotech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4a35713fdf74239aea0268fee8e3ffefcf5a5186cfa31ddfab84c3c70217f05d",
+    "word_count": 109,
+    "hook_basis": "We are one of the leading IT/ITES service providers offering a range of internet marketing, mobile & web application development services worldwide."
+  },
+  {
+    "email": "gautam.pathak@opshub.com",
+    "company": "OpsHub,",
+    "original_message_id": "19f966d54ff67328",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Gautam Pathak",
+    "title": "Vice President (Human Resources and Operations)",
+    "reply_message_id": "19f966d54ff67328",
+    "subject": "One practical growth idea for OpsHub,",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0266_gautam.pathak_at_opshub.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "416bf2f4bc6b511fab2f045f4e3909d48e9c499db9a50e30712143772ab70825",
+    "word_count": 106,
+    "hook_basis": "OpsHub is a leading provider of integration and migration solutions for the Application Lifecycle Management (ALM), ITSM, CRM and DevOps Systems."
+  },
+  {
+    "email": "dishank.raj@aeriestechnology.com",
+    "company": "Aeries Technology Group",
+    "original_message_id": "19f966d64938971d",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "gitanjali.verma@w3villa.com",
+    "company": "W3villa Technologies",
+    "original_message_id": "19f966d7abc8a8af",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Gitanjali Verma",
+    "title": "AVP - Human Resources",
+    "reply_message_id": "19f966d7abc8a8af",
+    "subject": "One practical growth idea for W3villa Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0268_gitanjali.verma_at_w3villa.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4d3ffe0a2524b60fc8246c84ee17c1cbd4901f3d9842b0010f1a121b04c56386",
+    "word_count": 113,
+    "hook_basis": "W3villa Technologies is a leading software development company that delivered over 200 projects worldwide with 100+ teams, offering IT development solutions to businesses in various industries."
+  },
+  {
+    "email": "harishankher@codingmart.com",
+    "company": "Codingmart Technologies",
+    "original_message_id": "19f966d8b38c81e7",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "harshita.rathore@moonfroglabs.com",
+    "company": "Moonfrog Labs",
+    "original_message_id": "19f966d99588f866",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "gopalakrishna.gubbi@jsw.in",
+    "company": "JSoft Solutions",
+    "original_message_id": "19f966da54983b10",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "guru@one.com",
+    "company": "one.com",
+    "original_message_id": "19f966db2e5148ab",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Gurucharan Singh",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f966db2e5148ab",
+    "subject": "One practical growth idea for one.com",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0272_guru_at_one.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "fb0f23ae485ae15c0ff9ae469312adfe1a48c5d0fedf67d9eccd55cf9271dc8f",
+    "word_count": 94,
+    "hook_basis": "One.com Web hosting - Domain • Hosting • E-mail"
+  },
+  {
+    "email": "hari.krishnan@avasotech.com",
+    "company": "AVASO Technology Solutions",
+    "original_message_id": "19f966dc0522d1b6",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Hari Krishnan",
+    "title": "Global Head Human Resources",
+    "reply_message_id": "19f966dc0522d1b6",
+    "subject": "One practical growth idea for AVASO Technology Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0273_hari.krishnan_at_avasotech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "3dd95b4d23b5d4e350e5d8ec5e6084705d32cc0147524f184d6cd335ee03c55b",
+    "word_count": 106,
+    "hook_basis": "AVASO Technology Solutions offers comprehensive IT services, including field engineering, end-user computing, network infrastructure, and staff augmentation."
+  },
+  {
+    "email": "himagauri@metamorphtech.com",
+    "company": "MetaMorphoSys Technologies",
+    "original_message_id": "19f966dcdf3eb6b5",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "jagadish.v@realworld-one.com",
+    "company": "realworld one",
+    "original_message_id": "19f966dd8ac55bc7",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Jagadish V",
+    "title": "Head of Talent Management and Culture",
+    "reply_message_id": "19f966dd8ac55bc7",
+    "subject": "One practical growth idea for realworld one",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0275_jagadish.v_at_realworld-one.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "d81e6330ef69775c279813c0b8f0f18c26be9a2bc8d9038d4c9ae2d2430a2023",
+    "word_count": 118,
+    "hook_basis": "realworld one leverages the power of the next major computing platform, Extended Reality (XR) technologies—encompassing Augmented Reality (AR), Mixed Reality (MR), and Virtual Reality (VR)—to deliver innovative solutions that transform training."
+  },
+  {
+    "email": "jasmine.f@ptechnosoft.com",
+    "company": "Perpetuuiti Technosoft PTE",
+    "original_message_id": "19f966de9b3f5bee",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "janani.prakaash@quantela.com",
+    "company": "Quantela",
+    "original_message_id": "19f966df7978e9d9",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "harshida@cctech.co.in",
+    "company": "Centre for Computational Technologies",
+    "original_message_id": "19f966e05c6d9c57",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Harshida Bhamare",
+    "title": "Head HR & operations",
+    "reply_message_id": "19f966e05c6d9c57",
+    "subject": "One practical growth idea for Centre for Computational Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0278_harshida_at_cctech.co.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4170deb0ac4c6bdb45f375dfb098b440c895df6c5d7b9faaa135529935b76fdc",
+    "word_count": 131,
+    "hook_basis": "We help companies to build powerful & scalable engineering applications. We have a unique blend of mathematical modeling, computational engineering, 3D web technology, full stack web development and cloud platforms, all that you will need to build your enterprise application."
+  },
+  {
+    "email": "inderjeet.gujral@apolisrises.com",
+    "company": "Apolis",
+    "original_message_id": "19f966e14d104f4e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "njayakumar@a-bits.com",
+    "company": "Apps Business IT Solutions",
+    "original_message_id": "19f966e2f0eb19aa",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Jayakumar N",
+    "title": "Vice President Human Resources",
+    "reply_message_id": "19f966e2f0eb19aa",
+    "subject": "One practical growth idea for Apps Business IT Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0280_njayakumar_at_a-bits.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "78fdce119bbde25b52a5526135e57e218d4d90eaee8fcae7e5a3811279d1fc72",
+    "word_count": 119,
+    "hook_basis": "Our services leverage collaborative and progressive methods to consistently achieve targeted benchmarks in every project. We specialize in providing practical solutions to exceed all expectations of our clients."
+  },
+  {
+    "email": "jayaprakash@mirafra.com",
+    "company": "Mirafra Technologies",
+    "original_message_id": "19f966e3f784fbdc",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "jothi.prakash@bwdesigngroup.com",
+    "company": "Barry-Wehmiller International",
+    "original_message_id": "19f966e500c5278f",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "justin@near.com",
+    "company": "Near",
+    "original_message_id": "19f966e5cd2ba6f1",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Justin Joseph",
+    "title": "Chief People Officer",
+    "reply_message_id": "19f966e5cd2ba6f1",
+    "subject": "One practical growth idea for Near",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0283_justin_at_near.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "ac38bac9f83eeeec4eb95ec3103a5d52f937a9e12955019350be46f30404af0f",
+    "word_count": 102,
+    "hook_basis": "The premier platform for cross-chain liquidity and trading. Experience efficient, secure, and transparent trades across multiple blockchains."
+  },
+  {
+    "email": "joseph@vdartinc.com",
+    "company": "Dimiour",
+    "original_message_id": "19f966e6c79b1317",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Joseph Francis",
+    "title": "Head Human Resources Development",
+    "reply_message_id": "19f966e6c79b1317",
+    "subject": "One practical growth idea for Dimiour",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0284_joseph_at_vdartinc.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4fe043a85f5187cfbcc9de05014dfba3c57050424360b4e8b59a9b0c088397e2",
+    "word_count": 89,
+    "hook_basis": "You are being redirected..."
+  },
+  {
+    "email": "hsingh@hitachi-solutions.com",
+    "company": "Hitachi Solutions India",
+    "original_message_id": "19f966e7c13fe9a5",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "inventum.recruiter@inventum.net",
+    "company": "Inventum",
+    "original_message_id": "19f966e90f496bfa",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "jasmine.vaswani@worldfashionexchange.com",
+    "company": "WFX - World Fashion Exchange",
+    "original_message_id": "19f966ea3b60a151",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Jasmine Vaswani",
+    "title": "Chief Human Resources Officer (CHRO)",
+    "reply_message_id": "19f966ea3b60a151",
+    "subject": "One practical growth idea for WFX - World Fashion Exchange",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0287_jasmine.vaswani_at_worldfashionexchange.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "58332439d28d3ae8686cc88b89c7de2b4213bc43c539a52589c67704fdc3cf16",
+    "word_count": 114,
+    "hook_basis": "WFX is a collaborative Cloud Fashion-Tech suite. Apparel ERP Solution & Fashion PLM Software for fashion businesses to centralize their production."
+  },
+  {
+    "email": "kapil.katira@thegatewaycorp.com",
+    "company": "Gateway Group of Companies",
+    "original_message_id": "19f966eb4ba01daf",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "karthik.chintapatla@visteon.com",
+    "company": "Visteon Technical And Services Centre",
+    "original_message_id": "19f966ec75dffa30",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "kavita.gupta@anm.com",
+    "company": "ANM",
+    "original_message_id": "19f966eef183ed47",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Kavita Gupta",
+    "title": "Head Of Human Resources (India)",
+    "reply_message_id": "19f966eef183ed47",
+    "subject": "One practical growth idea for ANM",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0290_kavita.gupta_at_anm.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "aa676e8d9c7a41103ea0f4f3f1d196eb13055c4a0cecc6fb8211bf4d3da91d44",
+    "word_count": 104,
+    "hook_basis": "ANM’s mission is to minimize your risk and free you from painful technology infrastructure headaches. Networking and Cybersecurity experts."
+  },
+  {
+    "email": "jyothendraar@aditiconsulting.com",
+    "company": "Aditi Consulting",
+    "original_message_id": "19f966f01e52ca3e",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Jyothendra Reddy",
+    "title": "Senior Director - Recruitment & Operations",
+    "reply_message_id": "19f966f01e52ca3e",
+    "subject": "One practical growth idea for Aditi Consulting",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0291_jyothendraar_at_aditiconsulting.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f477a6e8a09870233e304bec98c25c91e95aad4b9335e2df7c3d9230ee4122f3",
+    "word_count": 107,
+    "hook_basis": "Fueled by imagination, we unlock real value at every stage of our clients’ digital transformation – with speed at scale."
+  },
+  {
+    "email": "ketan.shetty@writerinformation.com",
+    "company": "Writer Information",
+    "original_message_id": "19f966f133548828",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Ketan Shetty",
+    "title": "Head HR",
+    "reply_message_id": "19f966f133548828",
+    "subject": "One practical growth idea for Writer Information",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0292_ketan.shetty_at_writerinformation.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b4265077444ec3a2d1775cee002331b0914982691363e5089697b678c6295be6",
+    "word_count": 115,
+    "hook_basis": "Writer Information helps you transform your business through digitization to spark innovation & growth. Our digital transformation refers to a wide range of industries, services & solutions worldwide."
+  },
+  {
+    "email": "kalyani.mahajan@paramatrix.com",
+    "company": "Paramatrix Technologies.",
+    "original_message_id": "19f966f20868703e",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Kalyani Mahajan",
+    "title": "Associate Vice President Human Resources",
+    "reply_message_id": "19f966f20868703e",
+    "subject": "One practical growth idea for Paramatrix Technologies.",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0293_kalyani.mahajan_at_paramatrix.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "173c0c4f9b88547f2a40234537df66589dbc6bbb7c73ef7533d0ae2c03f3c028",
+    "word_count": 125,
+    "hook_basis": "Paramatrix is a ISO 9001:2015 and ISO 27001:2013 certified organization. A leading IT company headquartered in Mumbai with a subsidiary set up in Hong Kong, Paramatrix is the trusted name for the IT Software Needs of BFSI Sector"
+  },
+  {
+    "email": "kapeesh.saxena@genzeon.com",
+    "company": "Genzeon",
+    "original_message_id": "19f966f2e7dbc6a7",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "kavita.tandon@simplifyhealthcare.com",
+    "company": "Simplify Healthcare",
+    "original_message_id": "19f966f3d3107f13",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "kushagra.pande@jungleegames.com",
+    "company": "Junglee Games",
+    "original_message_id": "19f966f4b876fb4b",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Kushagra",
+    "title": "Director Talent Acquisition",
+    "reply_message_id": "19f966f4b876fb4b",
+    "subject": "One practical growth idea for Junglee Games",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0296_kushagra.pande_at_jungleegames.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "945d2da50a78eda824e5e07d8c7caea6c9544d5e080ee3d3483336cd33df92d1",
+    "word_count": 102,
+    "hook_basis": "Junglee Games provides the most thrilling, action-packed desktop and mobile games engineered by the world"
+  },
+  {
+    "email": "lydia.dsouza@progility.com.au",
+    "company": "Progility Technologies",
+    "original_message_id": "19f966f56cef9621",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "kiran.lal@tomiaglobal.com",
+    "company": "TOMIA",
+    "original_message_id": "19f966f699d8c5fe",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00",
+    "name": "Kiran Lal",
+    "title": "Director & Head Human Resources",
+    "reply_message_id": "19f966f699d8c5fe",
+    "subject": "One practical growth idea for TOMIA",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0298_kiran.lal_at_tomiaglobal.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "30aa03d7f9afaf46629b5c99bb3bf73811da58ec56892e1c5efd6b8ac69f91af",
+    "word_count": 107,
+    "hook_basis": "Our future-ready telecom solutions simplify decisions, and automate processes, empowering providers to embrace new tech and seize opportunities in a changing landscape."
+  },
+  {
+    "email": "krishna_kumar@actis.co.in",
+    "company": "Actis Technologies",
+    "original_message_id": "19f966f75e84fccd",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.692000+00:00"
+  },
+  {
+    "email": "madhuri.rajath@goodera.com",
+    "company": "Goodera",
+    "original_message_id": "19f966f80158ab24",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00"
+  },
+  {
+    "email": "kumara@aditiconsulting.com",
+    "company": "Aditi Consulting",
+    "original_message_id": "19f966f8c16fc59b",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00",
+    "name": "Kumar Anchan",
+    "title": "Director - Recruitment",
+    "reply_message_id": "19f966f8c16fc59b",
+    "subject": "One practical growth idea for Aditi Consulting",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0301_kumara_at_aditiconsulting.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "ac8373bcc04007edd6661bc64bc2890c1aa4b067cbef781edd22d9daa077462f",
+    "word_count": 107,
+    "hook_basis": "Fueled by imagination, we unlock real value at every stage of our clients’ digital transformation – with speed at scale."
+  },
+  {
+    "email": "korak.saha@mjunction.in",
+    "company": "mjunction services",
+    "original_message_id": "19f966f9e1afaba8",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00",
+    "name": "Korak Saha",
+    "title": "Chief People Officer",
+    "reply_message_id": "19f966f9e1afaba8",
+    "subject": "One practical growth idea for mjunction services",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0302_korak.saha_at_mjunction.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "8ef597c12c7a90dda06ab7f67acc203911eaa55ae5eba0a490adfbcff90eda09",
+    "word_count": 116,
+    "hook_basis": "Mjunction provide Best e-auction platforms where buyers and sellers of diverse goods & services, our sourcing platforms promise fair price discovery, brings in transparency and savings to the buyer."
+  },
+  {
+    "email": "lakshmi@triconinfotech.com",
+    "company": "Tricon Infotech",
+    "original_message_id": "19f966fad989a0ee",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00"
+  },
+  {
+    "email": "mahasweta.paul@atyati.com",
+    "company": "atyati Technologies",
+    "original_message_id": "19f966fb92055983",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00",
+    "name": "Mahasweta Paul",
+    "title": "VP - Chief People Officer",
+    "reply_message_id": "19f966fb92055983",
+    "subject": "One practical growth idea for atyati Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0304_mahasweta.paul_at_atyati.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "ed959c43eeeb2677486bbe045f76ce988100d7ece2e563eb86c5584431fadc2f",
+    "word_count": 111,
+    "hook_basis": "Explore how State through transfer (STP) and Artificial Intelligence are transforming the last mile reach, enhancing fraud checkers, and revolutionizing LOS and LMS systems."
+  },
+  {
+    "email": "koundinya.adiraju@testingxperts.com",
+    "company": "TestingXperts",
+    "original_message_id": "19f966fcbb80d1c1",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00",
+    "name": "Koundinya Adiraju",
+    "title": "Vice President Talent Acquisition",
+    "reply_message_id": "19f966fcbb80d1c1",
+    "subject": "One practical growth idea for TestingXperts",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0305_koundinya.adiraju_at_testingxperts.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "8abc3e0297306bcad8ad7d562bd409eddca93028bcc929117411802eb743e2c9",
+    "word_count": 105,
+    "hook_basis": "TestingXperts delivers AI-led quality engineering, software testing, test automation, and digital assurance services to help enterprises release faster with confidence."
+  },
+  {
+    "email": "madhu.kapu@allyis.com",
+    "company": "Allyis",
+    "original_message_id": "19f966fd7fb26dec",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:18:54.693000+00:00",
+    "name": "Madhu Kapu",
+    "title": "Head HR & Operations",
+    "reply_message_id": "19f966fd7fb26dec",
+    "subject": "One practical growth idea for Allyis",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0306_madhu.kapu_at_allyis.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4938f3753ea9c0d6c3a89d1c10b97c177de914df0dca02ddd75d0e94bc7ea386",
+    "word_count": 90,
+    "hook_basis": "Home - Tech Mahindra Allyis"
+  },
+  {
+    "email": "mandeep.singh@tulip.co",
+    "company": "Tulip Interfaces",
+    "original_message_id": "19f96701e16f68c7",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00"
+  },
+  {
+    "email": "madhu.n@qualizeal.com",
+    "company": "QualiZeal",
+    "original_message_id": "19f96702cb39b41a",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00",
+    "name": "Madhu Nakkala",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f96702cb39b41a",
+    "subject": "One practical growth idea for QualiZeal",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0308_madhu.n_at_qualizeal.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "de7f055ef35bae9da78789c6cd6b5dd04ef0c44a6e9786be8b993ee79030652f",
+    "word_count": 89,
+    "hook_basis": "You are being redirected..."
+  },
+  {
+    "email": "mayank.agarwal@gaana.com",
+    "company": "Gaana",
+    "original_message_id": "19f967038f8a643f",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00"
+  },
+  {
+    "email": "madhvi.arora@yodlee.com",
+    "company": "Envestnet",
+    "original_message_id": "19f967049a7eaa0c",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00"
+  },
+  {
+    "email": "mandeep.virdi@esri.in",
+    "company": "Esri India",
+    "original_message_id": "19f967055b8ae6ae",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00",
+    "name": "Mandeep Virdi",
+    "title": "Head of Human Resources",
+    "reply_message_id": "19f967055b8ae6ae",
+    "subject": "One practical growth idea for Esri India",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0311_mandeep.virdi_at_esri.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f72892fc71d1099c7ce9045b70d26be8ee641816b5b57ce0b91313fb3f4a3c77",
+    "word_count": 115,
+    "hook_basis": "Esri's GIS mapping software is the most powerful mapping and spatial data analytics technology available. Learn how governments and businesses use GIS to improve operational & business decisions."
+  },
+  {
+    "email": "mahalakshmi@unilogcorp.com",
+    "company": "Unilog",
+    "original_message_id": "19f96706ce765474",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00"
+  },
+  {
+    "email": "manian@callezee.com",
+    "company": "Info Network Management Company",
+    "original_message_id": "19f96707e2285003",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00",
+    "name": "Manian Chennai",
+    "title": "head talent resourcing",
+    "reply_message_id": "19f96707e2285003",
+    "subject": "One practical growth idea for Info Network Management Company",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0313_manian_at_callezee.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "a0b6656e398d8a45975fd256f8e2b68dc0478e177eb33855253348c50715b9a8",
+    "word_count": 121,
+    "hook_basis": "Call Ezee is your go-to search engine for local services in Chennai. Reach us at 0 42 42 42 42 42 for quick access to reliable service providers across India"
+  },
+  {
+    "email": "kramachandran@hitachi-solutions.com",
+    "company": "Hitachi Solutions Asia Pacific",
+    "original_message_id": "19f96708d24e77af",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.488000+00:00"
+  },
+  {
+    "email": "maya.john@verse.in",
+    "company": "VerSe Innovation",
+    "original_message_id": "19f96709dcb18159",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Maya John",
+    "title": "Chief People Officer",
+    "reply_message_id": "19f96709dcb18159",
+    "subject": "One practical growth idea for VerSe Innovation",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0315_maya.john_at_verse.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "c32f972d9379fbab5520f66563686263eece9ebe68fdab2d75b441634ad09559",
+    "word_count": 96,
+    "hook_basis": "VerSe powers India’s fastest growing short video app, Josh"
+  },
+  {
+    "email": "manin@karyatech.com",
+    "company": "KARYA Technologies",
+    "original_message_id": "19f9670a89b9eec1",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "maximus.j@infoplusltd.co.uk",
+    "company": "Infoplus Technologies UK",
+    "original_message_id": "19f9670b76f4152d",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Maximus J",
+    "title": "Head of HR",
+    "reply_message_id": "19f9670b76f4152d",
+    "subject": "One practical growth idea for Infoplus Technologies UK",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0317_maximus.j_at_infoplusltd.co.uk.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "10a839f8aae9f9b502e04874ea722386ce4209bd5ba5791c554e901adacdff6c",
+    "word_count": 111,
+    "hook_basis": "InfoPlus is an international IT Company based in India, that offers web design, software development, mobile apps and SEO services. Contact Now!"
+  },
+  {
+    "email": "meenakshi.jha@talentica.com",
+    "company": "Talentica Software",
+    "original_message_id": "19f9670c5e24e74f",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "minal.vilekar@theimperative.in",
+    "company": "Imperative Business Ventures",
+    "original_message_id": "19f9670d46ff6b76",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "mayur.sisodiya@collabera.com",
+    "company": "Collabera India",
+    "original_message_id": "19f9670f5fce31cb",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Mayur Sisodiya",
+    "title": "Associate Delivery Director - Talent Acquisition",
+    "reply_message_id": "19f9670f5fce31cb",
+    "subject": "One practical growth idea for Collabera India",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0320_mayur.sisodiya_at_collabera.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "4372fc88815b3e8730802920bbe5973eb571e950401fafebcf804b33d09eb31b",
+    "word_count": 109,
+    "hook_basis": "Collabera is a leading global staffing solutions provider, helping Fortune 500 companies and enterprises accelerate growth with IT talent and consulting services."
+  },
+  {
+    "email": "mehak@startupnation.com",
+    "company": "StartUP",
+    "original_message_id": "19f967111ca62306",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "mayank@tripoto.com",
+    "company": "Tripoto",
+    "original_message_id": "19f96712077ceb25",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Mayank Sharma",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f96712077ceb25",
+    "subject": "One practical growth idea for Tripoto",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0322_mayank_at_tripoto.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "03047f223f9648fe2d57e378bea24f2311d91ab09d07b49876cc21ff3d1387ab",
+    "word_count": 108,
+    "hook_basis": "Tripoto is the biggest travel community and platform for discovering places, booking tour packages and planning travels through personal experiences & travel guides."
+  },
+  {
+    "email": "medha.sharma@kiwitech.com",
+    "company": "KiwiTech",
+    "original_message_id": "19f967133e4e5a5a",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "minal@protechmanize.com",
+    "company": "ProTechmanize Solutions",
+    "original_message_id": "19f96713ee531c09",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Minal Wadlawala",
+    "title": "Chief Human Resources Officer",
+    "reply_message_id": "19f96713ee531c09",
+    "subject": "One practical growth idea for ProTechmanize Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0324_minal_at_protechmanize.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b76eadc166a034be7f00cb082bbcad6d5d2806b539a0f892607757755a0dadbe",
+    "word_count": 105,
+    "hook_basis": "Discover ProTechmanize managed cybersecurity services, including VAPT, SOC, cloud, network, GRC and advisory solutions to protect modern businesses."
+  },
+  {
+    "email": "mukesh.t@lrsservices.in",
+    "company": "LRS Services (P)",
+    "original_message_id": "19f96714f1d6f039",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Mukesh Tiwary",
+    "title": "Head of HR",
+    "reply_message_id": "19f96714f1d6f039",
+    "subject": "One practical growth idea for LRS Services (P)",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0325_mukesh.t_at_lrsservices.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "d64f3bd612b43f3e7ab2e86e03a915e495820c622f097e0029a4f37a3a0142dd",
+    "word_count": 112,
+    "hook_basis": "Discover comprehensive Enterprise IT Services, Cybersecurity, Automation, and Network Services at LRS Services. Ensure uptime and efficiency with our expert solutions. Explore now!"
+  },
+  {
+    "email": "miriam.shaju@avanzegroup.com",
+    "company": "Avanze",
+    "original_message_id": "19f96715a99cd4e2",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Miriam Shaju",
+    "title": "Director, Human Resources",
+    "reply_message_id": "19f96715a99cd4e2",
+    "subject": "One practical growth idea for Avanze",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0326_miriam.shaju_at_avanzegroup.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "8ecbb0d578e3c61df9e56fa2483be0b5287f0d92ad381e7df85483864e43612d",
+    "word_count": 103,
+    "hook_basis": "Connect with us for solutions which will enhance the productivity of your loan origination, title & Settlement business."
+  },
+  {
+    "email": "malini.venugopal@people10.com",
+    "company": "People10 Technologies",
+    "original_message_id": "19f96716b7a57efa",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Malini Venugopal",
+    "title": "Director Human Resources",
+    "reply_message_id": "19f96716b7a57efa",
+    "subject": "One practical growth idea for People10 Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0327_malini.venugopal_at_people10.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "357f4666984f1873cc90ecbd52342783fda3968c652e7432183adf6ec180d196",
+    "word_count": 110,
+    "hook_basis": "Your trusted software development company that offer IT solutions tailored to your business needs. We offer complete solutions that drive efficiency and growth."
+  },
+  {
+    "email": "kunal.acharya@impelsys.com",
+    "company": "Impelsys",
+    "original_message_id": "19f9671773584556",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "mrugesh.raval@nascentinfo.com",
+    "company": "Nascent Info Technologies",
+    "original_message_id": "19f967185b58c01e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "mamta.yadav@amantyatech.com",
+    "company": "Amantya Technologies",
+    "original_message_id": "19f967191e5897dd",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Mamta Yadav",
+    "title": "Head of Talent Acquisition",
+    "reply_message_id": "19f967191e5897dd",
+    "subject": "One practical growth idea for Amantya Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0330_mamta.yadav_at_amantyatech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "e452d92fc7f091ea9c5e5d58c305bcdc6af8c2ba3e3b916a17b4de2de05f5951",
+    "word_count": 95,
+    "hook_basis": "Amantya Technology - AI, Telecom & Software Solutions"
+  },
+  {
+    "email": "mili.panicker@webengage.com",
+    "company": "WebEngage",
+    "original_message_id": "19f96719ecc3d15d",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Mili Panicker",
+    "title": "AVP - HR & People Operations",
+    "reply_message_id": "19f96719ecc3d15d",
+    "subject": "One practical growth idea for WebEngage",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0331_mili.panicker_at_webengage.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "29d48a4300563b99e28c922e42b5b6276d25ea165a43760027f81695c90ee975",
+    "word_count": 107,
+    "hook_basis": "WebEngage offers CDP, Omnichannel Campaign Manager and Web & App Personalization Engine - to help brands boost their revenue from existing customers."
+  },
+  {
+    "email": "kavita.yadav@valiancesolutions.com",
+    "company": "Valiance Solutions",
+    "original_message_id": "19f9671aecb7564a",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Kavita Yadav",
+    "title": "AVP-Human Resources",
+    "reply_message_id": "19f9671aecb7564a",
+    "subject": "One practical growth idea for Valiance Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0332_kavita.yadav_at_valiancesolutions.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "c5542a5fa44d386f9993d36c8b34351ed4d044ae211c6f716ffedaddc23fd51b",
+    "word_count": 102,
+    "hook_basis": "Valiance Solutions helps enterprises drive digital transformation with cutting-edge AI, machine learning, and analytics services."
+  },
+  {
+    "email": "meghana@idrive.com",
+    "company": "IDrive Software India",
+    "original_message_id": "19f9671bd7bf79f3",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "mohammed@uniphore.com",
+    "company": "Uniphore",
+    "original_message_id": "19f9671cba6f2991",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "narendra.s@netenrich.com",
+    "company": "Netenrich,",
+    "original_message_id": "19f9671d99e8ea3a",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "n.siddharth@urbanpiper.com",
+    "company": "UrbanPiper",
+    "original_message_id": "19f9671fd8ece422",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Naga Siddharth",
+    "title": "Chief Human Resources Officer",
+    "reply_message_id": "19f9671fd8ece422",
+    "subject": "One practical growth idea for UrbanPiper",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0336_n.siddharth_at_urbanpiper.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "5c65addcdeb3586acf12f272a35678556d9069c08faab39256baf9239ad708b2",
+    "word_count": 105,
+    "hook_basis": "UrbanPiper's POS integrations allow you to manage orders from Swiggy, Zomato, UberEats, Talabat and others straight from your existing POS"
+  },
+  {
+    "email": "narender@lsarecruit.co.uk",
+    "company": "LSA Recruit",
+    "original_message_id": "19f96721363965a4",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Narender Thatipalli",
+    "title": "Head of Talent Acquisition (UK, Europe & India)",
+    "reply_message_id": "19f96721363965a4",
+    "subject": "One practical growth idea for LSA Recruit",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0337_narender_at_lsarecruit.co.uk.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f4ce792e19d9a44443dfa118842a32c4e1a0c650bc90189526aace21637671a5",
+    "word_count": 112,
+    "hook_basis": "LSA Recruit connects top IT and technology talent with leading employers across the UK and globally. Explore jobs, recruitment services, and expert career support today."
+  },
+  {
+    "email": "naresh@ncsus.net",
+    "company": "National Computer Systems",
+    "original_message_id": "19f967225628a3ab",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Naresh Kumar",
+    "title": "Recruiting Director",
+    "reply_message_id": "19f967225628a3ab",
+    "subject": "One practical growth idea for National Computer Systems",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0338_naresh_at_ncsus.net.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "6d423c64852b793609b7a6027285dea6bf0549fe1e97475febe1c0ba9f7a1478",
+    "word_count": 109,
+    "hook_basis": "Staffing and software development solutions for organizations that meet the challenges of the unpredictably changing markets in the business environment."
+  },
+  {
+    "email": "nayaki@numerictech.com",
+    "company": "Numeric Technologies",
+    "original_message_id": "19f9672330c525fe",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "neetu.choudhary@idsnext.com",
+    "company": "IDS NEXT Business Solutions",
+    "original_message_id": "19f967245cef2dba",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Neetu Choudhary",
+    "title": "Associate Vice President Human Resources",
+    "reply_message_id": "19f967245cef2dba",
+    "subject": "One practical growth idea for IDS NEXT Business Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0340_neetu.choudhary_at_idsnext.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "7c0df2935505b6d45fbd8a92ff25b2ad871d3530f424ca71e6f3f19131222439",
+    "word_count": 106,
+    "hook_basis": "Cloud-based hotel, restaurant, wellness, leisure, and banquet management software. To streamline operations and grow revenue."
+  },
+  {
+    "email": "namita.sinha@sunlife.com",
+    "company": "Sun Life",
+    "original_message_id": "19f967253130b1e6",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "mukta.dewan@caeliusconsulting.com",
+    "company": "Caelius Consulting",
+    "original_message_id": "19f967260d18ec08",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Mukta Dewan",
+    "title": "Chief People Officer at Caelius Consulting",
+    "reply_message_id": "19f967260d18ec08",
+    "subject": "One practical growth idea for Caelius Consulting",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0342_mukta.dewan_at_caeliusconsulting.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "1681b5d548ccf2a9a1651b73fa9d1475a9c45fc2dacd2852aefa5a0210b35408",
+    "word_count": 104,
+    "hook_basis": "Expert Salesforce consulting, implementation, and strategic guidance for enterprise organizations. Transform your business with proven Salesforce solutions."
+  },
+  {
+    "email": "mmitra@adaequare.com",
+    "company": "Adaequare",
+    "original_message_id": "19f96726e5809070",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "nagle@valethi.com",
+    "company": "Valethi Technologies",
+    "original_message_id": "19f96727b54cf80c",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Neena Nagle",
+    "title": "Chief Human Resources Officer",
+    "reply_message_id": "19f96727b54cf80c",
+    "subject": "One practical growth idea for Valethi Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0344_nagle_at_valethi.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "c4b53c122abf71f50be0556a1e0ef9de545daceb9b3128efe811acbdb30dc575",
+    "word_count": 109,
+    "hook_basis": "We help companies become more efficient by automating processes, impact business outcomes with actionable insights & capitalize on growth with smart applications."
+  },
+  {
+    "email": "naveen@dynpro.com",
+    "company": "DynPro,",
+    "original_message_id": "19f967288515be9e",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "naveen@primusglobal.com",
+    "company": "PRIMUS Global Technologies",
+    "original_message_id": "19f967294499c948",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Naveen Kumar",
+    "title": "Associate Director Talent Acquisition",
+    "reply_message_id": "19f967294499c948",
+    "subject": "One practical growth idea for PRIMUS Global Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0346_naveen_at_primusglobal.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "93fc07acd66469b867c4c5e525d3b0309f8aec20278db8fbc9460221fb633037",
+    "word_count": 112,
+    "hook_basis": "PRIMUS brings together the IT consultants and technologies to deliver the results our clients are seeking across a broad range of business initiatives."
+  },
+  {
+    "email": "neha@dynalogindia.com",
+    "company": "Dynalog India",
+    "original_message_id": "19f9672bebbccceb",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "narayana.pawar@privafy.com",
+    "company": "Privafy",
+    "original_message_id": "19f9672dbe34a0df",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Narayana Pawar",
+    "title": "Director, Human Resources & Biz. Ops.",
+    "reply_message_id": "19f9672dbe34a0df",
+    "subject": "One practical growth idea for Privafy",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0348_narayana.pawar_at_privafy.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "b4735bfd40a113b869bf62cb18191e936fd0d7c33aff8b57f0e9c536c49a9332",
+    "word_count": 107,
+    "hook_basis": "Want to simplify—and strengthen—your cyber security, eliminate deployment complexity, and slash expenses? Let's talk about how you can Work Assured with Privafy."
+  },
+  {
+    "email": "nikhil.kadu@verinite.com",
+    "company": "Verinite",
+    "original_message_id": "19f9672eb5ef6a42",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "nalini@amresearch.in",
+    "company": "AM Research",
+    "original_message_id": "19f9672f708e1313",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Nalini Panwar",
+    "title": "Director of Human Resources & Research",
+    "reply_message_id": "19f9672f708e1313",
+    "subject": "One practical growth idea for AM Research",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0350_nalini_at_amresearch.in.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "32f04f9bdd067127f8860299b5bf99682aab7696f821359c5406af1cc0a886ab",
+    "word_count": 94,
+    "hook_basis": "Your trusted partner for Research-driven Talent Solutions"
+  },
+  {
+    "email": "neha.bhandari@vmock.com",
+    "company": "VMock",
+    "original_message_id": "19f967305de166f4",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "neerajsharma@cavistatech.com",
+    "company": "Cavista",
+    "original_message_id": "19f967313f9e66d8",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Neeraj Sharma",
+    "title": "Director People Operations, India",
+    "reply_message_id": "19f967313f9e66d8",
+    "subject": "One practical growth idea for Cavista",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0352_neerajsharma_at_cavistatech.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "f68617556fd12ba7f78f118a159d2180997105d5b6b9b801b5b45bcf945b8525",
+    "word_count": 95,
+    "hook_basis": "Cavista Technologies empowers organizations with technology solutions to accelerate growth."
+  },
+  {
+    "email": "nirmala@technobind.com",
+    "company": "TechnoBind Solutions",
+    "original_message_id": "19f967321ae234d5",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Nirmala Nayak",
+    "title": "Head of HR",
+    "reply_message_id": "19f967321ae234d5",
+    "subject": "One practical growth idea for TechnoBind Solutions",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0353_nirmala_at_technobind.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "abb0e3b52aae9d9ad4a54aed9d893d629b03e34a13d0c3240ae8390f9a1208cb",
+    "word_count": 105,
+    "hook_basis": "Technobind is a technology distributor that offers certified resources to help you provide cybersecurity solutions to your customers."
+  },
+  {
+    "email": "nidhuraj@everest.engineering",
+    "company": "EverestEngineering",
+    "original_message_id": "19f967331d31feda",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "neel.rao@serole.com",
+    "company": "Serole Technologies",
+    "original_message_id": "19f96733f32d3973",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00",
+    "name": "Neelakanteshwar Rao",
+    "title": "Head HR",
+    "reply_message_id": "19f96733f32d3973",
+    "subject": "One practical growth idea for Serole Technologies",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0355_neel.rao_at_serole.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "6bcea37be33fde0eea1f7d66efe2e5f40492d8a67ef36bdf87a50dde5fc6e112",
+    "word_count": 108,
+    "hook_basis": "Serole Provides End to End Technology Consulting IT Services and Solutions for Enterprise Customers to Transform Their Business Growth With Innovations."
+  },
+  {
+    "email": "naveen.shankar@estuate.com",
+    "company": "Estuate,",
+    "original_message_id": "19f9673517742aee",
+    "eligibility": "SUPPRESSED_BOUNCE",
+    "reason": "Recipient appears in authoritative bounce audit.",
+    "eligible_after": "2026-07-25T23:22:35.489000+00:00"
+  },
+  {
+    "email": "neha.c@greyorange.com",
+    "company": "GreyOrange",
+    "original_message_id": "19f9673cf285a9a1",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:26:39-07:00",
+    "name": "Neha Chaudhary",
+    "title": "Associate Director-HRBP",
+    "reply_message_id": "19f9673cf285a9a1",
+    "subject": "One practical growth idea for GreyOrange",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0357_neha.c_at_greyorange.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "a15b4ad4c3e44b5295fae321f3bcd8d9d5939abbc8909a41bcd7c06c59f46206",
+    "word_count": 106,
+    "hook_basis": "Learn about GreyOrange 2026 from GreyOrange, where AI-driven warehouse and retail store solutions reduce costs, increase accuracy and power omnichannel success."
+  },
+  {
+    "email": "neha.kohli@benq.com",
+    "company": "BenQ India",
+    "original_message_id": "19f9673e11ab91db",
+    "eligibility": "ELIGIBLE",
+    "reason": "",
+    "eligible_after": "2026-07-25T16:26:44-07:00",
+    "name": "Neha Kohli",
+    "title": "Associate Director Human Resources",
+    "reply_message_id": "19f9673e11ab91db",
+    "subject": "One practical growth idea for BenQ India",
+    "body_file": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\followup_bodies\\0358_neha.kohli_at_benq.com.txt",
+    "attachment_files": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf"
+    ],
+    "body_sha256": "9c90f9a09271499e0025934e5d8c9f49161521cb22e73442b4e4b4f4ea2db4cc",
+    "word_count": 113,
+    "hook_basis": "BenQ is global leader in technology products, offering a range of LCD monitors, projectors, webcams and LED lamps that bring quality and enjoyment to your life."
+  },
+  {
+    "email": "nisha.motwani@pratititech.com",
+    "company": "Pratiti Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nikita@goleadingit.com",
+    "company": "Leading IT",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nirmiti.hr@eventbeep.com",
+    "company": "EventBeep",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nitin.suri@webomaze.com",
+    "company": "Webomaze Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "pankaj.chopra@corecard.com",
+    "company": "CoreCard India",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nupur@ixigo.com",
+    "company": "ixigo",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nimmy.c@v2solutions.com",
+    "company": "V2Solutions",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nitin.g@intellectbizware.com",
+    "company": "Intellect Bizware Services",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:06.750000+00:00"
+  },
+  {
+    "email": "nikhil.m@purplle.com",
+    "company": "Purplle.com",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "pdutta@diabsolut.com",
+    "company": "Diabsolut Inc",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "nisharoy@aabasoft.com",
+    "company": "Aabasoft",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "phani.kumar@soroco.com",
+    "company": "Soroco",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "paul.jacob@pramati.com",
+    "company": "Pramati Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "patel.kavita@jeksonvision.com",
+    "company": "Jekson Vision",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "pooja@zentekinfosoft.com",
+    "company": "Zentek Infosoft",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "nitin.sharma@altudo.co",
+    "company": "Altudo",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:18.440000+00:00"
+  },
+  {
+    "email": "psingh@everquote.com",
+    "company": "EverQuote",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "paul.daniel@tanla.com",
+    "company": "Tanla Platforms",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "nitesh.karir@moksatechnologies.com",
+    "company": "mokSa Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "niharika.patel@jetsynthesys.com",
+    "company": "JetSynthesys",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "pooja.pareek@myglamm.com",
+    "company": "MyGlamm",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "pooja.madappa@netradyne.com",
+    "company": "Netradyne",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "pooja.arora@minosha.in",
+    "company": "Minosha India",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "pragya.parashar@claritusconsulting.com",
+    "company": "Claritus Management Consulting",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:34.785000+00:00"
+  },
+  {
+    "email": "pradeep_r@3dplmsoftware.com",
+    "company": "Dassault Systems",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "prasad_k@abmindia.com",
+    "company": "ABM Knowledgeware",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "pranay@precisiontechcorp.com",
+    "company": "Precision Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "pranali.shinde@featsystems.com",
+    "company": "Feat Systems",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "prakash.rc@kriyanxw.com",
+    "company": "Kriya IT",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "prasaanth.s@ivymobility.com",
+    "company": "Ivy Mobility",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "pranitha@tyfone.com",
+    "company": "tyfone,",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "poornima@testvagrant.com",
+    "company": "TestVagrant Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:45.593000+00:00"
+  },
+  {
+    "email": "pragati@onamagroup.com",
+    "company": "Onama Consultants",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "prajeeth.g@winwire.com",
+    "company": "WinWire Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "prashant.parashar@clevertap.com",
+    "company": "CleverTap",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "preetha@frontier.in",
+    "company": "Frontier Business systems",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "poonam.yadav@webmobril.com",
+    "company": "WebMobril Technologies",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "prajeetha.prasad@thoughtspot.com",
+    "company": "ThoughtSpot",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "pratyush.sinha@catalystone.com",
+    "company": "CatalystOne Solutions",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "preeti.kalyankar@mosambee.com",
+    "company": "Mosambee",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:31:57.882000+00:00"
+  },
+  {
+    "email": "preethy.paul@insemitech.com",
+    "company": "Insemi Technology Services",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "pritha@near.com",
+    "company": "Near",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "pradeep@servosys.com",
+    "company": "Servosys Solutions",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "pmani@verisys.com",
+    "company": "Verisys Corporation",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "preetham.singh@tanla.com",
+    "company": "Tanla Platforms",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "pravin.subba@tanla.com",
+    "company": "Tanla Platforms",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "prashanth.kulkarni@v2solutions.com",
+    "company": "V2Solutions",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  },
+  {
+    "email": "rabi@flobiz.in",
+    "company": "FloBiz",
+    "original_message_id": "",
+    "eligibility": "SUPPRESSED_NOT_SENT",
+    "reason": "",
+    "eligible_after": "2026-07-25T23:32:12.368000+00:00"
+  }
+]

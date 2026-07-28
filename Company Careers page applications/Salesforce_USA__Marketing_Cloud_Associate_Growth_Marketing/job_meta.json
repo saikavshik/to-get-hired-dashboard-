@@ -1,0 +1,53 @@
+{
+  "id": 11,
+  "company": "Salesforce (USA)",
+  "role": "Marketing Cloud Associate / Growth Marketing",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site?q=marketing+associate",
+  "resolved_posting_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Solution-Engineer--Pre-Sales---Small--Medium---Growth-Business_JR318273?q=marketing+associate",
+  "resolved_title": "Solution Engineer (Pre-Sales)- Small, Medium & Growth Business",
+  "match_score": 9.5,
+  "platform": "workday",
+  "scrape_status": "resolved",
+  "scraped_at": "2026-06-14T06:05:19Z",
+  "location": "San Francisco / New York, USA",
+  "salary": "$75,000-$100,000/yr (~62-83 LPA)",
+  "job_type": "Growth Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Seeking visa sponsorship for international roles."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band ($75,000-$100,000/yr (~62-83 LPA)) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Salesforce Futureforce hires B.Tech grads at 0-2 years. CRM workflow depth from HubSpot/Zoho transfers to Marketing Cloud; AI/ML degree is a differentiator on their university hire track. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: workday. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:45.107551+00:00",
+  "job_id": 11,
+  "source": "career_page"
+}

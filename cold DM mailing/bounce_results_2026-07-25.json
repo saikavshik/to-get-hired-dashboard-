@@ -1,0 +1,97 @@
+{
+  "anand@hubilo.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c4e341c4353",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "anand.e@increff.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c4d0f45ca5c",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "bhavin@mydukaan.io": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c4c4a382aac",
+    "bounce_reason": "Recipient email account not found"
+  },
+  "anil.chandra@thoughtspot.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c49f598fbf6",
+    "bounce_reason": "550 recipient address not found"
+  },
+  "francis.gonsalves@moengage.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c48208d62d8",
+    "bounce_reason": "Recipient email account not found"
+  },
+  "rkukreja@pelican.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c425078eace",
+    "bounce_reason": "Recipient address not found"
+  },
+  "rakshita@easyeat.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c4132945060",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "benoy.koshy@sisainfosec.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c3fecc17250",
+    "bounce_reason": "Office 365 recipient unknown"
+  },
+  "radhika.boppana@blackstraw.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c3f1f6d31cc",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "priyom.barooah@kritikalvision.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c3e961a42c3",
+    "bounce_reason": "Recipient address not found"
+  },
+  "pk@eightfold.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c3a67386490",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "paul@salesken.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c3973874a43",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "msitania@egain.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c376970fc30",
+    "bounce_reason": "Recipient address not found"
+  },
+  "madhuk@lentra.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c35b9526358",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "harith.chambravalli@observe.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c3433cacbb7",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "girish.subramanian@symphonyretailai.com": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c337197cc3f",
+    "bounce_reason": "Recipient address not found"
+  },
+  "dharmendra.rawat@lumiq.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c32bfaaebe0",
+    "bounce_reason": "Recipient address not found"
+  },
+  "albino@pixis.ai": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c2bc5105a2b",
+    "bounce_reason": "550 5.1.1 recipient address not found"
+  },
+  "pavithra.desai@infracloud.io": {
+    "bounce_date": "2026-07-25",
+    "bounce_message_id": "19f95c2b121dbbd3",
+    "bounce_reason": "Recipient address not found"
+  }
+}

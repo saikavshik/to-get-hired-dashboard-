@@ -1,0 +1,16 @@
+{
+  "audited_at": "2026-07-25T02:18:29.7965863+05:30",
+  "scope": "All 50 recruitment outreach messages sent on 2026-07-25",
+  "gmail_searches": {
+    "mailer_daemon_or_postmaster": 19,
+    "delivery_failure_subjects": 19,
+    "legacy_batch_replies": 0,
+    "enriched_batch_replies": 0
+  },
+  "result": {
+    "confirmed_bounces": 19,
+    "confirmed_replies": 0,
+    "confirmed_interviews": 0
+  },
+  "interpretation": "Gmail confirmed 19 hard bounces and no recruiter replies. The remaining 31 sends are not treated as confirmed engagement."
+}

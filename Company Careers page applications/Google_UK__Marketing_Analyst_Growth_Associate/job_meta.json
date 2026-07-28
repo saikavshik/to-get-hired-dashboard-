@@ -1,0 +1,53 @@
+{
+  "id": 13,
+  "company": "Google (UK)",
+  "role": "Marketing Analyst / Growth Associate",
+  "url": "https://careers.google.com/jobs/results/?q=marketing+analyst&location=London%2C+UK",
+  "resolved_posting_url": "https://careers.google.com/jobs/results/?q=marketing+analyst&location=London%2C+UK",
+  "resolved_title": "Marketing Analyst / Growth Associate",
+  "match_score": 0.0,
+  "platform": "google_meta",
+  "scrape_status": "fallback_metadata",
+  "scraped_at": "2026-06-14T06:05:45Z",
+  "location": "London, UK",
+  "salary": "GBP 40,000-60,000/yr (~42-63 LPA)",
+  "job_type": "Growth Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Seeking visa sponsorship for international roles."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (GBP 40,000-60,000/yr (~42-63 LPA)) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Google London houses a major EMEA growth and performance marketing team. English fluency + AI/ML + performance background is a strong fit. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: google_meta. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:45.389924+00:00",
+  "job_id": 13,
+  "source": "career_page"
+}

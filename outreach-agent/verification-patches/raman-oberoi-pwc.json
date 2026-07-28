@@ -1,0 +1,36 @@
+{
+  "profileHeadline": "National Lead Talent Acquisition at PwC",
+  "profileLocation": "Gurugram, Haryana, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms he is National Lead Talent Acquisition at PwC.",
+    "He is based in Gurugram and is a senior India-wide recruiting leader.",
+    "His profile currently has no visible recent posts, so the draft does not invent an activity-based hook.",
+    "PwC India's current site frames its market approach around the AI Edge, while its official careers route covers candidates starting out and experienced professionals."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T13:24:14.614Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_PWC_INDIA_NATIONAL_TA_LEAD_CONFIRMED",
+    "note": "Senior India recruiting leader for truthful campus and early-career routing."
+  },
+  "roleVerification": {
+    "title": "PwC India campus and early-career business and technology pipeline",
+    "result": "CURRENT_CAMPUS_PIPELINE_OLD_REQ_UNCONFIRMED",
+    "url": "https://www.pwc.in/careers/campus-careers.html",
+    "secondaryUrl": "https://www.pwc.in/careers/opportunities.html",
+    "note": "PwC India's official careers pages confirm opportunities for candidates starting out and campus pathways across business and technology. Source Job ID 266325WD was not confirmed. A GenAI Associate listing closed on July 6, 2026, and was not cited.",
+    "verifiedAt": "2026-07-26T13:24:14.614Z"
+  },
+  "liveRole": "PwC India campus and early-career analytics, consulting and technology pipeline",
+  "connectionNote": "Hi Raman - your national TA leadership as PwC India builds around its AI Edge stood out. I'm a 2026 AI/ML grad and founder exploring campus consulting routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Raman - your national TA vantage point as PwC India builds around its AI Edge stood out. I'm a 2026 AI/ML grad and founder; I turned Rs 40K into a Rs 2.75Cr pipeline while cutting CPL 54%. PwC's campus route confirms business and technology hiring, but I found no live aligned req. Could my AI + commercial evidence merit a brief screen or routing?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Raman: I can share a one-page case linking AI/ML, stakeholder work and a 54% CPL reduction to PwC's tech-powered consulting paths. Which campus or early-career stream should a 2026 engineering graduate follow?",
+  "followUpDmEdited": true,
+  "priorityScore": 93,
+  "priorityReason": "current PwC India national TA lead; official campus pipeline; strong AI, analytics and consulting evidence"
+}

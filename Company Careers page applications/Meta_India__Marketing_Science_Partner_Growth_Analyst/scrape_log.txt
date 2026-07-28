@@ -1,0 +1,4 @@
+[2026-06-14T06:12:07Z] start id=37 platform=google_meta url=https://www.metacareers.com/jobs/?offices%5B0%5D=Bangalore&teams%5B0%5D=Marketing
+[2026-06-14T06:12:12Z] listing scrape failed: Scrape ID: 019ec4c2-4cd6-7240-912b-f5bf225bc63d
+'teams%5B0%5D' is not recognized as an internal or external command,
+operable program or batch file.

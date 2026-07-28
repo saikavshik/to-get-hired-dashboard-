@@ -1,0 +1,3 @@
+[2026-06-20T16:58:02Z] start id=60 platform=workday url=https://apply.deloitte.com/careers/SearchJobs/Technology%20Consulting
+[2026-06-20T16:58:11Z] listing links found: 84
+[2026-06-20T16:58:11Z] best match score=6.0 url=https://apply.deloitte.com/en_US/careers/JobDetail/Technology-Strategy-Manager/355028

@@ -1,0 +1,605 @@
+[
+  {
+    "email": "nisha.saini@aurigait.com",
+    "company": "Auriga IT Consulting",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9654837e0704e",
+    "followup_message_id": "19f9e227865b90b0",
+    "thread_id": "19f9654837e0704e",
+    "sent_at": "2026-07-26T16:45:02+05:30"
+  },
+  {
+    "email": "amit.prayagi@claimgenius.com",
+    "company": "Claim Genius",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9655b3d66fb1a",
+    "followup_message_id": "19f9e229b70c095c",
+    "thread_id": "19f9655b3d66fb1a",
+    "sent_at": "2026-07-26T16:45:02+05:30"
+  },
+  {
+    "email": "sangeethab@sidgs.com",
+    "company": "SID Global Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9656b87f8ab6b",
+    "followup_message_id": "19f9e3baaf1f9d32",
+    "thread_id": "19f9656b87f8ab6b",
+    "sent_at": "2026-07-26T17:12:27+05:30"
+  },
+  {
+    "email": "shweta@valuecoders.com",
+    "company": "ValueCoders",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9656c8baa772f",
+    "followup_message_id": "19f9e3c28bb5deb0",
+    "thread_id": "19f9656c8baa772f",
+    "sent_at": "2026-07-26T17:12:55+05:30"
+  },
+  {
+    "email": "nilesh.indulkar@trantorinc.com",
+    "company": "Trantor",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9657bbe2f761f",
+    "followup_message_id": "19f9e3c9daa4557e",
+    "thread_id": "19f9657bbe2f761f",
+    "sent_at": "2026-07-26T17:13:24+05:30"
+  },
+  {
+    "email": "charmaine@streamoid.com",
+    "company": "Streamoid",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9657fe0382c80",
+    "followup_message_id": "19f9e3d0e1ab91ff",
+    "thread_id": "19f9657fe0382c80",
+    "sent_at": "2026-07-26T17:13:53+05:30"
+  },
+  {
+    "email": "soumya@impress.ai",
+    "company": "impress.ai",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965864a529ae4",
+    "followup_message_id": "19f9e3d7ae9242af",
+    "thread_id": "19f965864a529ae4",
+    "sent_at": "2026-07-26T17:14:21+05:30"
+  },
+  {
+    "email": "leela.madhuri@cashapona.com",
+    "company": "Cashapona Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9656a8e6523c1",
+    "followup_message_id": "19f9e53b70943d4d",
+    "thread_id": "19f9656a8e6523c1",
+    "sent_at": "2026-07-26T17:38:39+05:30"
+  },
+  {
+    "email": "faisal.siddiqui@uneecops.com",
+    "company": "Uneecops Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9658520323f33",
+    "followup_message_id": "19f9e54330440065",
+    "thread_id": "19f9658520323f33",
+    "sent_at": "2026-07-26T17:39:10+05:30"
+  },
+  {
+    "email": "parvathy.therembil@sourcebits.com",
+    "company": "Sourcebits Digital",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96593b8c1e4b5",
+    "followup_message_id": "19f9e54bcaa2b0e5",
+    "thread_id": "19f96593b8c1e4b5",
+    "sent_at": "2026-07-26T17:39:50+05:30"
+  },
+  {
+    "email": "arun.kumar@wavicledata.com",
+    "company": "Wavicle Data Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965a27b382e2c",
+    "followup_message_id": "19f9e554badd439c",
+    "thread_id": "19f965a27b382e2c",
+    "sent_at": "2026-07-26T17:40:23+05:30"
+  },
+  {
+    "email": "mchakraborty@phdata.io",
+    "company": "phData",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965a4fa95ab5e",
+    "followup_message_id": "19f9e55c89cc1219",
+    "thread_id": "19f965a4fa95ab5e",
+    "sent_at": "2026-07-26T17:40:55+05:30"
+  },
+  {
+    "email": "anil.moturi@solugenix.com",
+    "company": "Solugenix",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965b3cfbbe010",
+    "followup_message_id": "19f9e5cffced60eb",
+    "thread_id": "19f965b3cfbbe010",
+    "sent_at": "2026-07-26T17:48:46+05:30"
+  },
+  {
+    "email": "mmhamankar@yotta.com",
+    "company": "Yotta Infrastructure Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9660505c9dfb4",
+    "followup_message_id": "19f9e5d920ea1e41",
+    "thread_id": "19f9660505c9dfb4",
+    "sent_at": "2026-07-26T17:49:27+05:30"
+  },
+  {
+    "email": "neelima.vaka@minfytech.com",
+    "company": "Minfy",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9660a92b04230",
+    "followup_message_id": "19f9e5e17149dfe2",
+    "thread_id": "19f9660a92b04230",
+    "sent_at": "2026-07-26T17:51:02+05:30"
+  },
+  {
+    "email": "karthick@ideas2it.com",
+    "company": "Ideas2IT Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9660c39fa5c08",
+    "followup_message_id": "19f9e5f880d6bd93",
+    "thread_id": "19f9660c39fa5c08",
+    "sent_at": "2026-07-26T17:51:32+05:30"
+  },
+  {
+    "email": "manisha.dash@celigo.com",
+    "company": "Celigo",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96617e96c36f1",
+    "followup_message_id": "19f9e5ff8bc46d31",
+    "thread_id": "19f96617e96c36f1",
+    "sent_at": "2026-07-26T17:52:02+05:30"
+  },
+  {
+    "email": "arpanaj@umbrellainfocare.com",
+    "company": "Umbrella Infocare",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965875c5f8a4a",
+    "followup_message_id": "19f9e6777e642cd7",
+    "thread_id": "19f965875c5f8a4a",
+    "sent_at": "2026-07-26T18:00:15+05:30"
+  },
+  {
+    "email": "suman.mukherjee@ultimatesolutions.in",
+    "company": "Ultimate Digital Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9659582efa6ef",
+    "followup_message_id": "19f9e67f4a78ef74",
+    "thread_id": "19f9659582efa6ef",
+    "sent_at": "2026-07-26T18:00:47+05:30"
+  },
+  {
+    "email": "hemant.pawar@ndsglobal.com",
+    "company": "NextGen Digital Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96597a42f5d2b",
+    "followup_message_id": "19f9e6876dd7307c",
+    "thread_id": "19f96597a42f5d2b",
+    "sent_at": "2026-07-26T18:01:18+05:30"
+  },
+  {
+    "email": "nikhil.bhat@lipi.in",
+    "company": "Lipi Data Systems",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965a3aa404bbe",
+    "followup_message_id": "19f9e68e5901ff65",
+    "thread_id": "19f965a3aa404bbe",
+    "sent_at": "2026-07-26T18:01:46+05:30"
+  },
+  {
+    "email": "ansumans@mindfiresolutions.com",
+    "company": "Mindfire Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965ac48f8af49",
+    "followup_message_id": "19f9e695cca13e24",
+    "thread_id": "19f965ac48f8af49",
+    "sent_at": "2026-07-26T18:02:18+05:30"
+  },
+  {
+    "email": "ashwani@successive.tech",
+    "company": "Successive Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965b4d3451622",
+    "followup_message_id": "19f9e6d42df3b34e",
+    "thread_id": "19f965b4d3451622",
+    "sent_at": "2026-07-26T18:06:35+05:30"
+  },
+  {
+    "email": "chandini@moolya.com",
+    "company": "Moolya",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965d82f188ca1",
+    "followup_message_id": "19f9e6dc7dfef2f4",
+    "thread_id": "19f965d82f188ca1",
+    "sent_at": "2026-07-26T18:07:08+05:30"
+  },
+  {
+    "email": "deepika@appinessworld.com",
+    "company": "Appiness Interactive",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965da5412c4eb",
+    "followup_message_id": "19f9e6e45e263498",
+    "thread_id": "19f965da5412c4eb",
+    "sent_at": "2026-07-26T18:07:39+05:30"
+  },
+  {
+    "email": "eswari.v@tringapps.com",
+    "company": "Tringapps",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965db83c0405a",
+    "followup_message_id": "19f9e6ec10f23e32",
+    "thread_id": "19f965db83c0405a",
+    "sent_at": "2026-07-26T18:08:15+05:30"
+  },
+  {
+    "email": "biplob.das@izmoltd.com",
+    "company": "izmo",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965f8b9b4eb18",
+    "followup_message_id": "19f9e6f5033c3aa2",
+    "thread_id": "19f965f8b9b4eb18",
+    "sent_at": "2026-07-26T18:08:48+05:30"
+  },
+  {
+    "email": "gita.madhuri@covalenseglobal.com",
+    "company": "Covalense Global",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965f9994e4826",
+    "followup_message_id": "19f9e73a8c2145a7",
+    "thread_id": "19f965f9994e4826",
+    "sent_at": "2026-07-26T18:13:35+05:30"
+  },
+  {
+    "email": "hmishra@valethi.com",
+    "company": "Valethi Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965fb58ecfad9",
+    "followup_message_id": "19f9e7429d42cdc0",
+    "thread_id": "19f965fb58ecfad9",
+    "sent_at": "2026-07-26T18:14:04+05:30"
+  },
+  {
+    "email": "mayur.pabari@smartsensesolutions.com",
+    "company": "smartSense Consulting Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f965fffaee1fd9",
+    "followup_message_id": "19f9e749b75a5c6b",
+    "thread_id": "19f965fffaee1fd9",
+    "sent_at": "2026-07-26T18:14:34+05:30"
+  },
+  {
+    "email": "megh@inheritx.com",
+    "company": "InheritX Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96600cd0fe75e",
+    "followup_message_id": "19f9e751d77ac91a",
+    "thread_id": "19f96600cd0fe75e",
+    "sent_at": "2026-07-26T18:15:08+05:30"
+  },
+  {
+    "email": "logesh@clumio.com",
+    "company": "Clumio",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966023a630d62",
+    "followup_message_id": "19f9e758ca619a22",
+    "thread_id": "19f966023a630d62",
+    "sent_at": "2026-07-26T18:15:41+05:30"
+  },
+  {
+    "email": "archana.manne@locuz.com",
+    "company": "Locuz",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96603360f6f7b",
+    "followup_message_id": "19f9e7c084f56a9c",
+    "thread_id": "19f96603360f6f7b",
+    "sent_at": "2026-07-26T18:22:47+05:30"
+  },
+  {
+    "email": "nandini.aggarwal@enhancesys.com",
+    "company": "Enhancesys Innovations",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966042722dc27",
+    "followup_message_id": "19f9e7c8f96e5682",
+    "thread_id": "19f966042722dc27",
+    "sent_at": "2026-07-26T18:23:14+05:30"
+  },
+  {
+    "email": "kishor.p@feuji.com",
+    "company": "Feuji Inc",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9661431145298",
+    "followup_message_id": "19f9e7cf293132f3",
+    "thread_id": "19f9661431145298",
+    "sent_at": "2026-07-26T18:23:40+05:30"
+  },
+  {
+    "email": "mallika.poojari@featsystems.com",
+    "company": "Feat Systems",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966152c28fc24",
+    "followup_message_id": "19f9e7d61e116690",
+    "thread_id": "19f966152c28fc24",
+    "sent_at": "2026-07-26T18:24:08+05:30"
+  },
+  {
+    "email": "neha@multiqos.com",
+    "company": "MultiQoS Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966162ab28727",
+    "followup_message_id": "19f9e7dd423bffc4",
+    "thread_id": "19f966162ab28727",
+    "sent_at": "2026-07-26T18:24:40+05:30"
+  },
+  {
+    "email": "nandini.tandon@indusface.com",
+    "company": "Indusface",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96618cdbcaf25",
+    "followup_message_id": "19f9e8611761a091",
+    "thread_id": "19f96618cdbcaf25",
+    "sent_at": "2026-07-26T18:33:37+05:30"
+  },
+  {
+    "email": "manjeet.walia@harbingergroup.com",
+    "company": "Harbinger Group",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96619de46808c",
+    "followup_message_id": "19f9e8691a626a68",
+    "thread_id": "19f96619de46808c",
+    "sent_at": "2026-07-26T18:34:12+05:30"
+  },
+  {
+    "email": "manasi.kelkar@cropin.com",
+    "company": "CropIn Technology",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9661b9a791839",
+    "followup_message_id": "19f9e8706060e8c9",
+    "thread_id": "19f9661b9a791839",
+    "sent_at": "2026-07-26T18:34:42+05:30"
+  },
+  {
+    "email": "pallavi.sharma@digimantra.com",
+    "company": "DigiMantra Labs",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96620117bd525",
+    "followup_message_id": "19f9e877caf82dfa",
+    "thread_id": "19f96620117bd525",
+    "sent_at": "2026-07-26T18:35:11+05:30"
+  },
+  {
+    "email": "payal@safe.security",
+    "company": "Safe Security",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9661da1a49358",
+    "followup_message_id": "19f9e87ebdc466db",
+    "thread_id": "19f9661da1a49358",
+    "sent_at": "2026-07-26T18:35:39+05:30"
+  },
+  {
+    "email": "livin.varghese@teqfocus.com",
+    "company": "Teqfocus",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966240476b25e",
+    "followup_message_id": "19f9e8c9f5fe74b1",
+    "thread_id": "19f966240476b25e",
+    "sent_at": "2026-07-26T18:40:47+05:30"
+  },
+  {
+    "email": "nitin.verma@xicom.biz",
+    "company": "Xicom Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966255ef2ce55",
+    "followup_message_id": "19f9e8d06f3c4303",
+    "thread_id": "19f966255ef2ce55",
+    "sent_at": "2026-07-26T18:41:16+05:30"
+  },
+  {
+    "email": "nishant@smartkargo.com",
+    "company": "SmartKargo",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966271ed68ac9",
+    "followup_message_id": "19f9e8d99f7dfdd7",
+    "thread_id": "19f966271ed68ac9",
+    "sent_at": "2026-07-26T18:41:52+05:30"
+  },
+  {
+    "email": "pradeep.k@mindteck.com",
+    "company": "Mindteck India",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9662b12807c9f",
+    "followup_message_id": "19f9e8e063ee0613",
+    "thread_id": "19f9662b12807c9f",
+    "sent_at": "2026-07-26T18:42:19+05:30"
+  },
+  {
+    "email": "pavanv@sidgs.com",
+    "company": "SID Global Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9662c1cb6f584",
+    "followup_message_id": "19f9e8e8f00bc7fb",
+    "thread_id": "19f9662c1cb6f584",
+    "sent_at": "2026-07-26T18:42:55+05:30"
+  },
+  {
+    "email": "pallavi@techmatrixconsulting.com",
+    "company": "TechMatrix Consulting",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9662f7b995cfd",
+    "followup_message_id": "19f9e92d6f14246d",
+    "thread_id": "19f9662f7b995cfd",
+    "sent_at": "2026-07-26T18:47:37+05:30"
+  },
+  {
+    "email": "panchalid@zenoti.com",
+    "company": "Zenoti",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9663446f5bca8",
+    "followup_message_id": "19f9e934cd1e6209",
+    "thread_id": "19f9663446f5bca8",
+    "sent_at": "2026-07-26T18:48:07+05:30"
+  },
+  {
+    "email": "nishith.parikh@krishtechnolabs.com",
+    "company": "Krish TechnoLabs",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966359284a316",
+    "followup_message_id": "19f9e93cc85a097b",
+    "thread_id": "19f966359284a316",
+    "sent_at": "2026-07-26T18:48:38+05:30"
+  },
+  {
+    "email": "prashant@diverselynx.com",
+    "company": "Diverse Lynx",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96636990eab13",
+    "followup_message_id": "19f9e9446238a052",
+    "thread_id": "19f96636990eab13",
+    "sent_at": "2026-07-26T18:49:10+05:30"
+  },
+  {
+    "email": "pragya.khanna@lirik.io",
+    "company": "Lirik",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9663886d2b204",
+    "followup_message_id": "19f9e94b5165114a",
+    "thread_id": "19f9663886d2b204",
+    "sent_at": "2026-07-26T18:49:39+05:30"
+  },
+  {
+    "email": "prakash.b@payoda.com",
+    "company": "Payoda Technology",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96639635a2a4b",
+    "followup_message_id": "19f9e9dd2072d121",
+    "thread_id": "19f96639635a2a4b",
+    "sent_at": "2026-07-26T18:59:38+05:30"
+  },
+  {
+    "email": "prabha.masilamani@plivo.com",
+    "company": "Plivo",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9663b93c16d2a",
+    "followup_message_id": "19f9e9e5d9629ce3",
+    "thread_id": "19f9663b93c16d2a",
+    "sent_at": "2026-07-26T19:00:19+05:30"
+  },
+  {
+    "email": "poornima.gowda@fortanix.com",
+    "company": "Fortanix",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9663e6a9603ec",
+    "followup_message_id": "19f9e9f05d94cc7e",
+    "thread_id": "19f9663e6a9603ec",
+    "sent_at": "2026-07-26T19:00:54+05:30"
+  },
+  {
+    "email": "pradep.s@zuper.co",
+    "company": "Zuper",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9664042da73cb",
+    "followup_message_id": "19f9e9f7ba717719",
+    "thread_id": "19f9664042da73cb",
+    "sent_at": "2026-07-26T19:01:23+05:30"
+  },
+  {
+    "email": "pradeep@bidgely.com",
+    "company": "Bidgely",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9664120db13d5",
+    "followup_message_id": "19f9e9fe67232dcf",
+    "thread_id": "19f9664120db13d5",
+    "sent_at": "2026-07-26T19:01:53+05:30"
+  },
+  {
+    "email": "kshama.patel@intech-systems.com",
+    "company": "Intech Systems",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9664319a7d3fe",
+    "followup_message_id": "19f9ea467518e49d",
+    "thread_id": "19f9664319a7d3fe",
+    "sent_at": "2026-07-26T19:06:45+05:30"
+  },
+  {
+    "email": "chaitanya.kanthi@smartims.com",
+    "company": "Smart IMS",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96646e85b89fd",
+    "followup_message_id": "19f9ea4cad5e1299",
+    "thread_id": "19f96646e85b89fd",
+    "sent_at": "2026-07-26T19:07:11+05:30"
+  },
+  {
+    "email": "jaipal.addagatla@mutualmobile.com",
+    "company": "Mutual Mobile",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f96647c05a014f",
+    "followup_message_id": "19f9ea53afedda55",
+    "thread_id": "19f96647c05a014f",
+    "sent_at": "2026-07-26T19:07:41+05:30"
+  },
+  {
+    "email": "gaurav.s@amigainformatics.com",
+    "company": "Amiga Informatics",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f966488b0c7d36",
+    "followup_message_id": "19f9ea5b1fd13ad3",
+    "thread_id": "19f966488b0c7d36",
+    "sent_at": "2026-07-26T19:08:11+05:30"
+  },
+  {
+    "email": "dinesh.rai@hirexa.com",
+    "company": "Hirexa Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9664b76241903",
+    "followup_message_id": "19f9ea61e37fd5f2",
+    "thread_id": "19f9664b76241903",
+    "sent_at": "2026-07-26T19:08:39+05:30"
+  },
+  {
+    "email": "manav.jain@loconav.com",
+    "company": "LocoNav",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9664c5dc91699",
+    "followup_message_id": "19f9eabcc3d59148",
+    "thread_id": "19f9664c5dc91699",
+    "sent_at": "2026-07-26T19:14:50+05:30"
+  },
+  {
+    "email": "ram.r@kairostech.com",
+    "company": "Kairos Technologies",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9665878d9a44c",
+    "followup_message_id": "19f9eac4391c1470",
+    "thread_id": "19f9665878d9a44c",
+    "sent_at": "2026-07-26T19:15:21+05:30"
+  },
+  {
+    "email": "pratim.purkait@rtns.in",
+    "company": "RT Network Solutions",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9665b584dc299",
+    "followup_message_id": "19f9eacb22e01902",
+    "thread_id": "19f9665b584dc299",
+    "sent_at": "2026-07-26T19:15:51+05:30"
+  },
+  {
+    "email": "prem.nair@toshiba-tsip.com",
+    "company": "Toshiba Software (India)",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9665dfec95691",
+    "followup_message_id": "19f9ead2a8d1e2ef",
+    "thread_id": "19f9665dfec95691",
+    "sent_at": "2026-07-26T19:16:22+05:30"
+  },
+  {
+    "email": "rishabhkalra@cetpainfotech.com",
+    "company": "CETPA Infotech",
+    "status": "FOLLOWUP_SENT",
+    "original_message_id": "19f9665ec1cacce4",
+    "followup_message_id": "19f9eadb39d0864c",
+    "thread_id": "19f9665ec1cacce4",
+    "sent_at": "2026-07-26T19:16:56+05:30"
+  }
+]

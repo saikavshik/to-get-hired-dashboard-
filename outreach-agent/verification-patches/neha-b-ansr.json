@@ -1,0 +1,36 @@
+{
+  "company": "ANSR",
+  "companyEdited": true,
+  "profileHeadline": "Talent Acquisition Strategist | Leadership Hiring | Building High-Impact GCCs | Ex-Citi, Ex-McKinsey",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she now works at ANSR and is no longer at McKinsey.",
+    "Her visible scope is talent-acquisition strategy, leadership hiring, and building high-impact GCCs.",
+    "She is based in Bengaluru and has one visible mutual connection."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_SOURCE_COMPANY_STALE",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:55:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_ANSR_GCC_TALENT_STRATEGIST_CONFIRMED",
+    "note": "Useful Bengaluru GCC network contact, but the source's McKinsey classification and early-career assumption are stale."
+  },
+  "roleVerification": {
+    "title": "ANSR and ANSR GCC careers",
+    "result": "CURRENT_GCC_JOB_PIPELINE_NO_ENTRY_LEVEL_REQ_CONFIRMED",
+    "url": "https://ansr.com/careers/",
+    "note": "ANSR's official careers page confirms a large GCC job marketplace and Bengaluru opportunities, but no entry-level requisition aligned to the candidate was confirmed.",
+    "verifiedAt": "2026-07-26T12:55:00.000Z"
+  },
+  "liveRole": "ANSR Bengaluru GCC AI, data, and growth pipeline — entry-level route requested",
+  "connectionNote": "Hi Neha — your work building high-impact GCCs at ANSR caught my eye. I’m a 2026 AI/ML grad and founder in Bengaluru. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Neha — your work building high-impact GCCs at ANSR caught my eye. I’m a 2026 AI/ML grad and founder; I built a ₹2.75Cr pipeline from ₹40K and use AI and data to solve growth problems. ANSR’s careers page spans thousands of GCC roles, but I found no entry-level req to cite. Which Bengaluru GCC talent route should I monitor?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Neha: I can share a one-page proof sheet combining AI/ML work with the ₹40K-to-₹2.75Cr operating case. If leadership hiring is your focus, which ANSR or partner-GCC channel is best for emerging Bengaluru talent?",
+  "followUpDmEdited": true,
+  "priorityScore": 45,
+  "priorityReason": "current ANSR GCC talent strategist in Bengaluru, but leadership-hiring focus and no aligned entry-level role"
+}

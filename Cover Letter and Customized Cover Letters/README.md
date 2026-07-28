@@ -1,0 +1,74 @@
+# Cover Letter Pack
+
+Generated: 2026-07-10T09:37:40.656443+00:00
+Standard CV for applications: C:\Users\USER\OneDrive\Desktop\VS Code Files\To Get Hired\Printable Printable Latest VSaiKavshik_ATS_Polished_CV.pdf
+
+## Files
+
+- 00_Standard_Formal_Cover_Letter.md / .pdf
+- 1 - HubSpot - Growth Marketing Associate / Demand Generation Analyst
+- 2 - Shopify - Growth Marketing Analyst / Performance Marketing Associate
+- 4 - Snowflake - Digital Marketing Analyst / Growth Marketing Associate
+- 7 - Zoho Corporation - Digital Marketing Specialist / MarTech Analyst
+- 9 - Meta (USA) - Marketing Science Analyst / Growth Marketing
+- 10 - Amazon (USA) - Marketing Manager / Growth Analyst (Amazon Ads)
+- 12 - Adobe (USA) - Digital Marketing Analyst / Marketing Science
+- 14 - Accenture Song (UK) - Digital Marketing Consultant / Marketing AI Analyst
+- 17 - Amazon (Canada) - Marketing Manager / Digital Marketing Analyst
+- 18 - Shopify (Canada) - Growth Marketing Analyst -- Canada Office
+- 20 - SAP (Prague) - SAP iXp Intern - Sustainability Communications & Content Specialist
+- 21 - Accenture (Prague) - Digital Marketing Analyst / Marketing AI Consultant
+- 23 - Amazon (Prague) - Digital Marketing Analyst / Growth Associate
+- 26 - SAP India - Marketing Analytics Associate / Digital Marketing Specialist
+- 31 - Freshworks - Specialist - Marketing Operations
+- 38 - Amazon India - Marketing Manager -- Performance & Growth (AWS / Prime / Amazon Ads)
+- 39 - Apple India - Digital Marketing Analyst
+- 42 - Adobe India - Digital Marketing Analyst / Marketing Insights Analyst
+- 45 - Accenture India (Song Practice) - Analyst -- Digital Marketing / AI & Analytics
+- 49 - American Express India - Digital Marketing Analyst / Customer Acquisition Analyst
+- 50 - Intuit India - Growth Marketing Manager / Product Marketing Analyst
+- 51 - Target India - Marketing Technology Analyst / Digital Growth Associate
+- 54 - Deloitte India - Digital Marketing Consultant
+- 55 - Deloitte India - Growth Strategy Analyst
+- 57 - Deloitte India - Management Consultant Analyst
+- 59 - Deloitte India - AI & Data Analyst -- USI Practice
+- 60 - Deloitte India - Technology Consulting Analyst
+- 1001 - Accenture Song - AI Marketing Strategist / GTM Consultant (Entry)
+- 1002 - Databricks - AI Implementation Associate / Marketing Technology Analyst
+- 1003 - HubSpot - AI Enablement Strategist / Marketing Automation Analyst
+- 1004 - IBM India - AI Implementation Consultant / watsonx Marketing Associate
+- 1005 - Salesforce India - AI GTM Strategist / Marketing Cloud Implementation Analyst
+- 1007 - Freshworks - AI Marketing Implementation Associate
+- 2001 - Drivetrain - Associate - Growth Marketing
+- 2002 - Drivetrain - Associate - Product Marketing
+- 2003 - CloudSEK - Marketing Operations and Performance Analyst
+- 2004 - Scopely - APAC Marketing Operations Manager
+- 2005 - Shubhashray Housing India - AI Native Marketing Lead
+- 2006 - Saviynt - AI Program Manager - Customer Experience
+- 2007 - Mindtickle - Senior Field Marketing Associate
+- 3001 - AlgoSec - GTM Engineer, India
+- 3002 - Granicus - Associate AI Solutions Advisor
+- 3003 - CredHive - Founder's Office - GTM
+- 3004 - SalesMonk.ai - GTM Engineer
+- 3006 - Speechify - Go-to-Market Engineer - Gurgaon, India
+- 4001 - OpenAI - GTM Enablement Lead
+- 4002 - OpenAI - Growth Marketing, Creative System and Optimization
+- 4003 - OpenAI - GTM Growth Product Manager, Agentic Systems
+- 4004 - OpenAI - Developer Marketing Lead, India
+- 4005 - Anthropic - Startup Partnerships - India
+- 4006 - Anthropic - Product Manager, GTM Experiences
+- 4007 - Anthropic - Product Manager, Multi-Cloud Growth - Google
+- 4008 - Anthropic - Data Scientist, GTM
+- 4009 - Google - Sales Operations Senior Associate
+- 4010 - Google - Strategy and Operations Senior Associate, APAC, Commercial Deals
+- 4011 - Amazon - Field Developer Marketing Manager, AWS Developer Experience
+- 4012 - Amazon - Growth Marketing Manager, Amazon Fashion
+- 4013 - KPMG India - Associate Consultant - Gen AI Business Analyst
+- 4014 - KPMG India - Analyst - Digital Strategy: Industry 4.0 and Emerging Tech
+- 4015 - McKinsey & Company - Capabilities & Insights Analyst - Life Sciences
+- 4016 - Mistral AI - Associate AI Deployment Strategist
+- 4017 - Mistral AI - AI Deployment Strategist - Singapore
+- 4018 - SpaceX - Product Growth Strategy & Analytics Lead - Starlink
+- 5001 - Anthropic - Applied AI Claude Evangelist, Startups
+- 5002 - Anthropic - Growth Account Executive, Startups
+- 5003 - Anthropic - Strategy & Operations, Applied AI - AMER

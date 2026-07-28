@@ -1,0 +1,154 @@
+- generic
+  - generic
+    - navigation "Main" [ref=e6]
+      - link "Meta home" [ref=e26]
+        - image "Meta"
+      - list
+        - listitem [level=1]
+          - link "Jobs" [expanded=false, ref=e62]
+            - StaticText "Jobs"
+        - listitem [level=1]
+          - link "Teams" [expanded=false, ref=e63]
+            - StaticText "Teams"
+        - listitem [level=1]
+          - link "Career Programs" [expanded=false, ref=e64]
+            - StaticText "Career Programs"
+        - listitem [level=1]
+          - link "Working at Meta" [expanded=false, ref=e65]
+            - StaticText "Working at Meta"
+        - listitem [level=1]
+          - link "Blog" [expanded=false, ref=e66]
+            - StaticText "Blog"
+        - listitem [level=1]
+          - link "Podcasts" [expanded=false, ref=e67]
+            - StaticText "Podcasts"
+      - button "Open login page" [ref=e27]
+  - heading "Log in to Career Profile" [level=1, ref=e1]
+  - StaticText "Don't have a Career Profile account? "
+  - link "Sign up" [ref=e2]
+  - LabelText
+    - StaticText "Email"
+    - generic [ref=e7] clickable [onclick]
+      - textbox "Email" [ref=e22]
+  - button "Log in with your password" [disabled, ref=e3]
+    - StaticText "Log in with your password"
+  - button "Log in with a one-time code instead" [disabled, ref=e4]
+  - StaticText "Or continue with social accounts"
+  - button "Log in with Meta" [ref=e5]
+    - StaticText "Log in with Meta"
+  - contentinfo
+    - image "Meta"
+    - list
+      - listitem [level=1]
+        - link "Follow Meta for Business (ex Facebook for Business) Facebook Page Social Media Channel" [ref=e28]
+          - image "Follow Meta for Business (ex Facebook for Business) Facebook Page Social Media Channel"
+      - listitem [level=1]
+        - link "Follow Meta's Instagram Social Media Channel" [ref=e29]
+          - image "Follow Meta's Instagram Social Media Channel"
+      - listitem [level=1]
+        - link "Follow Meta's X Social Media Channel" [ref=e30]
+          - image "Follow Meta's X Social Media Channel"
+      - listitem [level=1]
+        - link "Follow Meta's LinkedIn Social Media Channel" [ref=e31]
+          - image "Follow Meta's LinkedIn Social Media Channel"
+    - heading "Job Search" [level=2, ref=e8]
+      - link "Job Search" [ref=e32]
+    - heading "Technology Teams" [level=2, ref=e9]
+      - StaticText "Technology Teams"
+    - list
+      - listitem [level=1]
+        - link "Artificial Intelligence" [ref=e33]
+      - listitem [level=1]
+        - link "Creative" [ref=e34]
+      - listitem [level=1]
+        - link "Infrastructure" [ref=e35]
+      - listitem [level=1]
+        - link "Metaverse and Wearables" [ref=e36]
+      - listitem [level=1]
+        - link "Product and Program Management" [ref=e37]
+      - listitem [level=1]
+        - link "Research and Data" [ref=e38]
+      - listitem [level=1]
+        - link "Security" [ref=e39]
+      - listitem [level=1]
+        - link "Software Engineering" [ref=e40]
+    - heading "Business Teams" [level=2, ref=e10]
+      - StaticText "Business Teams"
+    - list
+      - listitem [level=1]
+        - link "Business Operations" [ref=e41]
+      - listitem [level=1]
+        - link "Partnerships" [ref=e42]
+      - listitem [level=1]
+        - link "Sales and Marketing" [ref=e43]
+    - heading "Career Programs" [level=2, ref=e11]
+      - StaticText "Career Programs"
+    - list
+      - listitem [level=1]
+        - link "Research" [ref=e44]
+      - listitem [level=1]
+        - link "Accelerate Eng Talent" [ref=e45]
+      - listitem [level=1]
+        - link "Students and Grads" [ref=e46]
+      - listitem [level=1]
+        - link "Rotational Programs" [ref=e47]
+    - heading "Working at Meta" [level=2, ref=e12]
+      - StaticText "Working at Meta"
+    - list
+      - listitem [level=1]
+        - link "Accessiblity and Engagement" [ref=e48]
+      - listitem [level=1]
+        - link "Benefits" [ref=e49]
+      - listitem [level=1]
+        - link "Culture" [ref=e50]
+      - listitem [level=1]
+        - link "Hiring Process" [ref=e51]
+    - heading "My account" [level=2, ref=e13]
+      - StaticText "My account"
+    - list
+      - listitem [level=1]
+        - link "Career profile" [ref=e52]
+      - listitem [level=1]
+        - link "Account settings" [ref=e53]
+      - listitem [level=1]
+        - link "Messages" [ref=e54]
+    - heading "Meta Careers Blog" [level=2, ref=e14]
+      - link "Meta Careers Blog" [ref=e55]
+    - heading "Meta Tech Podcasts" [level=2, ref=e15]
+      - link "Meta Tech Podcasts" [ref=e56]
+    - heading "About us" [level=2, ref=e16]
+      - StaticText "About us"
+    - list
+      - listitem [level=1]
+        - link "About Meta" [ref=e57]
+      - listitem [level=1]
+        - link "Media gallery" [ref=e58]
+      - listitem [level=1]
+        - link "Brand resources" [ref=e59]
+      - listitem [level=1]
+        - link "For investors" [ref=e60]
+      - listitem [level=1]
+        - link "Looking for contractor roles?" [ref=e61]
+    - link "Community Standards" [ref=e17]
+    - link "Data Policy" [ref=e18]
+    - link "Terms" [ref=e19]
+    - link "Cookie Policy" [ref=e20]
+    - paragraph
+      - StaticText "Equal Employment Opportunity"
+    - paragraph
+      - StaticText "Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. You may view our Equal Employment Opportunity notice "
+      - link "here" [ref=e23]
+    - paragraph
+      - StaticText "Meta is committed to providing reasonable support (called accommodations) in our recruiting processes for candidates with disabilities, long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support. If you need assistance or an accommodation due to a disability, fill out the "
+      - link "Accommodations request form" [ref=e24]
+    - paragraph
+      - StaticText "Notice regarding automated employment decision tools in New York City"
+    - StaticText "Learn more about this "
+    - link "here" [ref=e21]
+    - paragraph
+      - StaticText "@2026 Meta"
+    - generic
+      - StaticText "If you have any trouble, you can report an issue"
+      - button "Chevron left icon Report a bug" [ref=e25]
+        - image "Chevron left icon"
+        - StaticText "Report a bug"

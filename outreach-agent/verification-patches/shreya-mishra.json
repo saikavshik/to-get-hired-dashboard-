@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Talent Acquisition Specialist at Zomato",
+  "profileLocation": "Gurugram, Haryana, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms she is a Talent Acquisition Specialist at Zomato in Gurugram.",
+    "Her About section describes a data-driven recruitment approach focused on identifying and nurturing talent for fast-paced food-tech teams.",
+    "She emphasizes optimizing recruitment processes and building high-performing teams that contribute to Zomato's innovative culture.",
+    "LinkedIn currently shows no recent posts, so the draft does not invent an activity-based hook."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T13:41:19.103Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_ZOMATO_INDIA_RECRUITER_CONFIRMED",
+    "note": "Current Zomato India recruiter and materially stronger referral-routing contact than the UAE-based source contact."
+  },
+  "roleVerification": {
+    "title": "Eternal and Zomato employee-referral hiring route",
+    "result": "CURRENT_OFFICIAL_REFERRAL_ONLY_ROUTE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+    "url": "https://www.eternal.com/careers/",
+    "note": "The current official Eternal careers page says the company looks for exceptional people regardless of experience, creates opportunities around strong people, and accepts applications only through employee referrals. The draft requests a conversation or referral without inventing a requisition.",
+    "verifiedAt": "2026-07-26T13:41:19.103Z"
+  },
+  "liveRole": "Zomato India early-career analytics or growth pipeline - official employee-referral route",
+  "connectionNote": "Hi Shreya - your data-driven approach to building high-performing food-tech teams stood out. I'm a 2026 AI/ML grad and founder exploring Zomato analytics/growth. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Shreya - your data-driven approach to building high-performing teams stood out. I'm a 2026 AI/ML grad and founder; a Rs 40K experiment became a Rs 2.75Cr pipeline while CPL fell 54%. Eternal's careers page says hiring begins through employee referrals and opportunities can form around strong people. Could my analytics/growth evidence merit a brief conversation or referral to the right team?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Shreya: I can share a one-page case showing the signal, test design, 54% CPL reduction and Rs 2.75Cr pipeline. Since Eternal starts hiring conversations through employee referrals, could you assess whether this evidence fits Zomato analytics/growth or point me to the right teammate?",
+  "followUpDmEdited": true,
+  "priorityScore": 96,
+  "priorityReason": "current Zomato India recruiter; official referral-led hiring route; strong data-driven recruiting and candidate analytics alignment"
+}

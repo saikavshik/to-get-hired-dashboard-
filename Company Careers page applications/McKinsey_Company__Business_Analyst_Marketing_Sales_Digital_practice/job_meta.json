@@ -1,0 +1,53 @@
+{
+  "id": 43,
+  "company": "McKinsey & Company",
+  "role": "Business Analyst (Marketing & Sales / Digital practice)",
+  "url": "https://www.mckinsey.com/careers/search-jobs?q=business+analyst+marketing",
+  "resolved_posting_url": "https://www.mckinsey.com/careers/search-jobs/jobs/analyst-mckinseydigital-103329",
+  "resolved_title": "Analyst - McKinsey Digital",
+  "match_score": 9.5,
+  "platform": "generic",
+  "scrape_status": "resolved",
+  "scraped_at": "2026-06-14T06:19:11Z",
+  "location": "Bangalore / Delhi, India",
+  "salary": "18-24 LPA",
+  "job_type": "Strategy & Consulting",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (18-24 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "McKinsey's marketing & sales practice and QuantumBlack AI division hire BAs with both technical (AI/ML) and commercial (GTM, growth) backgrounds. Your 12-step McKinsey-level analysis framework speaks their language. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:50.231172+00:00",
+  "job_id": 43,
+  "source": "career_page"
+}

@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Talent Acquisition Specialist at Zomato",
+  "profileLocation": "United Arab Emirates",
+  "profileFacts": [
+    "Current LinkedIn profile confirms she is a Talent Acquisition Specialist at Zomato.",
+    "Her About section says Zomato is trying to change the world one plate at a time and links to the official careers page.",
+    "Her current location is the United Arab Emirates, and no India or Bengaluru recruiting remit is visible.",
+    "LinkedIn currently shows no recent posts, so the draft does not invent an activity-based hook."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T13:35:58.837Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_ZOMATO_RECRUITER_UAE_BASED",
+    "note": "Valid current recruiter and potential referral router, but secondary to India-based Zomato contacts because no India remit is visible."
+  },
+  "roleVerification": {
+    "title": "Eternal and Zomato employee-referral hiring route",
+    "result": "CURRENT_OFFICIAL_REFERRAL_ONLY_ROUTE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+    "url": "https://www.eternal.com/careers/",
+    "note": "The official Eternal careers page says it looks for exceptional people regardless of experience and accepts applications only through employee referrals. The draft asks for a truthful India referral route and cites no requisition.",
+    "verifiedAt": "2026-07-26T13:35:58.837Z"
+  },
+  "liveRole": "Zomato India early-career analytics or growth pipeline - official employee-referral route requested",
+  "connectionNote": "Hi Dhruti - your 'one plate at a time' line stood out. I'm a 2026 AI/ML grad and founder exploring Zomato analytics/growth. Eternal says hiring begins via referrals; open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Dhruti - your line about changing the world one plate at a time stood out. I'm a 2026 AI/ML grad and founder; a Rs 40K experiment became a Rs 2.75Cr pipeline. Eternal's current careers page says applications begin only through employee referrals. I see you're UAE-based, so I won't assume India scope: could you point me to the right Zomato India teammate for an analytics/growth conversation?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Dhruti: I can share a one-page case on turning a Rs 40K test into a Rs 2.75Cr pipeline. Since Eternal accepts applications through referrals, could you point me to an India analytics/growth teammate if your scope is UAE-only?",
+  "followUpDmEdited": true,
+  "priorityScore": 44,
+  "priorityReason": "current Zomato recruiter and official employee-referral route verified, but UAE-based with no confirmed India remit"
+}

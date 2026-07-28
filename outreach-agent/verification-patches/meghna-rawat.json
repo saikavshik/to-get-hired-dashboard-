@@ -1,0 +1,36 @@
+{
+  "profileHeadline": "Talent Acquisition at BlackRock",
+  "profileLocation": "Delhi, India",
+  "profileFacts": [
+    "Her About section specializes in lateral and campus recruitment, employer branding, college recruiting and university relations.",
+    "Recent activity welcomed more than 150 early-career technologists across Gurgaon, Mumbai and Bangalore.",
+    "She welcomed 41 Aladdin summer interns from IIT Delhi, IIT Kharagpur and ISI Delhi for an eight-week India program.",
+    "Her activity also highlights BlackRock's IIT Delhi hackathon and investment in technology, data and AI across India."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and visible recent activity",
+    "verifiedAt": "2026-07-26T13:17:25.858Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_EMPLOYER_AND_CAMPUS_SCOPE_CONFIRMED",
+    "note": "Strong BlackRock India campus and university recruiting contact; the message is distinct from outreach to the Head of India TA."
+  },
+  "roleVerification": {
+    "title": "BlackRock APAC 2027 Full-Time Analyst Program",
+    "result": "LIVE_PROGRAM_GRADUATION_TIMING_UNCERTAIN_FOR_CANDIDATE",
+    "url": "https://careers.blackrock.com/students-and-graduates-apac",
+    "eligibility": "Published eligibility is undergraduate or master's graduation between September 2026 and August 2027.",
+    "note": "Official BlackRock careers also lists Analytics and Modeling, Software Engineering and Technology Operations. The draft asks for the correct India route instead of claiming eligibility.",
+    "verifiedAt": "2026-07-26T13:17:25.858Z"
+  },
+  "liveRole": "BlackRock India early-career Aladdin, analytics or technology route - eligibility guidance requested",
+  "connectionNote": "Hi Meghna - your posts on 150+ early-career technologists and the 41-member Aladdin intern cohort stood out. I'm a 2026 AI/ML grad exploring BlackRock India's campus routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Meghna - welcoming 150+ early-career technologists and 41 Aladdin interns made BlackRock's campus investment tangible. I'm a 2026 AI/ML grad and founder; a Rs 40K test became a Rs 2.75Cr pipeline. The APAC 2027 Analyst window starts at Sep 2026 graduation, so I won't assume fit. Which India route should I follow across Aladdin or analytics?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Meghna: I can share a one-page proof sheet combining AI/ML projects with a Rs 2.75Cr commercial pipeline. Since my graduation timing may not match APAC 2027 eligibility, which BlackRock India route or talent community should I follow?",
+  "followUpDmEdited": true,
+  "priorityScore": 95,
+  "priorityReason": "current BlackRock campus recruiter; quantified early-career and Aladdin activity; strong India routing value"
+}

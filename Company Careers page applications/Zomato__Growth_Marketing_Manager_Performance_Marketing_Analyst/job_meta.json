@@ -1,0 +1,53 @@
+{
+  "id": 41,
+  "company": "Zomato",
+  "role": "Growth Marketing Manager / Performance Marketing Analyst",
+  "url": "https://www.zomato.com/careers",
+  "resolved_posting_url": "https://www.zomato.com/careers",
+  "resolved_title": "Growth Marketing Manager / Performance Marketing Analyst",
+  "match_score": 0.0,
+  "platform": "generic",
+  "scrape_status": "partial",
+  "scraped_at": "2026-06-14T06:14:21Z",
+  "location": "Gurugram / Bangalore, India",
+  "salary": "14-22 LPA",
+  "job_type": "Growth Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (14-22 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Zomato's marketing team runs India's largest food delivery growth operations. Your F&amp;B client experience + performance marketing + WhatsApp automation is directly relevant. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:49.950281+00:00",
+  "job_id": 41,
+  "source": "career_page"
+}

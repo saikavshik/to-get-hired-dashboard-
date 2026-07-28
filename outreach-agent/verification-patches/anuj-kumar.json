@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Technology Consulting || Career Coach || Head Hunter",
+  "profileLocation": "Noida, Uttar Pradesh, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms Accenture affiliation and describes technology consulting, career coaching, and headhunting.",
+    "His headhunting and career-coaching positioning makes him a useful secondary routing contact.",
+    "The official Accenture fresher AI/ML role is live in Bengaluru, but the draft does not imply he owns the requisition."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_ACCENTURE_PRACTITIONER_AND_HEADHUNTER_CONFIRMED",
+    "note": "Useful secondary route; ownership of the specific Operations AI requisition is not assumed."
+  },
+  "roleVerification": {
+    "title": "AI/ML Computational Science Associate",
+    "result": "LIVE_CONFIRMED_FRESHER_0_TO_1_YEAR",
+    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01655438_en",
+    "requisitionId": "AIOC-S01655438",
+    "note": "Official Accenture listing is live in Bengaluru and explicitly encourages fresh graduates with 0-1 year of experience.",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "liveRole": "Accenture AI/ML Computational Science Associate — AIOC-S01655438 — Bengaluru",
+  "connectionNote": "Hi Anuj — your mix of technology consulting, career coaching and headhunting stood out. I’m a 2026 AI/ML grad exploring a live Accenture role. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Anuj — your mix of technology consulting, career coaching and headhunting stood out. I’m a 2026 AI/ML grad and founder with 500+ B2B clients; I built a ₹2.75Cr pipeline from a ₹40K test. Accenture’s live Bengaluru AI/ML Computational Science Associate role welcomes fresh graduates. If it isn’t in your remit, could you point me to the right Operations AI recruiter?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Anuj: I can share a one-page commercial analytics case plus Python/AI project evidence mapped to AIOC-S01655438. From your career-coaching lens, what proof would make this profile screening-call ready?",
+  "followUpDmEdited": true,
+  "priorityScore": 82,
+  "priorityReason": "current Accenture practitioner and headhunter; live fresher AI role; secondary route after India TA lead"
+}

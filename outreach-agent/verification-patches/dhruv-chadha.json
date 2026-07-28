@@ -1,0 +1,36 @@
+{
+  "profileHeadline": "Head - India Talent Acquisition at BlackRock",
+  "profileLocation": "Gurgaon, Haryana, India",
+  "profileFacts": [
+    "Current profile confirms he leads BlackRock Talent Acquisition in India across Gurgaon, Mumbai and Bengaluru.",
+    "About section states he previously led the India Campus program and Investments hiring across APAC.",
+    "Featured writing covers judgment in AI-era investments hiring, AI must-haves for 2026 talent acquisition and campus interview guidance.",
+    "Recent activity describes India as central to BlackRock's technology, data and AI future across Aladdin, analytics and investment insights."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and visible recent activity",
+    "verifiedAt": "2026-07-26T13:13:00.841Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_EMPLOYER_AND_INDIA_SCOPE_CONFIRMED",
+    "note": "Authoritative BlackRock India hiring leader and strong routing contact for graduation-timing questions."
+  },
+  "roleVerification": {
+    "title": "BlackRock APAC 2027 Full-Time Analyst Program",
+    "result": "LIVE_PROGRAM_GRADUATION_TIMING_UNCERTAIN_FOR_CANDIDATE",
+    "url": "https://careers.blackrock.com/students-and-graduates-apac",
+    "eligibility": "Published eligibility is undergraduate or master's graduation between September 2026 and August 2027.",
+    "note": "The candidate's exact graduation date is not assumed to fit. The draft asks the India TA leader for the correct route without claiming eligibility.",
+    "verifiedAt": "2026-07-26T13:13:00.841Z"
+  },
+  "liveRole": "BlackRock India early-career technology, data, AI or analytics route - eligibility guidance requested",
+  "connectionNote": "Hi Dhruv - your writing on judgment in AI-era hiring and BlackRock India's tech/data/AI growth stood out. I'm a 2026 AI/ML grad exploring the right India early-career route. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Dhruv - your view that judgment is scarce in AI-era hiring, and that India sits at the centre of BlackRock's tech/data/AI future, resonated. I'm a 2026 AI/ML grad and founder; I turned Rs 40K into a Rs 2.75Cr pipeline. The APAC 2027 Analyst window starts at Sep 2026 graduation, so I won't assume eligibility. Is there an India route for my timing?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Dhruv: I can share a one-page proof sheet on AI/ML projects, judgment-led experimentation and a Rs 2.75Cr pipeline. Since my graduation timing may not match the stated APAC 2027 window, which India route should I monitor?",
+  "followUpDmEdited": true,
+  "priorityScore": 96,
+  "priorityReason": "Head of India TA; prior campus and investments hiring leadership; direct graduation-timing and route authority"
+}

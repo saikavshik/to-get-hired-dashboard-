@@ -1,0 +1,2 @@
+[2026-06-14T06:01:33Z] start id=6 platform=generic url=https://stripe.com/jobs/listing?teams=Marketing
+[2026-06-14T06:02:06Z] listing scrape failed: empty scrape output

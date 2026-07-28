@@ -1,0 +1,4 @@
+[2026-06-14T06:07:01Z] start id=22 platform=generic url=https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/search?keyword=marketing+analytics&location=Prague
+[2026-06-14T06:07:05Z] listing scrape failed: Scrape ID: 019ec4bd-a1cc-7027-90c3-a4be0baed3c6
+'location' is not recognized as an internal or external command,
+operable program or batch file.

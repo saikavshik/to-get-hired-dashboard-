@@ -1,0 +1,4 @@
+[2026-06-20T16:57:36Z] start id=58 platform=generic url=https://careers.walmart.com/results?q=marketing+analytics+associate&a=Walmart+Global+Tech
+[2026-06-20T16:57:46Z] listing scrape failed: Scrape ID: 019ee5f7-73be-74b6-85c5-42badad099bc
+'a' is not recognized as an internal or external command,
+operable program or batch file.

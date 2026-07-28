@@ -1,0 +1,53 @@
+{
+  "id": 1005,
+  "company": "Salesforce India",
+  "role": "AI GTM Strategist / Marketing Cloud Implementation Analyst",
+  "url": "https://careers.salesforce.com/en/jobs/?search=ai+marketing",
+  "resolved_posting_url": "https://careers.salesforce.com/en/jobs/jr346747/field-marketing-sr-analyst-executive-programs-india/",
+  "resolved_title": "Field Marketing Sr Analyst – Executive Programs, India",
+  "match_score": 8.0,
+  "platform": "generic",
+  "scrape_status": "resolved",
+  "scraped_at": "2026-06-18T09:37:37Z",
+  "location": "Hyderabad / Bangalore, India",
+  "salary": "16-26 LPA",
+  "job_type": "AI + MarTech",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (16-26 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Futureforce / 0-2 yr tracks; AI + CRM implementation."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:59:23.458146+00:00",
+  "job_id": 1005,
+  "source": "portal"
+}

@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Leads — AI Implementation Strategist · V. Sai Kavshik</title>
+<style>
+:root{--navy:#0f172a;--bg:#f1f5f9;--card:#fff;--border:#e2e8f0;--muted:#64748b;--text:#1e293b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.hdr{background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;padding:28px 20px}
+.hdr h1{font-size:1.8rem;font-weight:800}
+.badge-pill{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;
+  background:#10b98133;border:1px solid #10b981;color:#a7f3d0;font-size:.8rem}
+.main{max-width:1200px;margin:0 auto;padding:20px}
+.filt{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:10px}
+.filt input,.filt select{padding:8px 12px;border:1px solid var(--border);border-radius:6px;font:inherit}
+.filt input{flex:1;min-width:180px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 14px;font-size:.85rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:10px;display:flex;gap:12px;justify-content:space-between}
+.card .role{font-weight:700;font-size:1rem}
+.card .co{color:var(--muted);font-size:.9rem}
+.card .notes{font-size:.85rem;margin-top:6px;color:#334155}
+.badges span{display:inline-block;font-size:.72rem;padding:2px 8px;border-radius:4px;margin-right:4px;background:#e2e8f0}
+.badges .live{background:#fee2e2;color:#991b1b}
+.badges .portal{background:#dbeafe;color:#1e40af}
+.apply{align-self:center;padding:8px 14px;background:#0f172a;color:#fff;text-decoration:none;border-radius:6px;font-size:.85rem;white-space:nowrap}
+.empty{text-align:center;padding:40px;color:var(--muted)}
+.footer{text-align:center;padding:20px;font-size:.8rem;color:var(--muted)}
+.footer a{color:#2563eb}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <h1>Job Leads — V. Sai Kavshik</h1>
+  <p>AI Implementation Strategist · 0-2 yrs · B.Tech CS (AI/ML) · Target 13+ LPA</p>
+  <span class="badge-pill">Profile v2 · 65 leads (57 career + 8 portal)</span>
+</header>
+<main class="main">
+  <div class="stats" id="statsBar"></div>
+  <div class="filt">
+    <input type="search" id="q" placeholder="Search role, company, notes…" oninput="render()">
+    <select id="locF" onchange="render()"><option value="">All locations</option>
+      <option>REMOTE</option><option>ABROAD</option><option>BLR-HYBRID</option><option>BLR-ONSITE</option></select>
+    <select id="catF" onchange="render()"><option value="">All types</option><option value="AI + MarTech">AI + MarTech</option><option value="AI Implementation Strategist">AI Implementation Strategist</option><option value="Growth Marketing">Growth Marketing</option><option value="Performance Marketing">Performance Marketing</option><option value="Strategy & Consulting">Strategy & Consulting</option></select>
+    <select id="srcF" onchange="render()"><option value="">All sources</option>
+      <option value="career_page">Career page</option><option value="portal">Job portal</option></select>
+    <select id="salF" onchange="render()"><option value="0">Any salary</option>
+      <option value="10">10+ LPA</option><option value="13">13+ LPA</option><option value="15">15+ LPA</option></select>
+    <button type="button" onclick="clearAll()">Clear</button>
+  </div>
+  <p id="cline" style="margin-bottom:12px;font-size:.9rem"></p>
+  <div id="cards"></div>
+</main>
+<p class="footer">Interactive backend: <a href="../dashboard/README.md">dashboard/</a> (Next.js + Supabase) · <a href="applications/BATCH_STATUS.md">Batch status</a></p>
+<script>
+const JOBS = [
+  {
+    id:1, role:"Growth Marketing Associate / Demand Generation Analyst",
+    co:"HubSpot", loc:"REMOTE", region:"Remote (India-eligible)",
+    type:"Growth Marketing", sal:"15-22 LPA", min:15,
+    notes:"HubSpot is remote-first. Their growth marketing team needs CRM experts who have built workflows from scratch. Your HubSpot + Zoho CRM setup experience + growth marketing background is a strong match. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.hubspot.com/careers/jobs?q=marketing", top:false, live:false, source:"career_page"
+  },
+  {
+    id:2, role:"Growth Marketing Analyst / Performance Marketing Associate",
+    co:"Shopify", loc:"REMOTE", region:"Remote (Global)",
+    type:"Growth Marketing", sal:"CAD 65,000-90,000/yr (~39-54 LPA)", min:39,
+    notes:"Shopify is fully remote-first globally. Their growth team needs e-commerce marketing experts with AI/ML background. Your D2C + performance marketing experience is a direct fit. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.shopify.com/careers/search?q=growth+marketing", top:true, live:false, source:"career_page"
+  },
+  {
+    id:3, role:"Marketing Manager -- AI Solutions / Growth Marketing",
+    co:"Databricks", loc:"REMOTE", region:"Remote (Global / India-eligible)",
+    type:"AI + MarTech", sal:"$70,000-$100,000/yr (~58-83 LPA)", min:58,
+    notes:"Databricks is the leading AI/data intelligence platform. Their marketing team needs people who understand AI/ML deeply. Your AI pipeline engineering (LangChain, RAG, LLM via Jarvis + Iris) + performance marketing background is exceptional. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.databricks.com/company/careers/all-department/all-location", top:true, live:false, source:"career_page"
+  },
+  {
+    id:4, role:"Digital Marketing Analyst / Growth Marketing Associate",
+    co:"Snowflake", loc:"REMOTE", region:"Remote (Global)",
+    type:"Growth Marketing", sal:"$65,000-$95,000/yr (~54-79 LPA)", min:54,
+    notes:"Snowflake's marketing team markets to data engineers and AI teams -- they need marketers who speak the technical language. Your AI/ML engineering + performance marketing is exactly what they need. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.snowflake.com/us/en/search-results?qcategory=Marketing", top:true, live:false, source:"career_page"
+  },
+  {
+    id:5, role:"Growth Marketing Manager / Digital Marketing Analyst",
+    co:"Twilio", loc:"REMOTE", region:"Remote (Global)",
+    type:"Growth Marketing", sal:"$65,000-$90,000/yr (~54-75 LPA)", min:54,
+    notes:"Twilio markets APIs to developers globally. Your AI/ML engineering + WhatsApp Business API implementation experience is a rare combination they value highly. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.twilio.com/en/listing/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:6, role:"Marketing Analyst / Growth Marketing Associate",
+    co:"Stripe", loc:"REMOTE", region:"Remote (US / Ireland / select global)",
+    type:"Growth Marketing", sal:"$70,000-$100,000/yr (~58-83 LPA)", min:58,
+    notes:"Stripe's marketing team markets to developers and startups globally. Your startup ecosystem experience (QD Prints, LogicLaunch) + AI/ML + performance marketing is a strong match. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://stripe.com/jobs/listing?teams=Marketing", top:true, live:false, source:"career_page"
+  },
+  {
+    id:7, role:"Digital Marketing Specialist / MarTech Analyst",
+    co:"Zoho Corporation", loc:"REMOTE", region:"Remote / Chennai (India-wide)",
+    type:"AI Implementation Strategist", sal:"14-22 LPA", min:14,
+    notes:"Zoho's global marketing team is distributed. Your CRM expertise (Zoho CRM is one of your core tools) + performance marketing + AI/ML is directly applicable. Internal product knowledge is a bonus. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.zohocorp.com/jobs/Careers", top:false, live:false, source:"career_page"
+  },
+  {
+    id:8, role:"Associate Marketing Manager -- Growth",
+    co:"Google (USA)", loc:"ABROAD", region:"Mountain View / New York, USA",
+    type:"Growth Marketing", sal:"$85,000-$115,000/yr (~70-95 LPA)", min:70,
+    notes:"US-based Google marketing roles are highly competitive but accessible via campus recruitment. Your AI/ML engineering background + real-world performance results (687x ROAS) differentiates you. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.google.com/jobs/results/?q=associate+marketing+manager&location=United+States", top:false, live:false, source:"career_page"
+  },
+  {
+    id:9, role:"Marketing Science Analyst / Growth Marketing",
+    co:"Meta (USA)", loc:"ABROAD", region:"Menlo Park / New York, USA",
+    type:"Growth Marketing", sal:"$90,000-$120,000/yr (~75-100 LPA)", min:75,
+    notes:"Meta's Marketing Science team directly uses ML to analyze ad performance. Your AI/ML degree + hands-on Meta Ads experience makes you a dual-skill hire they rarely find. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.metacareers.com/jobs/?q=marketing+science+analyst", top:true, live:false, source:"career_page"
+  },
+  {
+    id:10, role:"Marketing Manager / Growth Analyst (Amazon Ads)",
+    co:"Amazon (USA)", loc:"ABROAD", region:"Seattle / New York, USA",
+    type:"Growth Marketing", sal:"$80,000-$110,000/yr (~65-90 LPA)", min:65,
+    notes:"Amazon Ads is one of the fastest-growing ad platforms globally. Your deep knowledge of campaign architecture, CPL, and ROAS tracking is directly relevant. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://amazon.jobs/en/search?base_query=marketing+growth&loc_query=Seattle", top:false, live:false, source:"career_page"
+  },
+  {
+    id:11, role:"Marketing Cloud Associate / Growth Marketing",
+    co:"Salesforce (USA)", loc:"ABROAD", region:"San Francisco / New York, USA",
+    type:"Growth Marketing", sal:"$75,000-$100,000/yr (~62-83 LPA)", min:62,
+    notes:"Salesforce Futureforce hires B.Tech grads at 0-2 years. CRM workflow depth from HubSpot/Zoho transfers to Marketing Cloud; AI/ML degree is a differentiator on their university hire track. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://salesforce.wd12.myworkdayjobs.com/External_Career_Site?q=marketing+associate", top:false, live:false, source:"career_page"
+  },
+  {
+    id:12, role:"Digital Marketing Analyst / Marketing Science",
+    co:"Adobe (USA)", loc:"ABROAD", region:"San Jose / San Francisco, USA",
+    type:"Performance Marketing", sal:"$75,000-$105,000/yr (~62-87 LPA)", min:62,
+    notes:"Adobe Experience Cloud team needs people who understand both the tool and the strategy. Your GA4 + GTM + Meta Pixel hands-on experience + AI/ML is a rare combination. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.adobe.com/us/en/search-results?qcategory=Marketing", top:false, live:false, source:"career_page"
+  },
+  {
+    id:13, role:"Marketing Analyst / Growth Associate",
+    co:"Google (UK)", loc:"ABROAD", region:"London, UK",
+    type:"Growth Marketing", sal:"GBP 40,000-60,000/yr (~42-63 LPA)", min:42,
+    notes:"Google London houses a major EMEA growth and performance marketing team. English fluency + AI/ML + performance background is a strong fit. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.google.com/jobs/results/?q=marketing+analyst&location=London%2C+UK", top:false, live:false, source:"career_page"
+  },
+  {
+    id:14, role:"Digital Marketing Consultant / Marketing AI Analyst",
+    co:"Accenture Song (UK)", loc:"ABROAD", region:"London, UK",
+    type:"AI + MarTech", sal:"GBP 32,000-45,000/yr (~34-47 LPA)", min:34,
+    notes:"Accenture Song London is one of the most active digital marketing consulting practices in Europe. AI + performance marketing is their top hiring priority for 2026. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.accenture.com/gb-en/careers/jobsearch?jk=digital+marketing+london", top:false, live:false, source:"career_page"
+  },
+  {
+    id:15, role:"Performance Marketing Executive / Analytics Graduate",
+    co:"WPP Wavemaker (UK)", loc:"ABROAD", region:"London, UK",
+    type:"Performance Marketing", sal:"GBP 28,000-38,000/yr (~29-40 LPA)", min:29,
+    notes:"WPP London houses the global HQ for Wavemaker and EssenceMediacom. Your ROAS numbers stand out immediately. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.groupm.com/careers/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:16, role:"Analyst -- Marketing and Customer Strategy",
+    co:"Deloitte Digital (UK)", loc:"ABROAD", region:"London, UK",
+    type:"Strategy & Consulting", sal:"GBP 35,000-45,000/yr (~37-47 LPA)", min:37,
+    notes:"Deloitte UK's Marketing Analytics and Digital Customer practice is a core service line. AI/ML + performance marketing + strategy is their most-wanted profile. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs2.deloitte.com/uk/en/search-results?keywords=marketing+analytics+digital", top:false, live:false, source:"career_page"
+  },
+  {
+    id:17, role:"Marketing Manager / Digital Marketing Analyst",
+    co:"Amazon (Canada)", loc:"ABROAD", region:"Toronto, Canada",
+    type:"Performance Marketing", sal:"CAD 70,000-95,000/yr (~42-57 LPA)", min:42,
+    notes:"Amazon Canada is a major hub with strong PR/immigration pathways (Express Entry). Marketing roles are actively hiring freshers with digital skills. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://amazon.jobs/en/search?base_query=marketing&loc_query=Toronto", top:false, live:false, source:"career_page"
+  },
+  {
+    id:18, role:"Growth Marketing Analyst -- Canada Office",
+    co:"Shopify (Canada)", loc:"ABROAD", region:"Ottawa / Toronto, Canada",
+    type:"Growth Marketing", sal:"CAD 65,000-90,000/yr (~39-54 LPA)", min:39,
+    notes:"Shopify Canada HQ office is a top-tier destination for growth marketing roles. E-commerce marketing + AI/ML background + real ROAS numbers is their profile. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.shopify.com/careers/search?q=growth+marketing", top:false, live:false, source:"career_page"
+  },
+  {
+    id:19, role:"Business Analyst -- Marketing Analytics / AI Consulting",
+    co:"Deloitte Canada", loc:"ABROAD", region:"Toronto, Canada",
+    type:"AI + MarTech", sal:"CAD 65,000-85,000/yr (~39-51 LPA)", min:39,
+    notes:"Deloitte Canada's AI and Digital Marketing consulting practice is one of the largest in North America. AI/ML + go-to-market strategy is their core demand. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs2.deloitte.com/ca/en/search-results?keywords=marketing+analytics+AI", top:false, live:false, source:"career_page"
+  },
+  {
+    id:20, role:"Digital Marketing Specialist / Marketing Technology Analyst",
+    co:"SAP (Prague)", loc:"ABROAD", region:"Prague, Czech Republic",
+    type:"AI + MarTech", sal:"CZK 55,000-80,000/month (~22-32 LPA)", min:22,
+    notes:"SAP Prague handles marketing for EMEA globally. CRM (SAP CX) + performance marketing + AI/ML is their exact profile. Prague EU Blue Card is the fastest EU visa option. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs.sap.com/search/?q=digital+marketing+specialist&location=Prague", top:false, live:false, source:"career_page"
+  },
+  {
+    id:21, role:"Digital Marketing Analyst / Marketing AI Consultant",
+    co:"Accenture (Prague)", loc:"ABROAD", region:"Prague, Czech Republic",
+    type:"AI + MarTech", sal:"CZK 50,000-72,000/month (~20-29 LPA)", min:20,
+    notes:"Accenture Prague is the EMEA delivery hub for the Song (marketing) practice. English-fluent candidates with performance marketing + AI skills are in high demand. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.accenture.com/cz-en/careers/jobsearch?jk=digital+marketing+prague", top:false, live:false, source:"career_page"
+  },
+  {
+    id:22, role:"Marketing Analyst / Digital Marketing Specialist",
+    co:"Oracle (Prague)", loc:"ABROAD", region:"Prague, Czech Republic",
+    type:"Performance Marketing", sal:"CZK 50,000-68,000/month (~20-27 LPA)", min:20,
+    notes:"Oracle's Prague office supports global marketing analytics and CX cloud operations. CRM expertise + GA4 + performance marketing experience aligns well. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/search?keyword=marketing+analytics&location=Prague", top:false, live:false, source:"career_page"
+  },
+  {
+    id:23, role:"Digital Marketing Analyst / Growth Associate",
+    co:"Amazon (Prague)", loc:"ABROAD", region:"Prague, Czech Republic",
+    type:"Growth Marketing", sal:"CZK 55,000-75,000/month (~19-26 LPA)", min:19,
+    notes:"Amazon's Prague office is a major EU hub with lower competition than UK/US. EU Blue Card eligibility for high-skill roles. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://amazon.jobs/en/search?base_query=marketing&loc_query=Prague", top:false, live:false, source:"career_page"
+  },
+  {
+    id:24, role:"Digital Marketing Manager / Growth Marketing Associate",
+    co:"Microsoft India", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"18-30 LPA", min:18,
+    notes:"Microsoft Bangalore hires for Azure, Dynamics, LinkedIn Ads, and Microsoft Advertising marketing roles. Your SaaS marketing (LogicLaunch) + AI/ML background fits Azure SMB marketing. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.microsoft.com/v2/global/en/search.html?q=digital+marketing+bangalore", top:true, live:false, source:"career_page"
+  },
+  {
+    id:25, role:"Marketing Cloud / Growth Marketing Associate",
+    co:"Salesforce India", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"16-24 LPA", min:16,
+    notes:"Futureforce India accepts B.Tech 2026 grads (0-2 yrs). HubSpot/Zoho CRM + performance marketing maps to Marketing Cloud associate roles; AI/ML background is valued on their early-career track. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://salesforce.wd12.myworkdayjobs.com/External_Career_Site?q=marketing+bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:26, role:"Marketing Analytics Associate / Digital Marketing Specialist",
+    co:"SAP India", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Performance Marketing", sal:"14-22 LPA", min:14,
+    notes:"SAP's Bangalore office runs global digital marketing for SAP CX. CRM + AI + performance marketing is their core requirement. Prague transfer opportunity after 1-2 years. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs.sap.com/search/?createNewAlert=false&q=marketing+analytics&locName=Bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:27, role:"Growth Marketing Manager / Performance Marketing Lead",
+    co:"Razorpay", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"16-28 LPA", min:16,
+    notes:"Razorpay's growth marketing team runs performance-first campaigns for India's leading fintech. Your full-funnel campaign experience + WhatsApp API + AI/ML background is exactly their stack. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://razorpay.com/jobs/", top:true, live:false, source:"career_page"
+  },
+  {
+    id:28, role:"Digital Marketing Analyst / Performance Marketing Specialist",
+    co:"PhonePe", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Performance Marketing", sal:"15-24 LPA", min:15,
+    notes:"PhonePe's marketing team operates at India-scale. Meta Ads + Google Ads + full-funnel architecture at fintech scale is your exact skillset. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.phonepe.com/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:29, role:"Growth Marketing Associate / Performance Marketing Analyst",
+    co:"Swiggy", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"14-22 LPA", min:14,
+    notes:"Swiggy's growth team runs hyper-local performance campaigns at massive scale. Your F&amp;B client performance marketing experience + AI/ML background translates directly. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.swiggy.com/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:30, role:"Marketing Manager -- Growth & Performance",
+    co:"Flipkart", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"16-26 LPA", min:16,
+    notes:"Flipkart's marketing team handles India's largest e-commerce marketing operations. Your performance marketing + AI/ML + full-funnel campaign architecture aligns perfectly. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.flipkartcareers.com/#!/joblist", top:false, live:false, source:"career_page"
+  },
+  {
+    id:31, role:"Growth Marketing Associate / Marketing Analytics Analyst",
+    co:"Freshworks", loc:"BLR-HYBRID", region:"Bangalore / Chennai, India (Hybrid)",
+    type:"Growth Marketing", sal:"14-22 LPA", min:14,
+    notes:"Freshworks' SaaS marketing team markets CRM and customer experience software globally. Your CRM setup experience (HubSpot, Zoho) + SaaS marketing (LogicLaunch) + AI/ML is a strong match. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.freshworks.com/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:32, role:"Growth Marketing Manager / Performance Marketing Lead",
+    co:"Meesho", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"15-25 LPA", min:15,
+    notes:"Meesho is India's leading social commerce platform. Their growth marketing team runs performance campaigns at tier-2/3 city scale. Your organic + paid marketing combination is relevant. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://meesho.io/jobs", top:false, live:false, source:"career_page"
+  },
+  {
+    id:33, role:"Digital Marketing Analyst / Performance Marketing Associate",
+    co:"CRED", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Performance Marketing", sal:"14-22 LPA", min:14,
+    notes:"CRED's marketing team runs highly targeted performance campaigns to premium HNI segments. Your data-first audience segmentation + Meta Ads + AI/ML background is well-aligned. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.cred.club/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:34, role:"Growth Marketing Analyst / Performance Marketing Associate",
+    co:"Zepto", loc:"BLR-HYBRID", region:"Mumbai / Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"14-22 LPA", min:14,
+    notes:"Zepto's hyper-growth marketing team runs aggressive customer acquisition campaigns. Your performance marketing + WhatsApp automation + AI/ML background is directly relevant. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.zeptonow.com/careers", top:false, live:false, source:"career_page"
+  },
+  {
+    id:35, role:"Digital Marketing Analyst / Growth Marketing Associate",
+    co:"Groww", loc:"BLR-HYBRID", region:"Bangalore, India (Hybrid)",
+    type:"Growth Marketing", sal:"14-22 LPA", min:14,
+    notes:"Groww's marketing team targets India's new investor segment with data-driven campaigns. Your full-funnel + audience segmentation + AI/ML background is a strong match. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://groww.in/careers", top:false, live:false, source:"career_page"
+  },
+  {
+    id:36, role:"Associate Marketing Manager -- Growth & Performance",
+    co:"Google India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Growth Marketing", sal:"18-28 LPA", min:18,
+    notes:"Google's early-career marketing roles specifically seek AI/ML backgrounds combined with performance marketing. Your Meta + Google Ads expertise and AI/ML degree is a direct match. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.google.com/jobs/results/?q=marketing+associate+bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:37, role:"Marketing Science Partner / Growth Analyst",
+    co:"Meta India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Growth Marketing", sal:"20-32 LPA", min:20,
+    notes:"Meta's marketing science team needs people who understand ad platform ML algorithms from the inside. Your 3-year Meta Ads practitioner background + AI/ML degree is exceptionally rare. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.metacareers.com/jobs/?offices%5B0%5D=Bangalore&teams%5B0%5D=Marketing", top:true, live:false, source:"career_page"
+  },
+  {
+    id:38, role:"Marketing Manager -- Performance & Growth (AWS / Prime / Amazon Ads)",
+    co:"Amazon India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Growth Marketing", sal:"18-30 LPA", min:18,
+    notes:"Amazon's category marketing, Amazon Ads, and Prime divisions all hire entry-level marketers with a data-first mindset. Your go-to-market and financial modeling skills align with Amazon LP Dive Deep. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://amazon.jobs/en/search?base_query=marketing+growth+performance&loc_query=Bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:39, role:"Digital Marketing Analyst",
+    co:"Apple India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Performance Marketing", sal:"18-26 LPA", min:18,
+    notes:"Apple's digital marketing team in Bangalore supports both India go-to-market and global campaigns. AI/ML + performance marketing background is valued. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs.apple.com/en-in/search?search=marketing+analyst&sort=newest&location=bangalore-IND", top:false, live:false, source:"career_page"
+  },
+  {
+    id:40, role:"Growth Marketing Associate / Marketing Analyst",
+    co:"Netflix India", loc:"BLR-ONSITE", region:"Bangalore / Mumbai, India",
+    type:"Growth Marketing", sal:"20-35 LPA", min:20,
+    notes:"Netflix's Asia marketing team is expanding rapidly. Performance marketing + creative strategy + AI/ML is exactly their stack. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs.netflix.com/search?q=marketing+growth&location=India", top:true, live:false, source:"career_page"
+  },
+  {
+    id:41, role:"Growth Marketing Manager / Performance Marketing Analyst",
+    co:"Zomato", loc:"BLR-ONSITE", region:"Gurugram / Bangalore, India",
+    type:"Growth Marketing", sal:"14-22 LPA", min:14,
+    notes:"Zomato's marketing team runs India's largest food delivery growth operations. Your F&amp;B client experience + performance marketing + WhatsApp automation is directly relevant. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.zomato.com/careers", top:false, live:false, source:"career_page"
+  },
+  {
+    id:42, role:"Digital Marketing Analyst / Marketing Insights Analyst",
+    co:"Adobe India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Performance Marketing", sal:"17-27 LPA", min:17,
+    notes:"Adobe's Experience Cloud team needs people who run the tools. Your hands-on Pixel + GA4 + GTM + AI/ML background is directly applicable. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.adobe.com/us/en/search-results?qcategory=Marketing&qstate=Bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:43, role:"Business Analyst (Marketing & Sales / Digital practice)",
+    co:"McKinsey & Company", loc:"BLR-ONSITE", region:"Bangalore / Delhi, India",
+    type:"Strategy & Consulting", sal:"18-24 LPA", min:18,
+    notes:"McKinsey's marketing & sales practice and QuantumBlack AI division hire BAs with both technical (AI/ML) and commercial (GTM, growth) backgrounds. Your 12-step McKinsey-level analysis framework speaks their language. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.mckinsey.com/careers/search-jobs?q=business+analyst+marketing", top:true, live:false, source:"career_page"
+  },
+  {
+    id:44, role:"Associate / Junior Consultant -- Marketing & Digital",
+    co:"BCG (Boston Consulting Group)", loc:"BLR-ONSITE", region:"Bangalore / Mumbai, India",
+    type:"Strategy & Consulting", sal:"18-26 LPA", min:18,
+    notes:"BCG X and BCG's Digital Advantage practice are hiring AI/ML + marketing hybrid profiles. Your real-world client delivery experience is rare for a fresher applicant. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.bcg.com/job-search-results/?keyword=associate+marketing+digital", top:false, live:false, source:"career_page"
+  },
+  {
+    id:45, role:"Analyst -- Digital Marketing / AI & Analytics",
+    co:"Accenture India (Song Practice)", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"AI + MarTech", sal:"9-15 LPA (Entry) -> 18-28 LPA (Consultant, 2-3 years)", min:9,
+    notes:"Accenture Song is the world's largest marketing agency. AI/ML + performance marketing + strategy consulting is their exact hiring profile for the Analytics & AI practice. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.accenture.com/in-en/careers/jobsearch?jk=digital+marketing+AI+bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:46, role:"Analyst -- Marketing Analytics / AI Consulting",
+    co:"Deloitte India", loc:"BLR-ONSITE", region:"Bangalore / Hyderabad, India",
+    type:"AI + MarTech", sal:"10-16 LPA (Analyst) -> 20-30 LPA (Consultant, 2-3 years)", min:10,
+    notes:"Deloitte's CMO Advisory and Marketing Analytics practice works with Fortune 500 CMOs. Your financial modeling, competitive intelligence, and go-to-market experience maps directly. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs2.deloitte.com/in/en/search-results?keywords=marketing+analytics+AI", top:false, live:false, source:"career_page"
+  },
+  {
+    id:47, role:"Digital Marketing Analyst / AI Marketing Consultant",
+    co:"IBM India (iX)", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"AI Implementation Strategist", sal:"9-14 LPA (Entry) -> 18-25 LPA (2-3 years)", min:9,
+    notes:"IBM's marketing AI and Watson Advertising teams need people who understand machine learning AND ad performance. Your profile is a direct match. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.ibm.com/employment/#jobs?job-category=Marketing%20%26%20Communications&country=India", top:false, live:false, source:"career_page"
+  },
+  {
+    id:48, role:"Digital Strategy Analyst / Performance Marketing Associate",
+    co:"Publicis Sapient India", loc:"BLR-ONSITE", region:"Bangalore / Gurugram, India",
+    type:"Strategy & Consulting", sal:"10-15 LPA (Entry) -> 20-28 LPA (2-3 years)", min:10,
+    notes:"Publicis Sapient is the world's largest digital transformation agency. Their SPEED model needs exactly your skills -- marketing strategy + AI/ML + hands-on campaign execution. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.publicissapient.com/jobs?q=performance+marketing+digital+strategy", top:false, live:false, source:"career_page"
+  },
+  {
+    id:49, role:"Digital Marketing Analyst / Customer Acquisition Analyst",
+    co:"American Express India", loc:"BLR-ONSITE", region:"Bangalore / Gurugram, India",
+    type:"Performance Marketing", sal:"16-24 LPA", min:16,
+    notes:"AmEx India's digital marketing and customer acquisition team runs USD-budgeted campaigns globally. Performance marketing + CRM + funnel experience is exactly what they hire for. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://aexp.eightfold.ai/careers?query=digital+marketing+analyst", top:false, live:false, source:"career_page"
+  },
+  {
+    id:50, role:"Growth Marketing Manager / Product Marketing Analyst",
+    co:"Intuit India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Growth Marketing", sal:"18-28 LPA", min:18,
+    notes:"Intuit (QuickBooks, Mailchimp, TurboTax) runs a major growth and product marketing function from Bangalore. SaaS marketing experience (LogicLaunch) + AI/ML is a strong fit. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://jobs.intuit.com/search-jobs/marketing+growth/india", top:false, live:false, source:"career_page"
+  },
+  {
+    id:51, role:"Marketing Technology Analyst / Digital Growth Associate",
+    co:"Target India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"AI + MarTech", sal:"17-26 LPA (USD-benchmarked)", min:17,
+    notes:"Target India's tech hub runs global digital marketing and analytics for Target US. Marketing technology + AI + analytics is their core requirement. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://india.target.com/careers/search-jobs?q=marketing+analytics", top:false, live:false, source:"career_page"
+  },
+  {
+    id:52, role:"Performance Marketing Executive / Programmatic Analyst",
+    co:"WPP India (GroupM / Wavemaker)", loc:"BLR-ONSITE", region:"Bangalore / Mumbai, India",
+    type:"Performance Marketing", sal:"8-14 LPA (Entry) -> 20-30 LPA (3-5 years)", min:8,
+    notes:"GroupM is the world's largest media investment company. Their performance marketing divisions handle FAANG and Fortune 500 ad spend. Your ROAS results make you stand out. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://www.groupm.com/careers/", top:false, live:false, source:"career_page"
+  },
+  {
+    id:53, role:"Performance Marketing Analyst / Growth Analyst",
+    co:"Dentsu India (iProspect / Merkle)", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Growth Marketing", sal:"9-15 LPA (Entry) -> 16-24 LPA (2-3 years)", min:9,
+    notes:"Dentsu's iProspect and Merkle divisions are pure performance marketing. Data-driven CPL and ROAS work is their daily operation. CV-aligned | 0-2 yrs | B.Tech | official career page.",
+    url:"https://careers.dentsu.com/en/search-results?keyword=performance+marketing+bangalore", top:false, live:false, source:"career_page"
+  },
+  {
+    id:54, role:"Digital Marketing Consultant",
+    co:"Deloitte India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"Strategy & Consulting", sal:"14-24 LPA (Consultant band)", min:14,
+    notes:"Works with CMO-level clients on digital marketing strategy, campaign architecture, and performance analytics. Requires deep platform expertise (Meta, Google, programmatic) and strong analytical skills. Source: Job Opportunities Guide (CV-filtered).",
+    url:"https://apply.deloitte.com/careers/SearchJobs/?3_57_3=7601", top:false, live:false, source:"career_page"
+  },
+  {
+    id:55, role:"Growth Strategy Analyst",
+    co:"Deloitte India", loc:"BLR-HYBRID", region:"India (Hybrid / Remote-eligible)",
+    type:"Strategy & Consulting", sal:"13-20 LPA", min:13,
+    notes:"Works on market entry, revenue growth, and go-to-market strategy engagements for Deloitte's strategy practice clients. Uses frameworks for TAM sizing, competitive analysis, and GTM planning -- directly aligned to your McKinsey-style market analysis experience. Source: Job Opportunities Guide (CV-filtered).",
+    url:"https://apply.deloitte.com/careers/SearchJobs/Growth%20Strategy", top:false, live:false, source:"career_page"
+  },
+  {
+    id:56, role:"Performance Marketing Analyst",
+    co:"Deloitte India", loc:"BLR-HYBRID", region:"Bangalore / Remote, India",
+    type:"Performance Marketing", sal:"13-20 LPA", min:13,
+    notes:"Executes and optimises paid digital campaigns (Meta, Google, LinkedIn, programmatic) for Deloitte's marketing services clients. Requires deep campaign architecture knowledge, ROAS/CPL tracking, and audience segmentation expertise. Source: Job Opportunities Guide (CV-filtered).",
+    url:"https://apply.deloitte.com/careers/SearchJobs/Performance%20Marketing", top:false, live:false, source:"career_page"
+  },
+  {
+    id:57, role:"Management Consultant Analyst",
+    co:"Deloitte India", loc:"BLR-ONSITE", region:"All India (Bangalore / Mumbai / Hyderabad / Delhi)",
+    type:"Strategy & Consulting", sal:"12-20 LPA (Analyst) -> 22-35 LPA (Consultant, 2 years)", min:12,
+    notes:"Core consulting role -- works across strategy, operations, and digital transformation engagements. Strong progression track. Your 12-step McKinsey-level market analysis + real-world client delivery experience gives you a meaningful edge in case interviews. Source: Job Opportunities Guide (CV-filtered).",
+    url:"https://apply.deloitte.com/careers/SearchJobs/Management%20Consulting", top:false, live:false, source:"career_page"
+  },
+  {
+    id:1001, role:"AI Marketing Strategist / GTM Consultant (Entry)",
+    co:"Accenture Song", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"AI Implementation Strategist", sal:"13-22 LPA", min:13,
+    notes:"Accenture Song GTM + AI marketing; 0-2 yrs B.Tech eligible.",
+    url:"https://www.accenture.com/in-en/careers/jobsearch?jk=ai+marketing", top:false, live:true, source:"portal"
+  },
+  {
+    id:1002, role:"AI Implementation Associate / Marketing Technology Analyst",
+    co:"Databricks", loc:"REMOTE", region:"Remote (India-eligible)",
+    type:"AI Implementation Strategist", sal:"18-28 LPA", min:18,
+    notes:"MarTech + AI lakehouse marketing; strong AI implementation fit.",
+    url:"https://www.databricks.com/company/careers/open-positions?department=Marketing", top:false, live:true, source:"portal"
+  },
+  {
+    id:1003, role:"AI Enablement Strategist / Marketing Automation Analyst",
+    co:"HubSpot", loc:"REMOTE", region:"Remote (India-eligible)",
+    type:"AI Implementation Strategist", sal:"15-24 LPA", min:15,
+    notes:"CRM + AI workflow implementation; HubSpot stack on CV.",
+    url:"https://www.hubspot.com/careers/jobs?q=ai+marketing", top:false, live:true, source:"portal"
+  },
+  {
+    id:1004, role:"AI Implementation Consultant / watsonx Marketing Associate",
+    co:"IBM India", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"AI Implementation Strategist", sal:"14-22 LPA", min:14,
+    notes:"watsonx + digital marketing transformation at analyst band.",
+    url:"https://www.ibm.com/careers/search?query=ai+marketing", top:false, live:true, source:"portal"
+  },
+  {
+    id:1005, role:"AI GTM Strategist / Marketing Cloud Implementation Analyst",
+    co:"Salesforce India", loc:"BLR-ONSITE", region:"Hyderabad / Bangalore, India",
+    type:"AI + MarTech", sal:"16-26 LPA", min:16,
+    notes:"Futureforce / 0-2 yr tracks; AI + CRM implementation.",
+    url:"https://careers.salesforce.com/en/jobs/?search=ai+marketing", top:false, live:true, source:"portal"
+  },
+  {
+    id:1006, role:"AI Workflow Strategist / MarTech Implementation Analyst",
+    co:"Zoho Corporation", loc:"REMOTE", region:"Chennai / Remote, India",
+    type:"AI Implementation Strategist", sal:"12-20 LPA", min:12,
+    notes:"Zoho CRM + AI automation; product marketing implementation.",
+    url:"https://www.zohocorp.com/careers/", top:false, live:true, source:"portal"
+  },
+  {
+    id:1007, role:"AI Marketing Implementation Associate",
+    co:"Freshworks", loc:"BLR-ONSITE", region:"Chennai / Bangalore, India",
+    type:"AI Implementation Strategist", sal:"14-22 LPA", min:14,
+    notes:"SaaS GTM + AI-native product marketing.",
+    url:"https://careers.freshworks.com/jobs?query=marketing+ai", top:false, live:true, source:"portal"
+  },
+  {
+    id:1008, role:"Growth AI Strategist / Performance Marketing Analyst",
+    co:"Razorpay", loc:"BLR-ONSITE", region:"Bangalore, India",
+    type:"AI Implementation Strategist", sal:"15-24 LPA", min:15,
+    notes:"Fintech growth + automation pipelines.",
+    url:"https://razorpay.com/jobs/?search=growth+marketing", top:false, live:true, source:"portal"
+  }
+];
+function render() {
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const loc=document.getElementById('locF').value;
+  const cat=document.getElementById('catF').value;
+  const src=document.getElementById('srcF').value;
+  const sal=parseInt(document.getElementById('salF').value,10)||0;
+  const filtered=JOBS.filter(j=>{
+    if(loc&&j.loc!==loc)return false;
+    if(cat&&j.type!==cat)return false;
+    if(src&&(j.source||'career_page')!==src)return false;
+    if(sal&&sal>j.min)return false;
+    if(q){const h=(j.role+' '+j.co+' '+j.region+' '+j.notes+' '+j.type).toLowerCase();if(!h.includes(q))return false;}
+    return true;
+  });
+  document.getElementById('cline').innerHTML='<b>'+filtered.length+'</b> of <b>'+JOBS.length+'</b> shown';
+  const el=document.getElementById('cards');
+  if(!filtered.length){el.innerHTML='<div class="empty">No matches</div>';return;}
+  el.innerHTML=filtered.map(j=>`
+    <article class="card">
+      <div>
+        <div class="role">${j.role}</div>
+        <div class="co">${j.co} · ${j.region}</div>
+        <div class="badges">
+          <span>${j.loc}</span>
+          <span>${j.type}</span>
+          ${(j.source||'career_page')==='portal'?'<span class="portal">Portal</span>':''}
+          ${j.live?'<span class="live">7-day</span>':''}
+        </div>
+        <p class="notes">${j.sal} — ${j.notes.substring(0,200)}…</p>
+      </div>
+      <a class="apply" href="${j.url}" target="_blank" rel="noopener">Apply →</a>
+    </article>`).join('');
+}
+function clearAll(){['q','locF','catF','srcF','salF'].forEach((id,i)=>{const el=document.getElementById(id);el.value=i===4?'0':'';});render();}
+function renderStats() {
+  const n={total:JOBS.length,rem:0,abr:0,hyb:0,ons:0,portal:0};
+  JOBS.forEach(j=>{if(j.loc==='REMOTE')n.rem++;else if(j.loc==='ABROAD')n.abr++;else if(j.loc==='BLR-HYBRID')n.hyb++;else n.ons++;if((j.source||'')==='portal')n.portal++;});
+  document.getElementById('statsBar').innerHTML=
+    `<span class="chip">Total: <b>${n.total}</b></span>
+     <span class="chip">Remote: <b>${n.rem}</b></span>
+     <span class="chip">Abroad: <b>${n.abr}</b></span>
+     <span class="chip">Portal: <b>${n.portal}</b></span>`;
+}
+renderStats();render();
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Head-Talent Acquisition at Razorpay",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms he leads Talent Acquisition at Razorpay in Bengaluru.",
+    "His current LinkedIn activity highlights Razorpay's AI Builders route with the principle 'Proof of work > CV'.",
+    "His latest campus post welcomes Razorpay's Campus Batch 2026 and describes learning as a two-way street.",
+    "Razorpay's official job board has a new Bengaluru Junior Analyst, Risk Management opening that explicitly welcomes freshers."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:46:04.331Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_RAZORPAY_TA_HEAD_CONFIRMED",
+    "note": "Direct Bengaluru recruiting leader for a live fresher-level role."
+  },
+  "roleVerification": {
+    "title": "Junior Analyst, Risk Management",
+    "result": "LIVE_CONFIRMED_FRESHERS",
+    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4714873005",
+    "note": "Razorpay's current official Greenhouse board lists the Bengaluru role as new; the listing requires a bachelor's degree and explicitly welcomes freshers.",
+    "verifiedAt": "2026-07-26T12:46:04.331Z"
+  },
+  "liveRole": "Razorpay Junior Analyst, Risk Management — Bengaluru — freshers welcomed",
+  "connectionNote": "Hi Sumit — your “Proof of work > CV” AI Builders launch and Campus Batch 2026 post stood out. I’m a 2026 AI/ML grad exploring Razorpay’s Junior Risk Analyst role. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Sumit — your “Proof of work > CV” AI Builders post and Campus Batch 2026 welcome stood out. I’m a 2026 AI/ML grad and founder; I turned a ₹40K test into a ₹2.75Cr pipeline while cutting CPL 54%. Razorpay’s live Bengaluru Junior Analyst, Risk Management role welcomes freshers. May I share a one-page proof sheet and ask for a brief screening call?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Sumit: your “Proof of work > CV” point is why I’m offering the evidence first. I can share a one-page sheet showing the ₹40K-to-₹2.75Cr experiment plus how I’d map anomaly detection and Python analysis to transaction-risk monitoring. Worth a 10-minute screen?",
+  "followUpDmEdited": true,
+  "priorityScore": 99,
+  "priorityReason": "current Razorpay TA head; live official Bengaluru fresher role; current proof-of-work and Campus Batch 2026 hooks"
+}

@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Talent Advisor at Salesforce",
+  "profileLocation": "Hyderabad, Telangana, India",
+  "profileFacts": [
+    "Current LinkedIn headline confirms Salesforce Talent Advisor role.",
+    "Profile is based in Hyderabad, India.",
+    "No visible profile claim tied her specifically to Futureforce."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:41:37.343Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_EMPLOYER_CONFIRMED_SCOPE_UNCLEAR",
+    "note": "Current Salesforce talent advisor; draft asks for the correct Futureforce or early-career team rather than assuming ownership."
+  },
+  "roleVerification": {
+    "title": "Content Marketing Analyst, JR326182, Bangalore",
+    "result": "LIVE_EXPERIENCED_HIRE_NOT_CAMPUS_FIT",
+    "url": "https://careers.salesforce.com/en/jobs/jr326182/content-marketing-analyst/",
+    "note": "Official Salesforce listing is current but requests 3-4 years of B2B SaaS content experience. The older JR312920/2026-campus claim was not confirmed. Draft asks for the appropriate India early-career route.",
+    "verifiedAt": "2026-07-26T11:41:37.343Z"
+  },
+  "liveRole": "Salesforce India Futureforce or early-career marketing/analytics pipeline — correct team requested",
+  "connectionNote": "Hi Divya — your Salesforce talent advisory work stood out. I’m a 2026 AI/ML grad in Bengaluru with B2B growth experience, looking for an early-career marketing/analytics route. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Divya — I’m a 2026 CS (AI/ML) grad and founder who cut CPL from ₹580 to ₹266 while building a ₹2.75Cr pipeline. I saw Salesforce’s current Content Marketing Analyst role is experienced-hire, so I’m not treating it as a campus fit. Could you point me to the right India Futureforce or early-career marketing/analytics pipeline?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Divya: I can share a one-page proof sheet showing the ₹40K test behind the ₹2.75Cr pipeline and the exact CPL reduction. If India Futureforce marketing/analytics hiring is handled by another team, who would be the best person to contact?",
+  "followUpDmEdited": true,
+  "priorityScore": 86,
+  "priorityReason": "current Salesforce talent advisor; India early-career routing value; 2026 marketing/analytics alignment"
+}

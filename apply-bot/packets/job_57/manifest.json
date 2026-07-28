@@ -1,0 +1,14 @@
+{
+  "job_id": 57,
+  "company": "Deloitte India",
+  "generated_at": "2026-07-06T21:12:58.620697+00:00",
+  "posting_count": 1,
+  "postings": [
+    {
+      "title": "Management Consultant Analyst",
+      "url": "https://apply.deloitte.com/careers/SearchJobs/Management%20Consulting",
+      "score": "direct-dashboard"
+    }
+  ],
+  "index_html": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\apply-bot\\packets\\job_57\\index.html"
+}

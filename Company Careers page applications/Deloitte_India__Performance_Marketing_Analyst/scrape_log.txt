@@ -1,0 +1,6 @@
+[2026-06-14T06:17:33Z] start id=59 platform=workday url=https://apply.deloitte.com/careers/SearchJobs/Performance%20Marketing
+[2026-06-14T06:17:42Z] listing links found: 84
+[2026-06-14T06:17:42Z] best match score=5.0 url=https://apply.deloitte.com/en_US/careers/SearchJobs/Performance%20Marketing/?jobRecordsPerPage=10&jobOffset=50
+[2026-06-14T06:17:49Z] detail scrape failed: Scrape ID: 019ec4c7-6a87-73f9-b2c1-dbc02c027595
+'jobOffset' is not recognized as an internal or external command,
+operable program or batch file.

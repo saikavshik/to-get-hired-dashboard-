@@ -1,0 +1,4 @@
+[2026-06-14T06:14:23Z] start id=42 platform=generic url=https://careers.adobe.com/us/en/search-results?qcategory=Marketing&qstate=Bangalore
+[2026-06-14T06:14:24Z] listing scrape failed: Scrape ID: 019ec4c4-5f64-753d-a0ca-40cd326d869d
+'qstate' is not recognized as an internal or external command,
+operable program or batch file.

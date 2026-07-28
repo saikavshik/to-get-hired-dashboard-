@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-07-28T08:56:06+05:30",
+  "unique_bounces": 188,
+  "companies_affected": 174,
+  "authenticated_alternatives_shortlisted": 84,
+  "alternatives_required_total": 940,
+  "remaining_authentication_gap": 856,
+  "recovery_status_counts": {
+    "RESEARCH_REQUIRED": 172,
+    "READY": 16
+  },
+  "recovery_json": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\bounce_recovery_queue.json",
+  "recovery_csv": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\bounce_recovery_queue.csv",
+  "recovery_report": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\cold DM mailing\\outreach_batch_immediate_2026-07-25\\undelivered_and_alternative_recovery.md"
+}

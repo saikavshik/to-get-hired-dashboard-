@@ -1,0 +1,22 @@
+{
+  "anil.moturi@solugenix.com": {
+    "company_fact": "Solugenix combines cloud, AI, cybersecurity, applications, data analytics, and business-process optimization, including GENIX Accelerate for AI adoption.",
+    "source": "https://www.solugenix.com/",
+    "reason": "The homepage metadata was generic; this summary is grounded in the current homepage capability headings."
+  },
+  "mayur.pabari@smartsensesolutions.com": {
+    "company_fact": "smartSense builds generative and agentic AI solutions for enterprise process automation and digital transformation.",
+    "source": "https://smartsensesolutions.com/",
+    "reason": "The official metadata contained a spelling error; this is a clean factual paraphrase."
+  },
+  "logesh@clumio.com": {
+    "company_fact": "Clumio by Commvault provides cloud-native backup and recovery for AWS and Google Cloud data, including data platforms used for AI workloads.",
+    "source": "https://www.commvault.com/clumio/solutions",
+    "reason": "Commvault acquired Clumio in 2024; outreach must use the current parent-brand context."
+  },
+  "subhash.chandra@silverlinecrm.com": {
+    "company_fact": "Silverline is an Mphasis company that delivers Salesforce consulting, implementation, managed services, and industry-focused digital transformation.",
+    "source": "https://www.mphasis.com/home/corporate/about-mphasis.html",
+    "reason": "Mphasis acquired Silverline in 2023; outreach must use the current parent-brand context."
+  }
+}

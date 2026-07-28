@@ -1,0 +1,2 @@
+[2026-06-14T06:00:57Z] start id=5 platform=generic url=https://careers.twilio.com/en/listing/
+[2026-06-14T06:01:31Z] listing scrape failed: Error: DNS resolution failed for hostname "careers.twilio.com". This means the domain name could not be translated to an IP address. Possible causes: (1) The domain name is misspelled (check for typos), (2) The domain does not exist or has expired, (3) The DNS servers are temporarily unavailable, or (4) The domain was recently registered and DNS has not propagated yet. Please verify the URL is correct and the website exists.

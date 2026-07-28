@@ -1,0 +1,53 @@
+{
+  "id": 26,
+  "company": "SAP India",
+  "role": "Marketing Analytics Associate / Digital Marketing Specialist",
+  "url": "https://jobs.sap.com/search/?createNewAlert=false&q=marketing+analytics&locName=Bangalore",
+  "resolved_posting_url": "https://jobs.sap.com/search/?createNewAlert=false&q=marketing+analytics&locName=Bangalore",
+  "resolved_title": "Marketing Analytics Associate / Digital Marketing Specialist",
+  "match_score": 0.0,
+  "platform": "generic",
+  "scrape_status": "fallback_metadata",
+  "scraped_at": "2026-06-14T06:07:39Z",
+  "location": "Bangalore, India (Hybrid)",
+  "salary": "14-22 LPA",
+  "job_type": "Performance Marketing",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (14-22 LPA) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "SAP's Bangalore office runs global digital marketing for SAP CX. CRM + AI + performance marketing is their core requirement. Prague transfer opportunity after 1-2 years. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:47.735602+00:00",
+  "job_id": 26,
+  "source": "career_page"
+}

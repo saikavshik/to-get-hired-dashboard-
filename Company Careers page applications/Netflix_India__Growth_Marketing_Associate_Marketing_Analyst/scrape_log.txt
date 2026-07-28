@@ -1,0 +1,4 @@
+[2026-06-14T06:14:10Z] start id=40 platform=generic url=https://jobs.netflix.com/search?q=marketing+growth&location=India
+[2026-06-14T06:14:12Z] listing scrape failed: Scrape ID: 019ec4c4-2da4-777c-aa3c-eb0531e6cf11
+'location' is not recognized as an internal or external command,
+operable program or batch file.

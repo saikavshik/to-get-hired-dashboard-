@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Talent Acquisition Partner at IBM India Private Limited",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms he is a Talent Acquisition Partner at IBM India Private Limited.",
+    "He is based in Bengaluru, matching the target geography.",
+    "IBM's official India careers site maintains entry-level pathways for students and recent graduates across technology and consulting."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_IBM_INDIA_BENGALURU_TA_PARTNER_CONFIRMED",
+    "note": "Direct IBM India recruiting contact in the target geography."
+  },
+  "roleVerification": {
+    "title": "IBM India entry-level technology, consulting, and AI pipeline",
+    "result": "CURRENT_ENTRY_LEVEL_PIPELINE_NO_SPECIFIC_INDIA_REQ_CONFIRMED",
+    "url": "https://www.ibm.com/in-en/careers/career-opportunities",
+    "note": "IBM's official India page confirms entry-level and internship pathways. No specific current India requisition is cited.",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "liveRole": "IBM India entry-level technology, consulting, and AI pipeline — correct Bengaluru route requested",
+  "connectionNote": "Hi Sharat — your IBM India talent partnership in Bengaluru stood out. I’m a 2026 AI/ML grad and founder exploring IBM’s entry-level paths. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Sharat — your Bengaluru TA partnership at IBM stood out. I’m a 2026 AI/ML grad and founder; I built a ₹2.75Cr pipeline from a ₹40K test and cut CPL 54%. IBM’s official entry-level page highlights technology, consulting and AI pathways, but I found no current India req to cite. Which Bengaluru entry-level route would best fit my profile?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Sharat: I can share a one-page proof sheet combining Python/AI work with the ₹40K-to-₹2.75Cr growth case. If no Bengaluru entry-level role is open now, which IBM India talent stream or job alert should I follow?",
+  "followUpDmEdited": true,
+  "priorityScore": 91,
+  "priorityReason": "current IBM India TA partner in Bengaluru; verified entry-level pipeline; strong AI and operator evidence"
+}

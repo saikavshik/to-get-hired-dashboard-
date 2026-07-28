@@ -1,0 +1,34 @@
+{
+  "version": "2026-06-14",
+  "profile": "ai-gtm-product-growth-operator-v4",
+  "recency_days": 7,
+  "portals": [
+    {"tier": "P1", "name": "LinkedIn Jobs", "base_url": "https://www.linkedin.com/jobs", "scrape_tool": "apify", "actor": "vaclavrut~linkedin-jobs-scraper"},
+    {"tier": "P1", "name": "Naukri.com", "base_url": "https://www.naukri.com", "scrape_tool": "firecrawl", "search_template": "site:naukri.com {query}"},
+    {"tier": "P1", "name": "Indeed India", "base_url": "https://in.indeed.com", "scrape_tool": "firecrawl", "search_template": "site:in.indeed.com {query}"},
+    {"tier": "P1", "name": "Glassdoor India", "base_url": "https://www.glassdoor.co.in", "scrape_tool": "firecrawl", "search_template": "site:glassdoor.co.in {query}"},
+    {"tier": "P2", "name": "foundit", "base_url": "https://www.foundit.in", "scrape_tool": "firecrawl", "search_template": "site:foundit.in {query}"},
+    {"tier": "P2", "name": "Instahyre", "base_url": "https://www.instahyre.com", "scrape_tool": "firecrawl", "search_template": "site:instahyre.com {query}"},
+    {"tier": "P2", "name": "IIM Jobs", "base_url": "https://www.iimjobs.com", "scrape_tool": "firecrawl", "search_template": "site:iimjobs.com {query}"},
+    {"tier": "P2", "name": "Apna", "base_url": "https://apna.co", "scrape_tool": "firecrawl", "search_template": "site:apna.co {query}"},
+    {"tier": "P3", "name": "Internshala", "base_url": "https://internshala.com", "scrape_tool": "firecrawl", "search_template": "site:internshala.com {query}"},
+    {"tier": "P3", "name": "Cutshort", "base_url": "https://cutshort.io", "scrape_tool": "firecrawl", "search_template": "site:cutshort.io {query}"},
+    {"tier": "P3", "name": "Wellfound", "base_url": "https://wellfound.com", "scrape_tool": "firecrawl", "search_template": "site:wellfound.com {query}"},
+    {"tier": "P3", "name": "Hirect", "base_url": "https://hirect.in", "scrape_tool": "firecrawl", "search_template": "site:hirect.in {query}"},
+    {"tier": "P3", "name": "Shine.com", "base_url": "https://www.shine.com", "scrape_tool": "firecrawl", "search_template": "site:shine.com {query}"},
+    {"tier": "P3", "name": "TimesJobs", "base_url": "https://www.timesjobs.com", "scrape_tool": "firecrawl", "search_template": "site:timesjobs.com {query}"}
+  ],
+  "search_queries": [
+    "AI implementation strategist Bangalore 0-2 years",
+    "GenAI implementation specialist India fresher 2026",
+    "AI enablement strategist entry level India",
+    "marketing AI strategist remote India",
+    "AI automation strategist MarTech Bangalore",
+    "AI GTM strategist associate India"
+  ],
+  "title_patterns": [
+    "ai implementation", "implementation strategist", "genai implementation",
+    "ai enablement", "marketing ai", "ai automation strategist", "ai gtm",
+    "ai integration specialist", "ai workflow strategist"
+  ]
+}

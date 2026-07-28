@@ -1,0 +1,420 @@
+{
+  "url": "https://jobs.lever.co/drivetrain/e1d2e2b2-d9a5-40f6-b3c7-fbc75a715608/apply",
+  "title": "Drivetrain - Associate - Product Marketing",
+  "resultTextStart": "Associate - Product Marketing\nIndiaMarketing /Full Time /Remote\nSUBMIT YOUR APPLICATION\nResume/CV\nLATEST VSAIKAVSHIK_ATS_POLISHED_CV.PDF\nSuccess!\nFull name\n✱\nEmail\n✱\nPhone\nCurrent location\nCurrent company\nLINKS\nLinkedIn URL\nSUBMIT APPLICATION\n\nDrivetrain Home Page\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.\n\nJobs powered by",
+  "resultTextEnd": "Associate - Product Marketing\nIndiaMarketing /Full Time /Remote\nSUBMIT YOUR APPLICATION\nResume/CV\nLATEST VSAIKAVSHIK_ATS_POLISHED_CV.PDF\nSuccess!\nFull name\n✱\nEmail\n✱\nPhone\nCurrent location\nCurrent company\nLINKS\nLinkedIn URL\nSUBMIT APPLICATION\n\nDrivetrain Home Page\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.\n\nJobs powered by",
+  "preSubmitPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Product_Marketing\\pre_submit_2002_Drivetrain_Product_Marketing_ready.png",
+  "resultPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Product_Marketing\\submitted_or_blocked_2002_Drivetrain_Product_Marketing.png",
+  "responseLog": [
+    {
+      "url": "https://jobs.lever.co/drivetrain/e1d2e2b2-d9a5-40f6-b3c7-fbc75a715608/apply",
+      "status": 200
+    },
+    {
+      "url": "https://js.hcaptcha.com/1/secure-api.js?host=jobs.lever.co&onload=onLoad",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/img/lever-logo-refresh.svg",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/js/application.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/js/parseResume.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/js/debounce.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/js/bug-snag.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/js/retrieveLocations.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/js/jquery-3.6.1.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "status": 302
+    },
+    {
+      "url": "https://cdn.lever.co/fonts/Lato2/Lato-Regular.ttf",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha-enclave.html",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha-enclave.html",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.lever.co/fonts/Lato2/Lato-Bold.ttf",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/cdn-cgi/challenge-platform/h/b/scripts/jsd/3104729c556c/main.js?",
+      "status": 200
+    },
+    {
+      "url": "https://js.hcaptcha.com/1/api.js?host=jobs.lever.co&se=ced1647459f073cc025a1281baafa600680d7f3e&onload=_onLoad",
+      "status": 200
+    },
+    {
+      "url": "https://js.hcaptcha.com/1/api.js?host=jobs.lever.co&se=ced1647459f073cc025a1281baafa600680d7f3e&onload=_onLoad",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/cdn-cgi/challenge-platform/h/b/jsd/oneshot/3104729c556c/0.6985783553959803:1784214031:SHWTt-5L08_CoOPy0rWIKsRxoHrTdt6x3rF-uyNyLmk/a1c1fd217b92ff9e",
+      "status": 200
+    },
+    {
+      "url": "https://6d5be8e648a5.w.hcaptcha.com/logo.png",
+      "status": 200
+    },
+    {
+      "url": "https://d49bd8bba83f.w.hcaptcha.com/logo.png",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha.html",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha.html",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha.html",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha.html",
+      "status": 200
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-B06XH24YDB&gtm=45je67e0v898879648za200zd898879648&_p=1784215205771&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&are=1&cid=769095167.1784215206&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=19&sr=1365x900&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118395334~118897920~118897930&sid=1784215206&sct=1&seg=0&dl=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&dt=Drivetrain%20-%20Associate%20-%20Product%20Marketing&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1049",
+      "status": 204
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&auid=1756046958.1784215206&dt=Drivetrain%20-%20Associate%20-%20Product%20Marketing&en=page_view&dl=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&scrsrc=www.googletagmanager.com&rnd=29485812.1784215206&navt=n&npa=0&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&apve=1&apvf=f&apvc=1&tids=AW-11221849564&tid=AW-11221849564&tft=1784215206242&tfd=1093&fmt=8",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11221849564/?random=1784215206203&cv=11&fst=1784215206203&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "status": 200
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11221849564/?random=1784215206203&cv=11&fst=1784215206203&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-user-list/11221849564/?random=1784215206203&cv=11&fst=1784214000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS7AEAEQoqgeA6KEnH9hEKnHcKYbxXJrQ2U-LtGVxka61JdHgAwipEb-smOPOMgljk1H3qnAEZaHcoxB81LVW3CbmvtCM8CPXua3pWk4T1il2Gdus137BQ-BpgL4dQ1naBHd5pXrKEKQ-f6Xmjj8RDNj8dNKLzfzNQspzcgs7G0P3NOiHJ5bNEPiVSjBlmObITuzvdIbMdaBdiCIhYR0kN0dolaoDaUbl_bPunoK2WKNppJ0lxHN8H6d2eyGOTzcb_rHnyxSbHlrGfNXGUvxgYz_-Rp_SmTl35NpynHG2D-gmpRTvJDxv1Kk7lwgaTGg&random=3155687936&rmt_tld=0&ipr=y",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.co.in/pagead/1p-user-list/11221849564/?random=1784215206203&cv=11&fst=1784214000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS7AEAEQoqgeA6KEnH9hEKnHcKYbxXJrQ2U-LtGVxka61JdHgAwipEb-smOPOMgljk1H3qnAEZaHcoxB81LVW3CbmvtCM8CPXua3pWk4T1il2Gdus137BQ-BpgL4dQ1naBHd5pXrKEKQ-f6Xmjj8RDNj8dNKLzfzNQspzcgs7G0P3NOiHJ5bNEPiVSjBlmObITuzvdIbMdaBdiCIhYR0kN0dolaoDaUbl_bPunoK2WKNppJ0lxHN8H6d2eyGOTzcb_rHnyxSbHlrGfNXGUvxgYz_-Rp_SmTl35NpynHG2D-gmpRTvJDxv1Kk7lwgaTGg&random=3155687936&rmt_tld=1&ipr=y",
+      "status": 200
+    },
+    {
+      "url": "https://lever-client-logos.s3.us-west-2.amazonaws.com/f495f3c4-a779-4518-bd25-a72468ad2616-1672027437244.png",
+      "status": 200
+    },
+    {
+      "url": "https://50ec5b7e1c6a.w.hcaptcha.com/logo.png",
+      "status": 200
+    },
+    {
+      "url": "https://api.hcaptcha.com/checksiteconfig?v=ced1647459f073cc025a1281baafa600680d7f3e&host=jobs.lever.co&sitekey=e33f87f8-88ec-4e1a-9a13-df9bbb1d8120&sc=1&swa=1&spst=1&se=ced1647459f073cc025a1281baafa600680d7f3e",
+      "status": 200
+    },
+    {
+      "url": "https://api.hcaptcha.com/checksiteconfig?v=ced1647459f073cc025a1281baafa600680d7f3e&host=jobs.lever.co&sitekey=e33f87f8-88ec-4e1a-9a13-df9bbb1d8120&sc=1&swa=1&spst=1&se=ced1647459f073cc025a1281baafa600680d7f3e",
+      "status": 200
+    },
+    {
+      "url": "https://3576716740cf.w.hcaptcha.com/logo.png",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/c/caa199b59dbf49c38082c70f70fbc74756c2f6e7874e1f1c7560e48602814937/hsw.js",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/c/caa199b59dbf49c38082c70f70fbc74756c2f6e7874e1f1c7560e48602814937/hsw.js",
+      "status": 200
+    },
+    {
+      "url": "blob:https://newassets.hcaptcha.com/de8a6d23-678d-4b26-881d-27c5ae219d96",
+      "status": 200
+    },
+    {
+      "url": "blob:https://newassets.hcaptcha.com/8cfeb0fa-221f-4e01-9dcb-c6bbc6fa24ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/11221849564/?random=1784215213390&cv=11&fst=1784215213390&fmt=8&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dform_start&gap.fsrc=1&ept=68&gcp=5",
+      "status": 200
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11221849564/?random=1784215213390&cv=11&fst=1784215213390&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dform_start&gap.fsrc=1&ept=9&rfmt=3&fmt=4",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.co.in/pagead/1p-user-list/11221849564/?random=1784215213390&cv=11&fst=1784214000000&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dform_start&gap.fsrc=1&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS-gEAEQoqgeAt0XX4ZDsmS4JR75ypOSp9UEahZt7dITNab2ItFXdMB0ieai3n34eAI0TDw8Pg9hHy55KnAbi6s-M0I6c-GaN1patYmbAA3sPTuriqSFC7ZU2UKuzvx7xeWs7uidHP5HPw6_qF1myR3taLIm49mLbiAR5SadwWMCkqTKB1eedwMvn4DfybJRhmiCbQ3Nh-NTfJ0A-hkE8bAbPwhue9TgqRCxFMSWnCv2f1vnhf8eAs5le8vmMZNPLOUGxNLd8pyQTUNMDMRCp-2c-sorJvfAq1d3lCTqwZlhF_Q1ekhJ8iphoIutzvT3xuYfr40ZUj7sg42597&random=1989673196&rmt_tld=1&ipr=y",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-user-list/11221849564/?random=1784215213390&cv=11&fst=1784214000000&bg=ffffff&guid=ON&async=1&en=form_start&gtm=45je67e0v898879648za200zd898879648xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118395334~118897920~118897930&u_w=1365&u_h=900&url=https%3A%2F%2Fjobs.lever.co%2Fdrivetrain%2Fe1d2e2b2-d9a5-40f6-b3c7-fbc75a715608%2Fapply&rcb=19&frm=0&tiba=Drivetrain%20-%20Associate%20-%20Product%20Marketing&ae=a&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1756046958.1784215206&uaa=x86&uab=64&uafvl=Not%253BA%253DBrand%3B8.0.0.0%7CChromium%3B150.0.7871.124%7CGoogle%2520Chrome%3B150.0.7871.124&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&data=event%3Dform_start&gap.fsrc=1&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS-gEAEQoqgeAt0XX4ZDsmS4JR75ypOSp9UEahZt7dITNab2ItFXdMB0ieai3n34eAI0TDw8Pg9hHy55KnAbi6s-M0I6c-GaN1patYmbAA3sPTuriqSFC7ZU2UKuzvx7xeWs7uidHP5HPw6_qF1myR3taLIm49mLbiAR5SadwWMCkqTKB1eedwMvn4DfybJRhmiCbQ3Nh-NTfJ0A-hkE8bAbPwhue9TgqRCxFMSWnCv2f1vnhf8eAs5le8vmMZNPLOUGxNLd8pyQTUNMDMRCp-2c-sorJvfAq1d3lCTqwZlhF_Q1ekhJ8iphoIutzvT3xuYfr40ZUj7sg42597&random=1989673196&rmt_tld=0&ipr=y",
+      "status": 200
+    },
+    {
+      "url": "blob:https://newassets.hcaptcha.com/be0b691f-1faa-4fcd-bbcd-f89af5b937ba",
+      "status": 200
+    },
+    {
+      "url": "https://api.hcaptcha.com/getcaptcha/e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+      "status": 200
+    },
+    {
+      "url": "https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/challenge/image_drag_drop/challenge.js",
+      "status": 200
+    },
+    {
+      "url": "https://imgs3.hcaptcha.com/tip/2c4df7447b91039f030f23d1e094421349617f31fa888c3af36107b086d81e47/03686a1a5b4c31e34eabf4aad9afeb507a94352755eea37d37ed465b4cfdebc6.jpeg",
+      "status": 200
+    },
+    {
+      "url": "https://imgs3.hcaptcha.com/tip/82feff56381e647e4c75a6f5295f36a55f9b1bdb023f257ed8f071f147940fbc/72b328b8c60f14fc788f21bbe5f5c359a2e772f19e65edd6ab33037df9469ccc.png",
+      "status": 200
+    },
+    {
+      "url": "https://jobs.lever.co/parseResume",
+      "status": 200
+    }
+  ],
+  "validationBeforeSubmit": [
+    {
+      "index": 0,
+      "tag": "INPUT",
+      "type": "file",
+      "id": "resume-upload-input",
+      "name": "resume",
+      "required": false,
+      "value": "C:\\fakepath\\Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 1,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "name",
+      "required": true,
+      "value": "V Sai Kavshik",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 2,
+      "tag": "INPUT",
+      "type": "email",
+      "id": "",
+      "name": "email",
+      "required": true,
+      "value": "vsaikavshik2004@gmail.com",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 3,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "phone",
+      "required": false,
+      "value": "+91 78928 48358",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 4,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "location-input",
+      "name": "location",
+      "required": false,
+      "value": "",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 6,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "org",
+      "required": false,
+      "value": "QD & Co / Marga Consultancy",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 7,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "urls[LinkedIn]",
+      "required": false,
+      "value": "https://www.linkedin.com/in/v-s-kavshik",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 19,
+      "tag": "BUTTON",
+      "type": "button",
+      "id": "btn-submit",
+      "name": null,
+      "required": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    }
+  ],
+  "validationAfterSubmit": [
+    {
+      "index": 0,
+      "tag": "INPUT",
+      "type": "file",
+      "id": "resume-upload-input",
+      "name": "resume",
+      "required": false,
+      "value": "C:\\fakepath\\Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 1,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "name",
+      "required": true,
+      "value": "V Sai Kavshik",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 2,
+      "tag": "INPUT",
+      "type": "email",
+      "id": "",
+      "name": "email",
+      "required": true,
+      "value": "vsaikavshik2004@gmail.com",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 3,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "phone",
+      "required": false,
+      "value": "+91 78928 48358",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 4,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "location-input",
+      "name": "location",
+      "required": false,
+      "value": "Bangalore, IND",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 6,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "org",
+      "required": false,
+      "value": "QD & Co / Marga Consultancy",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 7,
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "name": "urls[LinkedIn]",
+      "required": false,
+      "value": "https://www.linkedin.com/in/v-s-kavshik",
+      "checked": false,
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    },
+    {
+      "index": 19,
+      "tag": "BUTTON",
+      "type": "button",
+      "id": "btn-submit",
+      "name": null,
+      "required": false,
+      "value": "",
+      "valid": true,
+      "validationMessage": "",
+      "visible": true
+    }
+  ],
+  "submitEnabled": true,
+  "submitClickError": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#btn-submit')\u001b[22m\n\u001b[2m    - locator resolved to <button href=\"#\" type=\"button\" id=\"btn-submit\" data-qa=\"btn-submit\" class=\"postings-btn template-btn-submit hex-color\">Submit application</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <iframe scrolling=\"no\" frameborder=\"0\" sandbox=\"allow-scripts allow-same-origin\" title=\"Widget containing checkbox for hCaptcha security challenge\" src=\"https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha-enclave.html#frame=enclave&_channel=13h8kteqyszi&_origin=https%3A%2F%2Fjobs.lever.co&host=jobs.lever.co&se=ced1647459f073cc025a1281baafa600680d7f3e\"></iframe> from <div id=\"h-captcha\" class=\"h-captcha\" data-sitekey=\"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <iframe scrolling=\"no\" frameborder=\"0\" sandbox=\"allow-scripts allow-same-origin\" title=\"Widget containing checkbox for hCaptcha security challenge\" src=\"https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha-enclave.html#frame=enclave&_channel=13h8kteqyszi&_origin=https%3A%2F%2Fjobs.lever.co&host=jobs.lever.co&se=ced1647459f073cc025a1281baafa600680d7f3e\"></iframe> from <div id=\"h-captcha\" class=\"h-captcha\" data-sitekey=\"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    18 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <iframe scrolling=\"no\" frameborder=\"0\" sandbox=\"allow-scripts allow-same-origin\" title=\"Widget containing checkbox for hCaptcha security challenge\" src=\"https://newassets.hcaptcha.com/captcha/v1/ced1647459f073cc025a1281baafa600680d7f3e/static/hcaptcha-enclave.html#frame=enclave&_channel=13h8kteqyszi&_origin=https%3A%2F%2Fjobs.lever.co&host=jobs.lever.co&se=ced1647459f073cc025a1281baafa600680d7f3e\"></iframe> from <div id=\"h-captcha\" class=\"h-captcha\" data-sitekey=\"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+  "submitted": false,
+  "blocked": true
+}

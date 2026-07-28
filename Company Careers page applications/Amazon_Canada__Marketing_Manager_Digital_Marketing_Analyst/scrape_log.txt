@@ -1,0 +1,4 @@
+[2026-06-14T06:06:18Z] start id=17 platform=amazon url=https://amazon.jobs/en/search?base_query=marketing&loc_query=Toronto
+[2026-06-14T06:06:22Z] listing scrape failed: Scrape ID: 019ec4bc-f9bd-757c-82f1-65ed88d2a23c
+'loc_query' is not recognized as an internal or external command,
+operable program or batch file.

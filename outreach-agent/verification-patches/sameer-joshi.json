@@ -1,0 +1,37 @@
+{
+  "profileHeadline": "India Talent Acquisition Lead at Accenture Strategy & Consulting, Corporate Functions",
+  "profileLocation": "Mumbai, Maharashtra, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms he leads India talent acquisition for Accenture Strategy & Consulting and Corporate Functions.",
+    "His About section says he is building a winning team with the right culture.",
+    "LinkedIn shows no recent posts, so the draft does not invent a current activity hook.",
+    "His remit makes him a strong routing contact even if the specific Operations AI role sits outside his direct team.",
+    "The candidate's AI/ML degree, commercial analytics evidence, and Bengaluru preference align with a live Accenture fresher role."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:59:49.950Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_INDIA_TA_LEAD_CONFIRMED",
+    "note": "Current Accenture India TA leader with Strategy & Consulting and Corporate Functions scope."
+  },
+  "roleVerification": {
+    "title": "AI/ML Computational Science Associate",
+    "result": "LIVE_CONFIRMED_FRESHER_0_TO_1_YEAR",
+    "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01655438_en",
+    "requisitionId": "AIOC-S01655438",
+    "note": "Accenture's current official listing is live in Bengaluru, requires BE/BTech/MCA, and explicitly encourages fresh graduates with 0-1 year of experience.",
+    "verifiedAt": "2026-07-26T12:59:49.950Z"
+  },
+  "liveRole": "Accenture AI/ML Computational Science Associate — AIOC-S01655438 — Bengaluru",
+  "connectionNote": "Hi Sameer — your focus on “building a winning team with the right culture” stood out. I’m a 2026 AI/ML grad exploring Accenture’s live Bengaluru AI Associate role. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Sameer — your line about “building a winning team with the right culture” stood out. I’m a 2026 AI/ML grad and founder; I turned ₹40K into a ₹2.75Cr pipeline while cutting CPL 54%. Accenture’s live Bengaluru AI/ML Computational Science Associate role welcomes fresh grads. If it sits outside your Strategy & Consulting remit, could you route me to its recruiter?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Sameer: I can share a one-page proof sheet plus Python/AI project evidence mapped to AIOC-S01655438. Your “right culture” point is why I’m leading with evidence and fit. If Operations AI sits outside your remit, who owns this Bengaluru fresher role?",
+  "followUpDmEdited": true,
+  "priorityScore": 98,
+  "priorityReason": "live official Bengaluru fresher AI role; current Accenture India TA lead; direct culture hook and strong 2026 AI/ML fit"
+}

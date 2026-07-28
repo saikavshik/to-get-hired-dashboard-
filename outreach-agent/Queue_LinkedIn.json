@@ -1,0 +1,2173 @@
+[
+  {
+    "id": "linkedin:sumitpremi",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.940Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Sumit Premi",
+    "title": "Head, Talent Acquisition",
+    "company": "Razorpay",
+    "tier": "Tier 3 — Indian tech/consumer (Razorpay, Zomato)",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/sumitpremi",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 99,
+    "priorityReason": "current Razorpay TA head; live official Bengaluru fresher role; current proof-of-work and Campus Batch 2026 hooks",
+    "connectionNote": "Hi Sumit — your Campus Batch 2026 + “Proof of work > CV” post stood out. 2026 AI/ML grad seeking a referral for Analyst roles at Razorpay. Worth connecting?",
+    "initialDm": "Thanks for connecting, Sumit. I’m graduating 2026 (B.Tech AI/ML) and hoping for a referral into Junior Risk Analyst or Business Analyst at Razorpay. Proof of work: Rs.40K test → 150+ leads, Rs.2.75Cr pipeline, 54% CPL cut. Could you refer me or point me to the right campus recruiter?",
+    "followUpDm": "Hi Sumit — one follow-up. Happy to share a one-page on the Rs.40K → Rs.2.75Cr experiment if it helps a Razorpay Analyst referral. Worth sending over?",
+    "profileHeadline": "Head-Talent Acquisition at Razorpay",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms he leads Talent Acquisition at Razorpay in Bengaluru.",
+      "His current LinkedIn activity highlights Razorpay's AI Builders route with the principle 'Proof of work > CV'.",
+      "His latest campus post welcomes Razorpay's Campus Batch 2026 and describes learning as a two-way street.",
+      "Razorpay's official job board has a new Bengaluru Junior Analyst, Risk Management opening that explicitly welcomes freshers."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:46:04.331Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_RAZORPAY_TA_HEAD_CONFIRMED",
+      "note": "Direct Bengaluru recruiting leader for a live fresher-level role."
+    },
+    "roleVerification": {
+      "title": "Junior Analyst, Risk Management",
+      "result": "LIVE_CONFIRMED_FRESHERS",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4714873005",
+      "note": "Razorpay's current official Greenhouse board lists the Bengaluru role as new; the listing requires a bachelor's degree and explicitly welcomes freshers.",
+      "verifiedAt": "2026-07-26T12:46:04.331Z"
+    },
+    "liveRole": "Razorpay Junior Analyst, Risk Management — Bengaluru — freshers welcomed",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:50:22.887Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.926Z"
+  },
+  {
+    "id": "linkedin:sameer-joshi-951754b4",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.930Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Sameer Joshi",
+    "title": "India Talent Acquisition Lead, Accenture",
+    "company": "Accenture",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/sameer-joshi-951754b4",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 98,
+    "priorityReason": "live official Bengaluru fresher AI role; current Accenture India TA lead; direct culture hook and strong 2026 AI/ML fit",
+    "connectionNote": "Hi Sameer — your India TA leadership for Strategy & Consulting stood out. 2026 AI/ML grad seeking referral for AI Associate or Business Analyst at Accenture. Open to connect?",
+    "initialDm": "Thanks, Sameer. I’m a 2026 B.Tech AI/ML grad targeting Accenture’s Bengaluru AI/ML Computational Science Associate role. I’ve run Rs.6L+ monthly ad budgets and cut CPL 54% on a Rs.40K test. Could you refer me or route me to the right hiring team?",
+    "followUpDm": "Hi Sameer — quick follow-up on Accenture AI Associate / Business Analyst. I can share a one-page funnel breakdown behind the 54% CPL cut. Useful for a referral?",
+    "profileHeadline": "India Talent Acquisition Lead at Accenture Strategy & Consulting, Corporate Functions",
+    "profileLocation": "Mumbai, Maharashtra, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms he leads India talent acquisition for Accenture Strategy & Consulting and Corporate Functions.",
+      "His About section says he is building a winning team with the right culture.",
+      "LinkedIn shows no recent posts, so the draft does not invent a current activity hook.",
+      "His remit makes him a strong routing contact even if the specific Operations AI role sits outside his direct team.",
+      "The candidate's AI/ML degree, commercial analytics evidence, and Bengaluru preference align with a live Accenture fresher role."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:59:49.950Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_INDIA_TA_LEAD_CONFIRMED",
+      "note": "Current Accenture India TA leader with Strategy & Consulting and Corporate Functions scope."
+    },
+    "roleVerification": {
+      "title": "AI/ML Computational Science Associate",
+      "result": "LIVE_CONFIRMED_FRESHER_0_TO_1_YEAR",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01655438_en",
+      "requisitionId": "AIOC-S01655438",
+      "note": "Accenture's current official listing is live in Bengaluru, requires BE/BTech/MCA, and explicitly encourages fresh graduates with 0-1 year of experience.",
+      "verifiedAt": "2026-07-26T12:59:49.950Z"
+    },
+    "liveRole": "Accenture AI/ML Computational Science Associate — AIOC-S01655438 — Bengaluru",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:01:06.551Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:shivapriya-s-pillai-8b1063140",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.935Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Shivapriya S Pillai",
+    "title": "Recruiter, Amazon Bengaluru (non-tech focus)",
+    "company": "Amazon",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed junior \"Marketing Manager Growth/Performance\" listing; closest live posting is Senior Marketing Manager, Performance Marketing (6-8 yrs, above level) — confirms the right team to target. Monitor Marketing/PR category page for junior req IDs.",
+    "profileUrl": "https://www.linkedin.com/in/shivapriya-s-pillai-8b1063140",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 98,
+    "priorityReason": "current Amazon Bengaluru Data and AI recruiter; active Account Integrity analytics hiring; live bachelor's-level GO-AI role",
+    "connectionNote": "Hi Shivapriya — your Account Integrity hiring across data, product & risk ops stood out. 2026 AI/ML grad seeking referral for ML Data Operations at Amazon Bengaluru. Worth connecting?",
+    "initialDm": "Thanks, Shivapriya. I’m graduating 2026 (AI/ML) and hoping for a referral into Amazon’s GO-AI ML Data Operations Associate role in Bengaluru. I’ve built LLM workflows and managed data-heavy growth ops at scale (500+ B2B clients). Referral or right recruiter?",
+    "followUpDm": "Hi Shivapriya — follow-up on Amazon ML Data Ops referral. Happy to share how I structured CRM + reporting for 10K+ order ops. Worth a look for the associate role?",
+    "profileHeadline": "Talent Acquisition at Amazon | Reduced Time-to-Fill by 20–27% | Data, AI & Product Hiring",
+    "profileLocation": "Bengaluru, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she works in Talent Acquisition at Amazon.",
+      "Her visible headline highlights Data, AI, and Product hiring and a 20–27% time-to-fill reduction.",
+      "Her current activity includes Bengaluru Account Integrity hiring at the intersection of data science, product, and risk operations.",
+      "Her About section reports 100% positive candidate-experience metrics and data-backed talent intelligence.",
+      "She is based in Bengaluru, matching the live role geography."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T13:02:27.313Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_AMAZON_BENGALURU_DATA_AI_RECRUITER_CONFIRMED",
+      "note": "Strong recruiter-role match for a live ML data operations opening."
+    },
+    "roleVerification": {
+      "title": "Associate, ML Data Operations, GO-AI Operations",
+      "result": "LIVE_CONFIRMED_BACHELORS_NO_YEARS_REQUIREMENT",
+      "url": "https://www.amazon.jobs/de/jobs/10467161/associate-ml-data-operations-go-ai-operations",
+      "jobId": "10467161",
+      "note": "Amazon's current official listing remains live for Bangalore-Virtual. Basic qualifications include a bachelor's degree, analytical skills, attention to detail, and communication; no minimum years requirement is stated.",
+      "verifiedAt": "2026-07-26T13:02:27.313Z"
+    },
+    "liveRole": "Amazon Associate, ML Data Operations, GO-AI Operations — Job ID 10467161 — Bangalore Virtual",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:04:34.863Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:adhavanxavier",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.926Z",
+    "lastSeenAt": "2026-07-28T11:38:42.789Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Adhavan Xavier",
+    "title": "Assistant Director, Talent Acquisition, Technology CoE, EY GDS India",
+    "company": "EY",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "EY GDS Consulting – AI and DATA (most confirmed listings are Senior-level, 3+ yrs). Check EY's Student & Entry-Level Programs page (ey.com/en_in/careers/student-entry-level-programs) and filter careers.ey.com to \"Staff/Analyst\" level.",
+    "profileUrl": "https://www.linkedin.com/in/adhavanxavier",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 97,
+    "priorityReason": "live official 0-3 year AI role; current EY GDS technology TA leader; Bengaluru and 2026 alignment",
+    "connectionNote": "Hi Adhavan — your “purple squirrel” lens on EY GDS tech hiring stood out. 2026 AI/ML grad seeking referral for Analyst or AI Consultant roles. Open to connect?",
+    "initialDm": "Thanks, Adhavan. I’m a 2026 AI/ML grad targeting EY GDS entry-level AI/Data routes (e.g. Frontier AI Layered Defense). Proof: Rs.40K → Rs.2.75Cr pipeline with 54% CPL reduction on paid acquisition. Could you refer me or point me to the right req owner?",
+    "followUpDm": "Hi Adhavan — follow-up on EY GDS Analyst / AI Consultant referral. I can share a one-page on my 12-step experiment loop behind the CPL cut. Useful?",
+    "profileHeadline": "Talent Acquisition Leader - Technology & Strategy | EY GDS | Building teams that shape the future with confidence",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "Current profile confirms EY GDS technology and strategy talent leadership in Bengaluru.",
+      "About section states he leads Talent Attraction - Technology across skills and competencies.",
+      "About section describes him as a Purple Squirrel finder focused on hard-to-source talent.",
+      "Recent activity shows ongoing EY GDS hiring across technology, transformation, AI security and data-protection teams."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible recent activity",
+      "verifiedAt": "2026-07-26T13:05:49.020Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_EMPLOYER_AND_SCOPE_CONFIRMED",
+      "note": "Strong match for a live Bengaluru junior AI-security technology role at EY GDS."
+    },
+    "roleVerification": {
+      "title": "GDS Cyber - Frontier AI Layered Defense - Staff Consultant",
+      "result": "LIVE_CONFIRMED_0_TO_3_YEARS",
+      "url": "https://careers.ey.com/ey/job/Bengaluru-GDS-Cyber-Frontier-AI-Layered-Defense-Staff-Consultant-KA-560048/1413586833/",
+      "requisitionId": "1723604",
+      "note": "Official EY listing is live in Bengaluru, describes a Staff / Junior AI Security Engineer, and accepts 0-3 years of experience.",
+      "verifiedAt": "2026-07-26T13:05:49.020Z"
+    },
+    "liveRole": "EY GDS Junior AI Security Engineer - Requisition 1723604 - Bengaluru",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:08:21.415Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:jagan-subburam-00848576",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.923Z",
+    "lastSeenAt": "2026-07-28T11:38:42.789Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Jagan Subburam",
+    "title": "TA, Technology & Campus Recruitment",
+    "company": "Deloitte",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Senior Consultant, Digital Marketing (Marketing & Commerce) — Bengaluru/Delhi — listing. Skews senior; monitor the portal for Analyst/Consultant-level openings in the same practice.",
+    "profileUrl": "https://www.linkedin.com/in/jagan-subburam-00848576",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 96,
+    "priorityReason": "current Deloitte India VP Talent Acquisition; technology and campus hiring scope; live Bengaluru 0-3 year analyst role",
+    "connectionNote": "Hi Jagan — your campus + niche delivery hiring at Deloitte stood out. 2026 AI/ML grad seeking referral for Change Management Analyst (Bengaluru). Worth connecting?",
+    "initialDm": "Thanks, Jagan. I’m graduating 2026 and hoping for a referral into Deloitte’s Bengaluru Change Management Analyst role (Org Transformation). I combine analytics with GTM execution — Rs.2.75Cr pipeline from a Rs.40K test. Referral or right TA contact?",
+    "followUpDm": "Hi Jagan — follow-up on Deloitte Analyst referral. Happy to share a short case on pipeline build + 54% CPL reduction. Worth sending for the Bengaluru req?",
+    "profileHeadline": "Vice President - Talent Acquisition at Deloitte",
+    "profileLocation": "Hyderabad, Telangana, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms he is Vice President - Talent Acquisition at Deloitte.",
+      "His About section describes him as a delivery-focused talent acquisition leader across technology, campus, lateral, volume and niche hiring.",
+      "His About section emphasizes recruitment strategy, innovative implementation and alignment with senior leadership.",
+      "Visible activity includes Deloitte technology hiring and early-career National Level Assessment content."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible activity",
+      "verifiedAt": "2026-07-26T13:10:18.853Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_DELOITTE_INDIA_VP_TA_CONFIRMED",
+      "note": "Senior India recruiting leader with technology and campus experience; ownership of the specific role is not assumed."
+    },
+    "roleVerification": {
+      "title": "T&T | Analyst | Change Management | Bengaluru | Organizational Transformation",
+      "result": "LIVE_CONFIRMED_ZERO_TO_THREE_YEARS",
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T%26T-Analyst-Change-Management-Bengaluru-Organizational-Transformation/56642444/",
+      "requisitionId": "104994",
+      "note": "Official Deloitte South Asia Careers lists the Bengaluru Analyst role, dated July 7, 2026, with 0-3 years of experience and an active Apply now link.",
+      "verifiedAt": "2026-07-26T13:10:18.853Z"
+    },
+    "liveRole": "Deloitte T&T Analyst, Change Management - Bengaluru - requisition 104994 - 0-3 years",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:10:45.629Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:shreya-mishra-2b3baa2ba",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.941Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Shreya Mishra",
+    "title": "Talent Acquisition Specialist",
+    "company": "Zomato",
+    "tier": "Tier 3 — Indian tech/consumer (Razorpay, Zomato)",
+    "openRole": "Manager – Digital Marketing, Gurugram (not Bangalore — flag if location matters) — listing.",
+    "profileUrl": "https://www.linkedin.com/in/shreya-mishra-2b3baa2ba",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 96,
+    "priorityReason": "current Zomato India recruiter; official referral-led hiring route; strong data-driven recruiting and candidate analytics alignment",
+    "connectionNote": "Hi Shreya — your data-driven TA work building food-tech teams stood out. 2026 AI/ML grad seeking referral for Business Analyst or Growth roles at Zomato. Open to connect?",
+    "initialDm": "Thanks, Shreya. I’m a 2026 AI/ML grad and founder hoping for a Zomato referral into Business Analyst or Performance Marketing roles. Proof: Rs.40K test → 150+ leads, 54% CPL cut, Rs.2.75Cr pipeline in 14 days. Referral or Eternal route?",
+    "followUpDm": "Hi Shreya — follow-up on Zomato referral. I can share the one-page growth experiment behind the CPL cut. Useful for analytics or growth reqs?",
+    "profileHeadline": "Talent Acquisition Specialist at Zomato",
+    "profileLocation": "Gurugram, Haryana, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms she is a Talent Acquisition Specialist at Zomato in Gurugram.",
+      "Her About section describes a data-driven recruitment approach focused on identifying and nurturing talent for fast-paced food-tech teams.",
+      "She emphasizes optimizing recruitment processes and building high-performing teams that contribute to Zomato's innovative culture.",
+      "LinkedIn currently shows no recent posts, so the draft does not invent an activity-based hook."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T13:41:19.103Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_ZOMATO_INDIA_RECRUITER_CONFIRMED",
+      "note": "Current Zomato India recruiter and materially stronger referral-routing contact than the UAE-based source contact."
+    },
+    "roleVerification": {
+      "title": "Eternal and Zomato employee-referral hiring route",
+      "result": "CURRENT_OFFICIAL_REFERRAL_ONLY_ROUTE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+      "url": "https://www.eternal.com/careers/",
+      "note": "The current official Eternal careers page says the company looks for exceptional people regardless of experience, creates opportunities around strong people, and accepts applications only through employee referrals. The draft requests a conversation or referral without inventing a requisition.",
+      "verifiedAt": "2026-07-26T13:41:19.103Z"
+    },
+    "liveRole": "Zomato India early-career analytics or growth pipeline - official employee-referral route",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:42:09.265Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:dhruv-chadha-6562b326",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.945Z",
+    "lastSeenAt": "2026-07-28T11:38:42.792Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Dhruv Chadha",
+    "title": "Head, India Talent Acquisition, BlackRock",
+    "company": "BlackRock",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/dhruv-chadha-6562b326",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 96,
+    "priorityReason": "Head of India TA; prior campus and investments hiring leadership; direct graduation-timing and route authority",
+    "connectionNote": "Hi Dhruv — your writing on judgment in AI-era hiring stood out. 2026 AI/ML grad seeking referral for BlackRock India Analyst routes. Worth connecting?",
+    "initialDm": "Thanks, Dhruv. I’m graduating 2026 (AI/ML) and hoping for a referral into BlackRock India’s early-career Analyst path. Strongest proof: structured market analysis + Rs.40K → Rs.2.75Cr pipeline with 54% CPL reduction. Right campus contact or referral?",
+    "followUpDm": "Hi Dhruv — follow-up on BlackRock Analyst referral. Happy to share a one-page market-analysis breakdown. Worth it for the India early-career route?",
+    "profileHeadline": "Head - India Talent Acquisition at BlackRock",
+    "profileLocation": "Gurgaon, Haryana, India",
+    "profileFacts": [
+      "Current profile confirms he leads BlackRock Talent Acquisition in India across Gurgaon, Mumbai and Bengaluru.",
+      "About section states he previously led the India Campus program and Investments hiring across APAC.",
+      "Featured writing covers judgment in AI-era investments hiring, AI must-haves for 2026 talent acquisition and campus interview guidance.",
+      "Recent activity describes India as central to BlackRock's technology, data and AI future across Aladdin, analytics and investment insights."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible recent activity",
+      "verifiedAt": "2026-07-26T13:13:00.841Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_EMPLOYER_AND_INDIA_SCOPE_CONFIRMED",
+      "note": "Authoritative BlackRock India hiring leader and strong routing contact for graduation-timing questions."
+    },
+    "roleVerification": {
+      "title": "BlackRock APAC 2027 Full-Time Analyst Program",
+      "result": "LIVE_PROGRAM_GRADUATION_TIMING_UNCERTAIN_FOR_CANDIDATE",
+      "url": "https://careers.blackrock.com/students-and-graduates-apac",
+      "eligibility": "Published eligibility is undergraduate or master's graduation between September 2026 and August 2027.",
+      "note": "The candidate's exact graduation date is not assumed to fit. The draft asks the India TA leader for the correct route without claiming eligibility.",
+      "verifiedAt": "2026-07-26T13:13:00.841Z"
+    },
+    "liveRole": "BlackRock India early-career technology, data, AI or analytics route - eligibility guidance requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:13:53.355Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:nehamalhotratalentsourcing",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.937Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Neha Malhotra",
+    "title": "Manager, Talent Acquisition, Adobe",
+    "company": "Adobe",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed junior \"Marketing Insights Analyst\" posting; closest live listing is Lead Marketing Analyst, Noida (too senior). Monitor Marketing & Strategy jobs page filtered to Bangalore/Noida.",
+    "profileUrl": "https://www.linkedin.com/in/nehamalhotratalentsourcing",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 95,
+    "priorityReason": "current Adobe India GTM TA leader; quantified proactive-hiring results; verified university and graduate pipeline",
+    "connectionNote": "Hi Neha — your 67% proactive-hire results at Adobe India GTM stood out. 2026 AI/ML grad seeking referral for Marketing Analyst or Growth roles. Open to connect?",
+    "initialDm": "Thanks, Neha. I’m a 2026 AI/ML grad and growth founder hoping for an Adobe referral into Marketing Insights Analyst or Performance Marketing roles. I cut CPL 54% and built Rs.2.75Cr+ pipeline from a Rs.40K test. Referral or right grad recruiter?",
+    "followUpDm": "Hi Neha — follow-up on Adobe referral. I can share a one-page on the Rs.40K growth experiment. Useful for India grad pipeline roles?",
+    "profileHeadline": "Talent Acquisition Leader at Adobe | Building proactive hiring programs that protect revenue, not just fill reqs",
+    "profileLocation": "Delhi, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she is a Talent Acquisition Leader at Adobe.",
+      "Her About section says she built Adobe India's proactive hiring program for GTM organizations.",
+      "She reports that 67% of hires were filled proactively and time-to-offer fell to 10 days.",
+      "She currently leads six recruiters across Sales and Marketing, the Sales ecosystem and Corporate Functions."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible activity",
+      "verifiedAt": "2026-07-26T13:15:33.073Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_ADOBE_GTM_TA_LEADER_CONFIRMED",
+      "note": "Strong routing contact for Adobe India GTM and corporate graduate pathways; message does not imply ownership of a specific requisition."
+    },
+    "roleVerification": {
+      "title": "Adobe India university and graduate pipeline",
+      "result": "CURRENT_UNIVERSITY_GRADUATE_PIPELINE_NO_LIVE_ALIGNED_INDIA_REQ_CONFIRMED",
+      "url": "https://careers.adobe.com/us/en/university",
+      "note": "Official Adobe careers confirms technical and non-technical graduate routes across engineering, sales, marketing, operations and strategy. No aligned live India graduate requisition was confirmed; previously indexed India internship roles are filled.",
+      "verifiedAt": "2026-07-26T13:15:33.073Z"
+    },
+    "liveRole": "Adobe India university and graduate pipeline - correct GTM or technical route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:16:06.414Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:meghna-rawat-601924195",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.946Z",
+    "lastSeenAt": "2026-07-28T11:38:42.792Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Meghna Rawat",
+    "title": "Talent Acquisition, BlackRock",
+    "company": "BlackRock",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/meghna-rawat-601924195",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 95,
+    "priorityReason": "current BlackRock campus recruiter; quantified early-career and Aladdin activity; strong India routing value",
+    "connectionNote": "Hi Meghna — your campus TA work (150+ early-career technologists) stood out. 2026 AI/ML grad seeking referral for BlackRock India Analyst routes. Worth connecting?",
+    "initialDm": "Thanks, Meghna. I’m graduating 2026 and hoping for a BlackRock India Analyst referral. I bring analytics + GTM proof: Rs.40K test → Rs.2.75Cr pipeline, 54% CPL reduction. Could you refer me or point me to the right campus program?",
+    "followUpDm": "Hi Meghna — follow-up on BlackRock campus referral. Happy to share a short analyst-style case on the pipeline experiment. Worth sending?",
+    "profileHeadline": "Talent Acquisition at BlackRock",
+    "profileLocation": "Delhi, India",
+    "profileFacts": [
+      "Her About section specializes in lateral and campus recruitment, employer branding, college recruiting and university relations.",
+      "Recent activity welcomed more than 150 early-career technologists across Gurgaon, Mumbai and Bangalore.",
+      "She welcomed 41 Aladdin summer interns from IIT Delhi, IIT Kharagpur and ISI Delhi for an eight-week India program.",
+      "Her activity also highlights BlackRock's IIT Delhi hackathon and investment in technology, data and AI across India."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible recent activity",
+      "verifiedAt": "2026-07-26T13:17:25.858Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_EMPLOYER_AND_CAMPUS_SCOPE_CONFIRMED",
+      "note": "Strong BlackRock India campus and university recruiting contact; the message is distinct from outreach to the Head of India TA."
+    },
+    "roleVerification": {
+      "title": "BlackRock APAC 2027 Full-Time Analyst Program",
+      "result": "LIVE_PROGRAM_GRADUATION_TIMING_UNCERTAIN_FOR_CANDIDATE",
+      "url": "https://careers.blackrock.com/students-and-graduates-apac",
+      "eligibility": "Published eligibility is undergraduate or master's graduation between September 2026 and August 2027.",
+      "note": "Official BlackRock careers also lists Analytics and Modeling, Software Engineering and Technology Operations. The draft asks for the correct India route instead of claiming eligibility.",
+      "verifiedAt": "2026-07-26T13:17:25.858Z"
+    },
+    "liveRole": "BlackRock India early-career Aladdin, analytics or technology route - eligibility guidance requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:17:56.125Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:nandini-shetty-b5023520",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.936Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Nandini Shetty",
+    "title": "Talent Acquisition Leader, Salesforce Bengaluru",
+    "company": "Salesforce",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "Content Marketing Analyst, JR312920 — Bangalore/Hyderabad, Futureforce University Recruiting (Class of 2026) — listing. Strongest confirmed fit in this whole batch — campus-hire track matching his graduation year.",
+    "profileUrl": "https://www.linkedin.com/in/nandini-shetty-b5023520",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 94,
+    "priorityReason": "current Salesforce Bengaluru TA leader; explicit entry-level strategist; verified India Futureforce pathways; strong AI and GTM fit",
+    "connectionNote": "Hi Nandini — your Futureforce / entry-level hiring focus at Salesforce stood out. 2026 AI/ML grad seeking referral for Content Marketing Analyst or BA roles. Open to connect?",
+    "initialDm": "Thanks, Nandini. I’m a 2026 AI/ML grad targeting Salesforce Futureforce India — Content Marketing Analyst or Business Analyst. Proof: B2B growth founder, Rs.6L+ monthly ad spend, 54% CPL cut on a Rs.40K test. Referral or right recruiter?",
+    "followUpDm": "Hi Nandini — follow-up on Salesforce referral (Content Marketing Analyst / BA). I can share a one-page funnel + content performance breakdown. Useful?",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "profileCheckedAt": "2026-07-25T01:24:00.000Z",
+    "profileEvidence": [
+      "Talent Acquisition Leader - Salesforce",
+      "Bengaluru",
+      "Entry Level Hiring Strategist",
+      "Featured perspective: How AI Is Changing Hiring at Salesforce"
+    ],
+    "liveRole": "Salesforce India Futureforce Solution Engineering, Sales Strategy or Customer Success pipeline",
+    "updatedAt": "2026-07-26T13:20:24.805Z",
+    "profileHeadline": "Talent Acquisition Leader - Salesforce",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she is a Salesforce Talent Acquisition Leader in Bengaluru.",
+      "Her About section identifies her as an Entry Level Hiring Strategist with 16+ years of APAC recruiting experience.",
+      "Recent activity frames the agentic enterprise as profoundly human and operationally agentic.",
+      "Her featured content discusses how AI is changing hiring at Salesforce and why taking risks matters."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible recent activity",
+      "verifiedAt": "2026-07-26T13:19:34.887Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_SALESFORCE_BENGALURU_TA_AND_ENTRY_LEVEL_SCOPE_CONFIRMED",
+      "note": "High-value Bengaluru recruiting leader with explicit entry-level hiring strategy experience."
+    },
+    "roleVerification": {
+      "title": "Salesforce Futureforce India new-grad pathways",
+      "result": "CURRENT_FUTUREFORCE_PIPELINE_OLD_REQ_STALE",
+      "url": "https://careers.salesforce.com/en/university/",
+      "secondaryUrl": "https://careers.salesforce.com/en/university/solution-engineering/",
+      "note": "Official Salesforce careers confirms India new-grad pathways including Solution Engineering, Sales Strategy, Customer Success, Tech and Product. Source requisition JR312920 remains unavailable, and no aligned live India requisition was confirmed, so no job ID is cited.",
+      "verifiedAt": "2026-07-26T13:19:34.887Z"
+    },
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:sonalimisra",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.943Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Sonali Misra",
+    "title": "VP – Talent & Head of HR, Bain & Company India",
+    "company": "Bain & Company",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/sonalimisra",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 94,
+    "priorityReason": "current Bain India executive talent leader; explicit mentorship and apprenticeship focus; verified Asia-Pacific student pipeline",
+    "connectionNote": "Hi Sonali — your mentorship + apprenticeship focus at Bain stood out. 2026 AI/ML grad seeking referral for Associate / Business Analyst routes. Worth connecting?",
+    "initialDm": "Thanks, Sonali. I’m graduating 2026 (AI/ML) and hoping for a Bain India referral into Associate Consultant or Business Analyst paths. I combine structured analysis with founder GTM — Rs.2.75Cr pipeline from Rs.40K. Referral or right early-career contact?",
+    "followUpDm": "Hi Sonali — follow-up on Bain referral. Happy to share a concise case study on market analysis + pipeline build. Worth it for early-career consulting?",
+    "profileHeadline": "Executive Vice President - Talent and Business Operations at Bain & Company",
+    "profileLocation": "Gurgaon, Haryana, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she leads Talent and Business Operations at Bain & Company in India.",
+      "Her About section says she is passionate about optimizing talent strategy with leadership teams and mentoring the next generation of HR professionals.",
+      "Her activity describes mentorship and apprenticeship as Bain values that deeply resonate with her.",
+      "She recently marked 17 years at Bain while emphasizing continued learning, growth and recognition of potential."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible activity",
+      "verifiedAt": "2026-07-26T13:21:55.792Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_BAIN_INDIA_EXECUTIVE_TALENT_LEADER_CONFIRMED",
+      "note": "High-level India talent routing contact with explicit mentorship and apprenticeship focus."
+    },
+    "roleVerification": {
+      "title": "Bain India early-career consulting pipeline",
+      "result": "CURRENT_STUDENT_PROGRAM_PIPELINE_NO_LIVE_INDIA_REQ_CONFIRMED",
+      "url": "https://www.bain.com/careers/work-with-us/internships-programs/",
+      "note": "Official Bain careers confirms Asia and Australia Associate Consultant internships and lists Bengaluru, Mumbai and New Delhi among its Asia-Pacific offices. No current India requisition was confirmed; an older Batch of 2026 internship page is not treated as live.",
+      "verifiedAt": "2026-07-26T13:21:55.792Z"
+    },
+    "liveRole": "Bain India Associate Consultant or early-career consulting pipeline - correct route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:22:27.001Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:raman-oberoi-41279118",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.924Z",
+    "lastSeenAt": "2026-07-28T11:38:42.789Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Raman Oberoi",
+    "title": "National Lead, Talent Acquisition, PwC India",
+    "company": "PwC",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Associate — Technology Consulting, Bengaluru, freshers welcome — Job ID 266325WD (apply via pwc.in/careers). Also check the Campus Careers page for Digital/Analytics Associate tracks.",
+    "profileUrl": "https://www.linkedin.com/in/raman-oberoi-41279118",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 93,
+    "priorityReason": "current PwC India national TA lead; official campus pipeline; strong AI, analytics and consulting evidence",
+    "connectionNote": "Hi Raman — your national TA leadership as PwC builds AI Edge stood out. 2026 AI/ML grad seeking referral for Associate Tech Consulting or BA. Open to connect?",
+    "initialDm": "Thanks, Raman. I’m a 2026 AI/ML grad hoping for a PwC India referral into Associate — Technology Consulting (Bengaluru, freshers welcome) or Business Analyst. Proof: AI GTM operator — Rs.40K → Rs.2.75Cr pipeline, 54% CPL cut. Referral or campus route?",
+    "followUpDm": "Hi Raman — follow-up on PwC referral. I can share a one-page on AI-assisted GTM + analytics work. Useful for Associate Tech Consulting?",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "profileCheckedAt": "2026-07-25T01:32:00.000Z",
+    "profileEvidence": [
+      "National Lead Talent Acquisition at PwC",
+      "Gurugram",
+      "Current PwC India careers route includes students, campus, technology and consulting pathways"
+    ],
+    "roleVerification": {
+      "title": "PwC India campus and early-career business and technology pipeline",
+      "result": "CURRENT_CAMPUS_PIPELINE_OLD_REQ_UNCONFIRMED",
+      "url": "https://www.pwc.in/careers/campus-careers.html",
+      "secondaryUrl": "https://www.pwc.in/careers/opportunities.html",
+      "note": "PwC India's official careers pages confirm opportunities for candidates starting out and campus pathways across business and technology. Source Job ID 266325WD was not confirmed. A GenAI Associate listing closed on July 6, 2026, and was not cited.",
+      "verifiedAt": "2026-07-26T13:24:14.614Z"
+    },
+    "updatedAt": "2026-07-26T13:24:44.072Z",
+    "profileHeadline": "National Lead Talent Acquisition at PwC",
+    "profileLocation": "Gurugram, Haryana, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms he is National Lead Talent Acquisition at PwC.",
+      "He is based in Gurugram and is a senior India-wide recruiting leader.",
+      "His profile currently has no visible recent posts, so the draft does not invent an activity-based hook.",
+      "PwC India's current site frames its market approach around the AI Edge, while its official careers route covers candidates starting out and experienced professionals."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T13:24:14.614Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_PWC_INDIA_NATIONAL_TA_LEAD_CONFIRMED",
+      "note": "Senior India recruiting leader for truthful campus and early-career routing."
+    },
+    "liveRole": "PwC India campus and early-career analytics, consulting and technology pipeline",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:pooja--more",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.942Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Pooja More",
+    "title": "Talent Acquisition Leader, KPMG India",
+    "company": "KPMG",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/pooja--more",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 93,
+    "priorityReason": "current KPMG India TA leader; official fresh-graduate pipeline; AI, analytics and digital-strategy alignment",
+    "connectionNote": "Hi Pooja — your consulting + digital strategy hiring scope at KPMG stood out. 2026 AI/ML grad seeking referral for Analyst or Associate roles. Worth connecting?",
+    "initialDm": "Thanks, Pooja. I’m graduating 2026 and hoping for a KPMG India referral into Analyst or Associate roles (consulting / digital). I bring analytics + growth ops: Rs.2.75Cr pipeline, 500+ B2B clients via my venture. Referral or right TA contact?",
+    "followUpDm": "Hi Pooja — follow-up on KPMG Analyst referral. Happy to share a short ops + analytics proof doc. Worth sending?",
+    "profileHeadline": "Talent acquisition leader at KPMG India | Business Consulting | Financial Risk Management | Industrial Automation | Digital Strategy",
+    "profileLocation": "Mumbai, Maharashtra, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she is a KPMG India talent acquisition leader and Associate Director.",
+      "Her stated remit includes Business Consulting, Financial Risk Management, Industrial Automation and Digital Strategy.",
+      "Her About section says she hires across business consulting solutions and the industrial automation, intelligence and digitisation domain.",
+      "She describes her purpose as enabling strategic goals by harnessing technology interventions, data and people."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T13:26:25.507Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_KPMG_INDIA_TA_LEADER_AND_SCOPE_CONFIRMED",
+      "note": "Strong routing contact for business consulting, digital strategy, industrial automation and analytics hiring."
+    },
+    "roleVerification": {
+      "title": "KPMG India Analyst/Associate early-career pipeline",
+      "result": "CURRENT_PIPELINE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+      "url": "https://kpmg.com/in/en/careers.html",
+      "supportingUrl": "https://kpmg.com/in/en/careers/campus-recruitment.html",
+      "note": "Official KPMG India pages confirm fresh-graduate campus hiring and off-campus drives. The KGS fresher Analyst requisition 30043954 closed on May 25, 2026 and is deliberately omitted; no aligned live Analyst requisition was confirmed.",
+      "verifiedAt": "2026-07-26T13:26:25.507Z"
+    },
+    "liveRole": "KPMG India Analyst or Associate pipeline across analytics, automation and digital strategy - current route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:26:55.577Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:harry-john-9abb422a2",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.931Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Harry John",
+    "title": "Talent Acquisition Specialist/Manager, Google Bengaluru",
+    "company": "Google",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "Digital Business Marketing Apprenticeship (24-month program, Hyderabad/Bengaluru/Gurugram/Mumbai) — listing. Also browse Bangalore listings.",
+    "profileUrl": "https://www.linkedin.com/in/harry-john-9abb422a2",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 92,
+    "priorityReason": "current Google Bengaluru TA manager; visible analytics demand; verified early-career search; strong AI and commercial evidence",
+    "connectionNote": "Hi Harry — your post on Power BI, automation & marketing analytics demand stood out. 2026 AI/ML grad seeking referral for Google marketing apprenticeship or growth roles. Open to connect?",
+    "initialDm": "Thanks, Harry. I’m a 2026 AI/ML grad and growth founder hoping for a Google Bengaluru referral — Digital Business Marketing Apprenticeship or Performance Marketing roles. Proof: Rs.40K test → 150+ leads, 54% CPL cut, Rs.2.75Cr pipeline. Referral or right recruiter?",
+    "followUpDm": "Hi Harry — follow-up on Google referral. I can share a one-page marketing analytics + automation breakdown. Useful for apprenticeship or growth reqs?",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "profileCheckedAt": "2026-07-25T01:34:00.000Z",
+    "profileEvidence": [
+      "Talent acquisition manager at Google",
+      "Former HR at Microsoft",
+      "Bengaluru"
+    ],
+    "roleVerification": {
+      "title": "Google Bengaluru university-graduate and early-career pipeline",
+      "result": "CURRENT_EARLY_CAREER_SEARCH_NO_ALIGNED_LIVE_REQ_CONFIRMED",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India",
+      "note": "Google Careers currently shows Bengaluru early-career and university-graduate roles, including hardware, networking and PhD software-engineering openings. None matches the candidate's confirmed qualifications closely enough to cite. The old Digital Business Marketing Apprenticeship remains omitted.",
+      "verifiedAt": "2026-07-26T13:28:58.791Z"
+    },
+    "updatedAt": "2026-07-26T13:29:39.286Z",
+    "profileHeadline": "Talent acquisition manager at Google | Ex-HR at Microsoft",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms he is a Talent Acquisition Manager at Google in Bengaluru.",
+      "His About section says he specializes in identifying and engaging candidates through innovative sourcing strategies.",
+      "His featured and recent post describes founder demand for Power BI dashboards, Excel automation, UX/UI, marketing analytics and data analytics.",
+      "He has prior HR experience at Microsoft and describes more than 15 years across talent acquisition and HR."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and visible activity",
+      "verifiedAt": "2026-07-26T13:28:58.791Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_GOOGLE_BENGALURU_TA_MANAGER_CONFIRMED",
+      "note": "Direct Bengaluru recruiting manager with a visible analytics and founder-demand hook."
+    },
+    "liveRole": "Google Bengaluru early-career AI, analytics, operations or commercial pipeline - correct job family requested",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:anushreekothari",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.944Z",
+    "lastSeenAt": "2026-07-28T11:38:42.792Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Anushree Kothari",
+    "title": "Head of Talent Acquisition, India & SEA/ANZ, Netflix (marketing/business background)",
+    "company": "Netflix",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/anushreekothari",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 92,
+    "priorityReason": "current Netflix India TA head; personalized visible leadership hook; live Mumbai analytics role verified but honestly excluded due to its 5+ year requirement",
+    "connectionNote": "Hi Anushree — your “spotting problems from small signals” post resonated. 2026 AI/ML grad seeking referral for Revenue Analytics Associate at Netflix. Worth connecting?",
+    "initialDm": "Thanks, Anushree. I’m graduating 2026 and hoping for a Netflix India referral into Associate, APAC Revenue Analytics or Business Analyst roles. Proof: growth analytics operator — Rs.2.75Cr pipeline from Rs.40K, 54% CPL reduction. Referral or right hiring contact?",
+    "followUpDm": "Hi Anushree — follow-up on Netflix analytics referral. Happy to share a one-page revenue funnel case. Worth it for the APAC analytics associate route?",
+    "profileHeadline": "Head of Talent Acquisition, India & SEA ANZ - Netflix & Eyeline Studios | LinkedIn Top Voice",
+    "profileLocation": "Mumbai, Maharashtra, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms she leads Talent Acquisition for Netflix and Eyeline Studios across India, SEA, and ANZ.",
+      "A recent post argues that problem spotting is an underrated leadership skill and often precedes effective problem solving.",
+      "Another recent post marks five years at Netflix and emphasizes candor, changing one's mind, high standards, and empathy."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+      "source": "Authenticated LinkedIn profile and recent activity",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_NETFLIX_INDIA_TA_HEAD_CONFIRMED",
+      "note": "Direct India recruiting leader; draft uses her visible problem-spotting leadership theme."
+    },
+    "roleVerification": {
+      "title": "Associate, APAC Revenue Analytics",
+      "jobId": "JR41789",
+      "result": "LIVE_CONFIRMED_NOT_ALIGNED_REQUIRES_5_PLUS_YEARS",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317336766",
+      "note": "Official Netflix careers page confirms the live Mumbai role and explicitly requires 5+ years of analytical and strategy experience. The draft does not claim candidate eligibility and asks for the truthful early-career route.",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "liveRole": "Netflix Mumbai early-career analytics pipeline - correct route requested; JR41789 excluded as a fit because it requires 5+ years",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T13:33:34.051Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:vsharatnag",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.937Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "V Sharat Nag",
+    "title": "Talent Acquisition Partner, IBM India",
+    "company": "IBM India",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed entry-level Growth/Digital Marketing Analyst posting; closest listing is \"Software Marketing & Communications Product Marketer\" (Bengaluru). Recommend checking ibm.com/careers/search directly, keyword \"marketing\" + Bengaluru filter — weakest match of the batch.",
+    "profileUrl": "https://www.linkedin.com/in/vsharatnag",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 91,
+    "priorityReason": "current IBM India TA partner in Bengaluru; verified entry-level pipeline; strong AI and operator evidence",
+    "connectionNote": "Hi Sharat — your IBM India talent partnership in Bengaluru stood out. 2026 AI/ML grad seeking referral for Business Analyst or AI entry roles. Open to connect?",
+    "initialDm": "Thanks, Sharat. I’m a 2026 AI/ML grad hoping for an IBM India referral into Business Analyst or entry-level AI/consulting roles. I’ve built LLM workflows and managed Rs.6L+ monthly ad budgets. Referral or right Bengaluru recruiter?",
+    "followUpDm": "Hi Sharat — follow-up on IBM referral. I can share a short AI automation + analytics proof doc. Useful for entry-level routes?",
+    "profileHeadline": "Talent Acquisition Partner at IBM India Private Limited",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms he is a Talent Acquisition Partner at IBM India Private Limited.",
+      "He is based in Bengaluru, matching the target geography.",
+      "IBM's official India careers site maintains entry-level pathways for students and recent graduates across technology and consulting."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_IBM_INDIA_BENGALURU_TA_PARTNER_CONFIRMED",
+      "note": "Direct IBM India recruiting contact in the target geography."
+    },
+    "roleVerification": {
+      "title": "IBM India entry-level technology, consulting, and AI pipeline",
+      "result": "CURRENT_ENTRY_LEVEL_PIPELINE_NO_SPECIFIC_INDIA_REQ_CONFIRMED",
+      "url": "https://www.ibm.com/in-en/careers/career-opportunities",
+      "note": "IBM's official India page confirms entry-level and internship pathways. No specific current India requisition is cited.",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "liveRole": "IBM India entry-level technology, consulting, and AI pipeline — correct Bengaluru route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:35:27.565Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:urvashi-sharma-ba872118",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.929Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Urvashi Sharma",
+    "title": "Talent Acquisition Expert (Tech & Non-Tech)",
+    "company": "BCG (Boston Consulting Group)",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Research Associate, Bengaluru — listing / Research Associate, BCG Vantage — listing.",
+    "profileUrl": "https://www.linkedin.com/in/urvashi-sharma-ba872118",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 90,
+    "priorityReason": "current BCG India TA manager; strategic hiring scope; strong 2026 analytics routing value",
+    "connectionNote": "Hi Urvashi — your BCG focus on TA strategy + data-driven hiring stood out. 2026 AI/ML grad seeking referral for Research Associate (BCG Vantage). Worth connecting?",
+    "initialDm": "Thanks, Urvashi. I’m graduating 2026 and hoping for a BCG referral into Research Associate — BCG Vantage, Bengaluru. I combine structured research with GTM proof: Rs.2.75Cr pipeline from Rs.40K test. Referral or right Vantage contact?",
+    "followUpDm": "Hi Urvashi — follow-up on BCG Vantage Research Associate referral. Happy to share a one-page research + market analysis sample. Worth sending?",
+    "profileHeadline": "Talent Acquisition Expert | Tech & Non-Tech | Executive, niche & volume hiring",
+    "profileLocation": "Gurugram, Haryana, India",
+    "profileFacts": [
+      "Profile About section states she is currently a Talent Acquisition Manager at BCG.",
+      "Her stated focus includes TA strategy, workforce planning, candidate experience, employer branding, and turning data into decisions.",
+      "Featured credentials include GenAI: Fluency at Work and AI Lab: ChatGPT for Recruiters."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:44:43.158Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_EMPLOYER_CONFIRMED",
+      "note": "Current BCG Talent Acquisition Manager in India with strategic and data-informed hiring focus."
+    },
+    "roleVerification": {
+      "title": "Research Associate - BCG Vantage, Bengaluru",
+      "result": "STALE_SPECIFIC_REQ",
+      "url": "https://careers.bcg.com/ca/fr/job/57581/Research-Associate-BCG-Vantage",
+      "note": "The official BCG careers page states that the Bengaluru role has been filled. Draft asks for the current India entry-level analytics/research route without presenting that requisition as open.",
+      "verifiedAt": "2026-07-26T11:44:43.158Z"
+    },
+    "liveRole": "BCG India entry-level analytics/research pipeline — correct current route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:14:24.304Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:ramya-h-r-859155a",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.932Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Ramya H R",
+    "title": "Lead Talent Acquisition Specialist / University Recruiting Lead, Bengaluru",
+    "company": "Microsoft",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed live entry-level Marketing Analyst/Associate posting at search time — check Bengaluru listings / India listings.",
+    "profileUrl": "https://www.linkedin.com/in/ramya-h-r-859155a",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 90,
+    "priorityReason": "current Microsoft lead TA specialist in Bengaluru; verified early-career pipeline; strong AI and operator evidence",
+    "connectionNote": "Hi Ramya — your Microsoft Bengaluru university recruiting work stood out. 2026 AI/ML grad seeking referral for Business Analyst or Growth Marketing roles. Open to connect?",
+    "initialDm": "Thanks, Ramya. I’m a 2026 AI/ML grad hoping for a Microsoft India referral into Business Analyst or Performance Marketing early-career roles. Proof: growth founder — Rs.40K → Rs.2.75Cr pipeline, 54% CPL cut. Referral or right grad recruiter?",
+    "followUpDm": "Hi Ramya — follow-up on Microsoft referral. I can share a one-page growth experiment breakdown. Useful for early-in-profession roles?",
+    "profileHeadline": "Lead Talent Acquisition Specialist at Microsoft",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she is a Lead Talent Acquisition Specialist at Microsoft.",
+      "She is based in Bengaluru and is a second-degree connection with one visible mutual connection.",
+      "The current profile does not explicitly confirm university recruiting ownership."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_MICROSOFT_BENGALURU_LEAD_TA_CONFIRMED_UNIVERSITY_SCOPE_UNCONFIRMED",
+      "note": "High-value Bengaluru recruiting lead; message uses an accurate routing ask."
+    },
+    "roleVerification": {
+      "title": "Microsoft India early-in-profession and recent-graduate pipeline",
+      "result": "CURRENT_EARLY_PROFESSION_PIPELINE_NO_ALIGNED_LIVE_REQ_CONFIRMED",
+      "url": "https://careers.microsoft.com/v2/global/en/students?qcountry=India",
+      "note": "Microsoft's official India early-career page confirms internships, Aspire, and other early-in-profession programs. No aligned live India requisition is cited.",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "liveRole": "Microsoft India early-in-profession AI, analytics, or product pipeline — correct route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:35:27.782Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:poornima-ambrishan-4b01081",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.921Z",
+    "lastSeenAt": "2026-07-28T11:38:42.788Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Poornima Ambrishan",
+    "title": "Talent Acquisition Lead, Deloitte India",
+    "company": "Deloitte",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Senior Consultant, Digital Marketing (Marketing & Commerce) — Bengaluru/Delhi — listing. Skews senior; monitor the portal for Analyst/Consultant-level openings in the same practice.",
+    "profileUrl": "https://www.linkedin.com/in/poornima-ambrishan-4b01081",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 88,
+    "priorityReason": "current Deloitte India TA lead; live Bengaluru 0–3 year analyst role; secondary routing contact",
+    "connectionNote": "Hi Poornima — your Deloitte TA work + live Bengaluru Change Management Analyst role stood out. 2026 AI/ML grad seeking referral. Worth connecting?",
+    "initialDm": "Thanks, Poornima. I’m graduating 2026 and hoping for a referral into Deloitte’s Bengaluru Change Management Analyst role. I bring analytics + delivery focus — Rs.2.75Cr pipeline from Rs.40K test. Could you refer me or point me to the req owner?",
+    "followUpDm": "Hi Poornima — follow-up on Deloitte Analyst referral (Change Management, Bengaluru). Happy to share a short transformation + analytics case. Worth it?",
+    "profileHeadline": "Talent Acquisition Lead at Deloitte",
+    "profileLocation": "Mumbai, Maharashtra, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she is a Talent Acquisition Lead at Deloitte.",
+      "She is based in Mumbai and is a current India recruiting lead.",
+      "Deloitte currently lists a Bengaluru Change Management Analyst role requiring 0–3 years of experience."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_DELOITTE_INDIA_TA_LEAD_CONFIRMED",
+      "note": "Useful India recruiting route; ownership of the Bengaluru role is not assumed."
+    },
+    "roleVerification": {
+      "title": "T&T | Analyst | Change Management | Bengaluru | Organizational Transformation",
+      "result": "LIVE_CONFIRMED_ZERO_TO_THREE_YEARS",
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T%26T-HC-OCM-Analyst-Change-Management-Bengaluru-Organizational-Transformation/56642444/",
+      "jobId": "104994",
+      "note": "Official Deloitte South Asia Careers lists the Bengaluru Analyst role, dated July 7, 2026, with 0–3 years of experience and an active Apply now link.",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "liveRole": "Deloitte T&T Analyst, Change Management — Bengaluru — requisition 104994 — 0–3 years",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:35:28.004Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:nandini-7770321b2",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.929Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Nandini",
+    "title": "Recruiting Talent, BCG X",
+    "company": "BCG (Boston Consulting Group)",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Research Associate, Bengaluru — listing / Research Associate, BCG Vantage — listing.",
+    "profileUrl": "https://www.linkedin.com/in/nandini-7770321b2",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 88,
+    "priorityReason": "current BCG X recruiter; India routing value; 2026 analytics alignment",
+    "connectionNote": "Hi Nandini — your BCG X recruiting + growth-through-people focus stood out. 2026 AI/ML grad seeking referral for Research Associate routes. Open to connect?",
+    "initialDm": "Thanks, Nandini. I’m a 2026 AI/ML grad hoping for a BCG X referral into Research Associate or Business Analyst paths in Bengaluru. Proof: structured analysis + founder GTM — Rs.2.75Cr pipeline, 54% CPL cut. Referral or right BCG X contact?",
+    "followUpDm": "Hi Nandini — follow-up on BCG X referral. I can share a one-page research sample + growth metrics. Useful for Vantage / analyst routes?",
+    "profileHeadline": "Recruiting Talent at BCG X | Enabling Growth through People | HR Professional",
+    "profileLocation": "Gurugram, Haryana, India",
+    "profileFacts": [
+      "Current LinkedIn headline confirms BCG X recruiting.",
+      "Profile emphasizes enabling growth through people.",
+      "Visible hiring card is for Delivery AI Scientist at BCG X in Gurgaon."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:41:37.343Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_EMPLOYER_CONFIRMED",
+      "note": "Current BCG X recruiter in India; useful for routing to an entry-level team."
+    },
+    "roleVerification": {
+      "title": "Research Associate - BCG Vantage, Bengaluru",
+      "result": "STALE_SPECIFIC_REQ",
+      "url": "https://careers.bcg.com/ca/fr/job/57581/Research-Associate-BCG-Vantage",
+      "note": "The official BCG careers page states that the Bengaluru role has been filled. Draft does not cite it as open and asks for the current India entry-level analytics/research pipeline.",
+      "verifiedAt": "2026-07-26T11:41:37.343Z"
+    },
+    "liveRole": "BCG X India entry-level analytics/research pipeline — correct team requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:14:24.946Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:subrat-tripathi-25b715b2",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.928Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Subrat Tripathi",
+    "title": "Talent Acquisition, McKinsey & Company",
+    "company": "McKinsey & Company",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Business Analyst — McKinsey Digital, Bengaluru — listing / careers search.",
+    "profileUrl": "https://www.linkedin.com/in/subrat-tripathi-25b715b2",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 87,
+    "priorityReason": "current McKinsey India TA contact; verified student pipeline and Bengaluru office; strong consulting-style operator evidence",
+    "connectionNote": "Hi Subrat — your McKinsey India recruiting work stood out. 2026 AI/ML grad seeking referral for Business Analyst (McKinsey Digital). Worth connecting?",
+    "initialDm": "Thanks, Subrat. I’m graduating 2026 and hoping for a McKinsey India referral into Business Analyst — McKinsey Digital, Bengaluru. I combine analytics with AI GTM execution — Rs.2.75Cr pipeline from Rs.40K. Referral or right student programs contact?",
+    "followUpDm": "Hi Subrat — follow-up on McKinsey Digital BA referral. Happy to share a concise case on market analysis + pipeline build. Worth sending?",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "profileCheckedAt": "2026-07-25T01:46:00.000Z",
+    "profileEvidence": [
+      "Current Talent Acquisition at McKinsey & Company",
+      "Noida",
+      "Third-degree connection"
+    ],
+    "liveRole": "McKinsey India student consulting, tech, or internal-role pipeline — correct route requested",
+    "updatedAt": "2026-07-26T12:40:11.992Z",
+    "profileHeadline": "Talent Acquisition at McKinsey & Company",
+    "profileLocation": "Noida, Uttar Pradesh, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms he currently works in Talent Acquisition at McKinsey & Company.",
+      "He is based in Noida and is a current India recruiting contact.",
+      "McKinsey India's official careers page confirms student career paths and offices including Bengaluru."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:55:00.000Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_MCKINSEY_INDIA_TA_CONTACT_CONFIRMED",
+      "note": "Current India recruiter; message asks for the correct student route without assuming a specific requisition."
+    },
+    "roleVerification": {
+      "title": "McKinsey India student and undergraduate career paths",
+      "result": "CURRENT_STUDENT_PIPELINE_NO_SPECIFIC_INDIA_REQ_CONFIRMED",
+      "url": "https://www.mckinsey.com/in/careers-in-india",
+      "note": "McKinsey India's official page confirms student career paths and Bengaluru, Chennai, Gurugram, Kolkata, and Mumbai offices. The source's specific Bengaluru Digital Business Analyst claim was not confirmed and is omitted.",
+      "verifiedAt": "2026-07-26T12:55:00.000Z"
+    },
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:ektagirdhar02",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.943Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Ekta Girdhar",
+    "title": "Talent Acquisition Partner, KPMG (Gurugram)",
+    "company": "KPMG",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/ektagirdhar02",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 87,
+    "priorityReason": "current KPMG Risk Advisory recruiter; official early-career pipeline; analytics and technology-risk alignment",
+    "connectionNote": "Hi Ekta — your KPMG Risk Advisory hiring scope + Goldman lens stood out. 2026 AI/ML grad seeking referral for Analyst roles. Open to connect?",
+    "initialDm": "Thanks, Ekta. I’m a 2026 AI/ML grad hoping for a KPMG Risk Advisory referral into Analyst or Associate roles. Proof: risk-aware growth ops — Rs.2.75Cr pipeline with disciplined Rs.40K test budget, 54% CPL cut. Referral or right Risk Advisory contact?",
+    "followUpDm": "Hi Ekta — follow-up on KPMG Risk Advisory Analyst referral. I can share a one-page on controlled experiment design + results. Useful?",
+    "profileHeadline": "Talent Acquisition Partner at KPMG | Hiring for Risk Advisory | Ex-Goldman Sachs",
+    "profileLocation": "Gurugram, Haryana, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms she is a KPMG Talent Acquisition Partner hiring for Risk Advisory.",
+      "Her stated ex-Goldman Sachs background provides a useful risk and financial-services hiring lens.",
+      "KPMG India's official careers and campus pages confirm active hiring and off-campus early-career routes."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_KPMG_RISK_ADVISORY_TA_PARTNER_CONFIRMED",
+      "note": "Direct recruiter for Risk Advisory; no unverified requisition is cited."
+    },
+    "roleVerification": {
+      "title": "KPMG India Risk Advisory Analyst/Associate pipeline",
+      "result": "CURRENT_PIPELINE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+      "url": "https://kpmg.com/in/en/careers.html",
+      "supportingUrl": "https://kpmg.com/in/en/careers/campus-recruitment.html",
+      "note": "Official pages confirm active hiring and an Early Careers team with off-campus routes; no specific junior Risk Advisory requisition was confirmed.",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "liveRole": "KPMG India Risk Advisory Analyst/Associate pipeline — correct current route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:19:12.718Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:divya-dogga-a118b245",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.936Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Divya Dogga",
+    "title": "Talent Advisor, Salesforce",
+    "company": "Salesforce",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "Content Marketing Analyst, JR312920 — Bangalore/Hyderabad, Futureforce University Recruiting (Class of 2026) — listing. Strongest confirmed fit in this whole batch — campus-hire track matching his graduation year.",
+    "profileUrl": "https://www.linkedin.com/in/divya-dogga-a118b245",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 86,
+    "priorityReason": "current Salesforce talent advisor; India early-career routing value; 2026 marketing/analytics alignment",
+    "connectionNote": "Hi Divya — your Salesforce talent advisory work stood out. 2026 AI/ML grad in Bengaluru seeking referral for Content Marketing Analyst (JR326182). Worth connecting?",
+    "initialDm": "Thanks, Divya. I’m graduating 2026 and hoping for a Salesforce referral into Content Marketing Analyst, Bengaluru. I’m a B2B growth founder — Rs.6L+ ad spend managed, 54% CPL cut, Rs.2.75Cr pipeline from Rs.40K. Referral or right owner for JR326182?",
+    "followUpDm": "Hi Divya — follow-up on Content Marketing Analyst referral. Happy to share content + funnel performance proof. Worth it for JR326182?",
+    "profileHeadline": "Talent Advisor at Salesforce",
+    "profileLocation": "Hyderabad, Telangana, India",
+    "profileFacts": [
+      "Current LinkedIn headline confirms Salesforce Talent Advisor role.",
+      "Profile is based in Hyderabad, India.",
+      "No visible profile claim tied her specifically to Futureforce."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:41:37.343Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_EMPLOYER_CONFIRMED_SCOPE_UNCLEAR",
+      "note": "Current Salesforce talent advisor; draft asks for the correct Futureforce or early-career team rather than assuming ownership."
+    },
+    "roleVerification": {
+      "title": "Content Marketing Analyst, JR326182, Bangalore",
+      "result": "LIVE_EXPERIENCED_HIRE_NOT_CAMPUS_FIT",
+      "url": "https://careers.salesforce.com/en/jobs/jr326182/content-marketing-analyst/",
+      "note": "Official Salesforce listing is current but requests 3-4 years of B2B SaaS content experience. The older JR312920/2026-campus claim was not confirmed. Draft asks for the appropriate India early-career route.",
+      "verifiedAt": "2026-07-26T11:41:37.343Z"
+    },
+    "liveRole": "Salesforce India Futureforce or early-career marketing/analytics pipeline — correct team requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:14:26.107Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:shruti-bhardwaj-a92ba11b8",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.937Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Shruti Bhardwaj",
+    "title": "Talent Acquisition, Adobe Bengaluru",
+    "company": "Adobe",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed junior \"Marketing Insights Analyst\" posting; closest live listing is Lead Marketing Analyst, Noida (too senior). Monitor Marketing & Strategy jobs page filtered to Bangalore/Noida.",
+    "profileUrl": "https://www.linkedin.com/in/shruti-bhardwaj-a92ba11b8",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 86,
+    "priorityReason": "current Adobe Bengaluru TA; technology, product, and design scope; verified graduate pipeline",
+    "connectionNote": "Hi Shruti — your Adobe tech/product/design hiring in Bengaluru stood out. 2026 AI/ML grad seeking referral for Marketing Analyst or Growth roles. Open to connect?",
+    "initialDm": "Thanks, Shruti. I’m a 2026 AI/ML grad hoping for an Adobe Bengaluru referral into Marketing Insights Analyst or Performance Marketing roles. Proof: Rs.40K → Rs.2.75Cr pipeline, 54% CPL reduction. Referral or right grad recruiter?",
+    "followUpDm": "Hi Shruti — follow-up on Adobe referral. I can share a one-page growth analytics breakdown. Useful for India university pipeline?",
+    "profileHeadline": "Talent Acquisition at Adobe | Technology Hiring | Product & Design | Talent Sourcing | Ex-Publicis Sapient",
+    "profileLocation": "Bengaluru, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she works in Talent Acquisition at Adobe.",
+      "Her visible scope includes technology, product, design, and talent sourcing.",
+      "She is based in Bengaluru, aligning with the target geography."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_ADOBE_BENGALURU_TA_CONFIRMED",
+      "note": "Direct Bengaluru recruiter with technology, product, and design scope."
+    },
+    "roleVerification": {
+      "title": "Adobe India technical and non-technical university pipeline",
+      "result": "CURRENT_UNIVERSITY_GRADUATE_PIPELINE_NO_LIVE_ALIGNED_INDIA_REQ_CONFIRMED",
+      "url": "https://careers.adobe.com/us/en/university",
+      "note": "Official Adobe careers confirms technical and non-technical graduate routes. No aligned current India requisition is cited.",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "liveRole": "Adobe India technical, product, and graduate pipeline — correct route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:27:17.412Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:shraddhaapte",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.935Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Shraddha Apte",
+    "title": "Corporate Recruiter, Amazon Bengaluru",
+    "company": "Amazon",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed junior \"Marketing Manager Growth/Performance\" listing; closest live posting is Senior Marketing Manager, Performance Marketing (6-8 yrs, above level) — confirms the right team to target. Monitor Marketing/PR category page for junior req IDs.",
+    "profileUrl": "https://www.linkedin.com/in/shraddhaapte",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 84,
+    "priorityReason": "current Amazon Bengaluru recruiting partner; live bachelor's-level GO-AI role; secondary routing contact",
+    "connectionNote": "Hi Shraddha — your Amazon Bengaluru recruiting partnership stood out. 2026 AI/ML grad seeking referral for GO-AI ML Data Operations Associate. Worth connecting?",
+    "initialDm": "Thanks, Shraddha. I’m graduating 2026 and hoping for an Amazon referral into ML Data Operations Associate (GO-AI), Bengaluru. I’ve run data-heavy growth ops at scale (500+ clients, LLM workflows). Referral or right recruiter for the live role?",
+    "followUpDm": "Hi Shraddha — follow-up on Amazon ML Data Ops referral. Happy to share ops + automation proof from my venture work. Worth a look?",
+    "profileHeadline": "Recruiting Business Partner at Amazon | Talent Acquisition",
+    "profileLocation": "Bengaluru, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she is a Recruiting Business Partner at Amazon.",
+      "She is based in Bengaluru, matching the live role geography.",
+      "Her visible profile does not establish ownership of the GO-AI opening, so the message asks for routing if needed."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_AMAZON_BENGALURU_RECRUITING_PARTNER_CONFIRMED",
+      "note": "Secondary route; ownership of the specific opening is not assumed."
+    },
+    "roleVerification": {
+      "title": "Associate, ML Data Operations, GO-AI Operations",
+      "result": "LIVE_CONFIRMED_BACHELORS_NO_YEARS_REQUIREMENT",
+      "url": "https://www.amazon.jobs/de/jobs/10467161/associate-ml-data-operations-go-ai-operations",
+      "jobId": "10467161",
+      "note": "Official Amazon Jobs lists the Bangalore-Virtual role, posted July 7, 2026. Basic qualifications include a bachelor's degree and analytical, detail, and communication skills.",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "liveRole": "Amazon Associate, ML Data Operations, GO-AI Operations — Job ID 10467161 — Bangalore Virtual",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:27:18.259Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:anuj-kumar-47239945",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.930Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Anuj Kumar",
+    "title": "Talent Acquisition Consultant, Technology Consulting",
+    "company": "Accenture",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/anuj-kumar-47239945",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 82,
+    "priorityReason": "current Accenture practitioner and headhunter; live fresher AI role; secondary route after India TA lead",
+    "connectionNote": "Hi Anuj — your mix of tech consulting TA + career coaching stood out. 2026 AI/ML grad seeking referral for Accenture AI Associate role. Open to connect?",
+    "initialDm": "Thanks, Anuj. I’m a 2026 AI/ML grad targeting Accenture’s live Bengaluru AI/ML Computational Science Associate role. Proof: Rs.6L+ ad budgets, 54% CPL cut on Rs.40K test, Rs.2.75Cr pipeline. Could you refer me or route me to the hiring team?",
+    "followUpDm": "Hi Anuj — follow-up on Accenture AI Associate referral. I can share a one-page technical + GTM proof doc. Useful for the Bengaluru req?",
+    "profileHeadline": "Technology Consulting || Career Coach || Head Hunter",
+    "profileLocation": "Noida, Uttar Pradesh, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms Accenture affiliation and describes technology consulting, career coaching, and headhunting.",
+      "His headhunting and career-coaching positioning makes him a useful secondary routing contact.",
+      "The official Accenture fresher AI/ML role is live in Bengaluru, but the draft does not imply he owns the requisition."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_ACCENTURE_PRACTITIONER_AND_HEADHUNTER_CONFIRMED",
+      "note": "Useful secondary route; ownership of the specific Operations AI requisition is not assumed."
+    },
+    "roleVerification": {
+      "title": "AI/ML Computational Science Associate",
+      "result": "LIVE_CONFIRMED_FRESHER_0_TO_1_YEAR",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01655438_en",
+      "requisitionId": "AIOC-S01655438",
+      "note": "Official Accenture listing is live in Bengaluru and explicitly encourages fresh graduates with 0-1 year of experience.",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "liveRole": "Accenture AI/ML Computational Science Associate — AIOC-S01655438 — Bengaluru",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:19:12.579Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:prathima-uthukota-a59458240",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.938Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Prathima Uthukota",
+    "title": "Talent Acquisition Recruiter, Bengaluru",
+    "company": "IBM India",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed entry-level Growth/Digital Marketing Analyst posting; closest listing is \"Software Marketing & Communications Product Marketer\" (Bengaluru). Recommend checking ibm.com/careers/search directly, keyword \"marketing\" + Bengaluru filter — weakest match of the batch.",
+    "profileUrl": "https://www.linkedin.com/in/prathima-uthukota-a59458240",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 78,
+    "priorityReason": "current IBM TA contact in Bengaluru; verified entry-level pipeline; secondary routing scope",
+    "connectionNote": "Hi Prathima — your IBM Bengaluru TA work stood out. 2026 AI/ML grad seeking referral for Business Analyst or AI entry roles. Worth connecting?",
+    "initialDm": "Thanks, Prathima. I’m graduating 2026 and hoping for an IBM India referral into Business Analyst or entry-level AI/consulting roles. I combine LLM workflow design with growth analytics — Rs.2.75Cr pipeline from Rs.40K. Referral or right contact?",
+    "followUpDm": "Hi Prathima — follow-up on IBM referral. Happy to share a short AI + analytics proof doc. Worth sending for entry-level routes?",
+    "profileHeadline": "Working with Talent Acquisition at IBM",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she currently works with Talent Acquisition at IBM.",
+      "She is based in Bengaluru, matching the target geography.",
+      "Her visible profile does not establish ownership of a specific early-career requisition, so the message asks for routing."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_IBM_BENGALURU_TA_CONTACT_CONFIRMED_SCOPE_LIMITED",
+      "note": "Useful secondary route; specific requisition ownership is not assumed."
+    },
+    "roleVerification": {
+      "title": "IBM India entry-level technology and consulting pipeline",
+      "result": "CURRENT_ENTRY_LEVEL_PIPELINE_NO_SPECIFIC_INDIA_REQ_CONFIRMED",
+      "url": "https://www.ibm.com/in-en/careers/career-opportunities",
+      "note": "IBM's official India page confirms student and recent-graduate pathways. No specific current India requisition is cited.",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "liveRole": "IBM India entry-level pipeline — Bengaluru recruiter or program routing requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:35:27.663Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:tusharkhatod",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.939Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Tushar Khatod",
+    "title": "Recruiter, University & Early Career",
+    "company": "Samsara",
+    "tier": "Tier 3 — Indian tech/consumer (Razorpay, Zomato)",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/tusharkhatod",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 72,
+    "priorityReason": "current Samsara EMEA and India recruiting program manager; stale source employer corrected; Bengaluru pipeline value",
+    "connectionNote": "Hi Tushar — your EMEA & India early-career recruiting at Samsara stood out. 2026 AI/ML grad seeking referral for Analyst or Growth roles. Open to connect?",
+    "initialDm": "Thanks, Tushar. I’m a 2026 AI/ML grad in Bengaluru hoping for a Samsara referral into Business Analyst, AI, or Growth Marketing roles. Proof: IoT-adjacent ops scale — 27 franchise deals in 6 months + Rs.2.75Cr pipeline from Rs.40K test. Referral or India early-career contact?",
+    "followUpDm": "Hi Tushar — follow-up on Samsara referral. I can share a one-page on ops + growth experiment results. Useful for India early-career reqs?",
+    "companyEdited": true,
+    "profileHeadline": "Senior Recruiting Program Manager - EMEA & India @ Samsara (NYSE: IOT)",
+    "profileLocation": "India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms he is now a Senior Recruiting Program Manager for EMEA and India at Samsara.",
+      "The source's Razorpay employer classification is stale and has been corrected.",
+      "Samsara's official careers site currently lists Bengaluru roles, but no aligned early-career requisition was confirmed."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_SAMSARA_EMEA_INDIA_RECRUITING_PROGRAM_MANAGER",
+      "note": "Valid current recruiter rerouted from stale Razorpay classification to Samsara."
+    },
+    "roleVerification": {
+      "title": "Samsara India early-career AI, analytics, or operations pipeline",
+      "result": "CURRENT_BENGALURU_PIPELINE_NO_ALIGNED_JUNIOR_REQ_CONFIRMED",
+      "url": "https://www.samsara.com/company/careers/roles",
+      "note": "Official site confirms active Bengaluru hiring, but visible aligned roles are senior; draft asks for the correct future early-career route.",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "liveRole": "Samsara India early-career AI, analytics, or operations pipeline — correct route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:19:13.168Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:thetechrecruiter01",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.931Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Hassan Aslam",
+    "title": "Recruiter (via RPO), sources Data/Marketing/Events roles",
+    "company": "Google",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "Digital Business Marketing Apprenticeship (24-month program, Hyderabad/Bengaluru/Gurugram/Mumbai) — listing. Also browse Bangalore listings.",
+    "profileUrl": "https://www.linkedin.com/in/thetechrecruiter01",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 67,
+    "priorityReason": "current sourcing contact; 2026 pipeline relevance; location mismatch handled truthfully",
+    "connectionNote": "Hi Hass — your Google sourcing across AI agents & marketing analytics stood out. 2026 AI/ML grad seeking referral for marketing apprenticeship or growth roles. Worth connecting?",
+    "initialDm": "Thanks, Hass. I’m graduating 2026 and hoping for a Google India referral — Digital Business Marketing Apprenticeship or Performance Marketing roles. Proof: Rs.40K → 150+ leads, 54% CPL cut, Rs.2.75Cr pipeline. Referral or right Google TA contact?",
+    "followUpDm": "Hi Hass — follow-up on Google marketing referral. Happy to share a one-page on analytics + automation work. Useful for apprenticeship reqs?",
+    "profileHeadline": "Talent Acquisition Manager and Sourcing Lead at Google via AlgoMarketing | Google Gen AI Leader Certified | AI agents and Boolean sourcing",
+    "profileLocation": "London, England, United Kingdom",
+    "profileFacts": [
+      "Current LinkedIn headline identifies Google work as via AlgoMarketing.",
+      "Profile emphasizes Google Gen AI certification, AI agents, Boolean sourcing, and great hires.",
+      "Profile is based in London, not India."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:41:37.343Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_RPO_CONTACT_LOCATION_MISMATCH",
+      "note": "Useful as a sourcing-route contact, but not presented as an India campus recruiter."
+    },
+    "roleVerification": {
+      "title": "Google India Digital Business Marketing Apprenticeship",
+      "result": "STALE_SPECIFIC_PROGRAM",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/",
+      "note": "The specific India marketing apprenticeship could not be confirmed on the current official Google Careers results. Draft asks for the correct India early-career sourcing route without citing the stale program.",
+      "verifiedAt": "2026-07-26T11:41:37.343Z"
+    },
+    "liveRole": "India early-career marketing/data pipeline — correct sourcing contact requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:14:25.377Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:dhruti-shah-a38a1aaa",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.942Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Dhruti Shah",
+    "title": "Talent Acquisition Specialist",
+    "company": "Zomato",
+    "tier": "Tier 3 — Indian tech/consumer (Razorpay, Zomato)",
+    "openRole": "Manager – Digital Marketing, Gurugram (not Bangalore — flag if location matters) — listing.",
+    "profileUrl": "https://www.linkedin.com/in/dhruti-shah-a38a1aaa",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 44,
+    "priorityReason": "current Zomato recruiter and official employee-referral route verified, but UAE-based with no confirmed India remit",
+    "connectionNote": "Hi Dhruti — your “one plate at a time” line + Eternal referral culture stood out. 2026 AI/ML grad seeking Zomato referral for BA or Growth roles. Open to connect?",
+    "initialDm": "Thanks, Dhruti. I’m a 2026 AI/ML grad and founder hoping for a Zomato/Eternal employee referral into Business Analyst or Performance Marketing roles. Proof: Rs.40K test → Rs.2.75Cr pipeline, 54% CPL cut in 14 days. Could you refer or point me to the right route?",
+    "followUpDm": "Hi Dhruti — follow-up on Zomato referral. I can share the one-page growth experiment behind the CPL cut. Worth it for analytics/growth reqs?",
+    "profileHeadline": "Talent Acquisition Specialist at Zomato",
+    "profileLocation": "United Arab Emirates",
+    "profileFacts": [
+      "Current LinkedIn profile confirms she is a Talent Acquisition Specialist at Zomato.",
+      "Her About section says Zomato is trying to change the world one plate at a time and links to the official careers page.",
+      "Her current location is the United Arab Emirates, and no India or Bengaluru recruiting remit is visible.",
+      "LinkedIn currently shows no recent posts, so the draft does not invent an activity-based hook."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T13:35:58.837Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_ZOMATO_RECRUITER_UAE_BASED",
+      "note": "Valid current recruiter and potential referral router, but secondary to India-based Zomato contacts because no India remit is visible."
+    },
+    "roleVerification": {
+      "title": "Eternal and Zomato employee-referral hiring route",
+      "result": "CURRENT_OFFICIAL_REFERRAL_ONLY_ROUTE_CONFIRMED_NO_SPECIFIC_REQ_CITED",
+      "url": "https://www.eternal.com/careers/",
+      "note": "The official Eternal careers page says it looks for exceptional people regardless of experience and accepts applications only through employee referrals. The draft asks for a truthful India referral route and cites no requisition.",
+      "verifiedAt": "2026-07-26T13:35:58.837Z"
+    },
+    "updatedAt": "2026-07-26T13:38:28.792Z",
+    "liveRole": "Zomato India early-career analytics or growth pipeline - official employee-referral route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:joannaaduran",
+    "channel": "LINKEDIN",
+    "status": "DRAFT_READY",
+    "addedAt": "2026-07-25T01:13:11.933Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Joanna Duran",
+    "title": "Senior Recruiter, Meta (broad marketing/ads/eng scope, largely US-based)",
+    "company": "Meta",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "Marketing Science Partner, India (Bangalore/Mumbai/Gurugram) — listing. Note: role requires 4+ years — position as a stretch application.",
+    "profileUrl": "https://www.linkedin.com/in/joannaaduran",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 38,
+    "priorityReason": "current Meta AI recruiter with broad functional exposure, but US-based and no confirmed India remit or aligned India requisition",
+    "connectionNote": "Hi Joanna — your Meta recruiting across AI, marketing & ads stood out. 2026 AI/ML grad seeking referral for Marketing Science or AI GTM roles. Worth connecting?",
+    "initialDm": "Thanks, Joanna. I’m graduating 2026 (India) and hoping for a Meta referral into Marketing Science Partner or AI GTM Strategist early-career paths. Proof: Rs.40K → Rs.2.75Cr pipeline, 54% CPL cut, Rs.6L+ ad spend managed. Referral or right global early-career contact?",
+    "followUpDm": "Hi Joanna — follow-up on Meta referral. Happy to share a one-page marketing science + growth proof doc. Useful for India-eligible roles?",
+    "profileHeadline": "Senior Recruiter @ Meta | AI | HR Professional | Talent Acquisition | DEI Advocate",
+    "profileLocation": "San Ramon, California, United States",
+    "profileFacts": [
+      "Current LinkedIn profile confirms she is a Senior Recruiter at Meta with an AI focus and more than nine years in talent acquisition.",
+      "Her profile says she has supported engineering, product and product design, marketing, ads, legal, finance, sales, and customer support teams.",
+      "Her current location is California, and no India recruiting remit is visible.",
+      "LinkedIn currently shows no recent posts, so the draft does not invent an activity-based hook."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T13:35:58.837Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_META_AI_RECRUITER_US_BASED",
+      "note": "Valid recruiter with broad cross-functional scope, but lower-priority for India routing until an India remit or globally eligible role is confirmed."
+    },
+    "roleVerification": {
+      "title": "Meta globally eligible early-career AI, analytics, or GTM pipeline",
+      "result": "CURRENT_META_CAREERS_SEARCH_NO_ALIGNED_INDIA_EARLY_CAREER_REQ_CONFIRMED",
+      "url": "https://www.metacareers.com/jobs",
+      "note": "Current official Meta Careers searches did not confirm an aligned India early-career requisition. No role ID or eligibility claim is used; the draft asks for the correct official channel.",
+      "verifiedAt": "2026-07-26T13:35:58.837Z"
+    },
+    "updatedAt": "2026-07-26T13:36:43.745Z",
+    "liveRole": "Meta globally eligible early-career AI, analytics, or GTM pipeline - correct official route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:tanvisaxena15",
+    "channel": "LINKEDIN",
+    "status": "ADVISORY_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.933Z",
+    "lastSeenAt": "2026-07-28T11:38:42.790Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Tanvi Saxena",
+    "title": "Microsoft, Gurugram",
+    "company": "Deriv",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "No confirmed live entry-level Marketing Analyst/Associate posting at search time — check Bengaluru listings / India listings.",
+    "profileUrl": "https://www.linkedin.com/in/tanvisaxena15",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 55,
+    "priorityReason": "current Deriv Head of TA with AI-first focus, but Dubai-based and no junior India role confirmed",
+    "connectionNote": "Hi Tanvi — your move from Microsoft to leading Deriv’s AI-first hiring stood out. 2026 AI/ML grad seeking referral for Analyst or AI GTM roles. Open to connect?",
+    "initialDm": "Thanks, Tanvi. I’m a 2026 AI/ML grad hoping for a Deriv referral into Business Analyst or AI GTM Strategist roles. Proof: built AI-assisted GTM systems — Rs.2.75Cr pipeline from Rs.40K, LLM workflow automation. Referral or right Deriv hiring contact?",
+    "followUpDm": "Hi Tanvi — follow-up on Deriv referral. I can share a one-page on AI-first GTM + analytics work. Worth it for Deriv’s AI careers route?",
+    "companyEdited": true,
+    "profileHeadline": "Head of Talent Acquisition at Deriv | Building AI-First Hiring Systems | Ex-Microsoft",
+    "profileLocation": "Dubai, United Arab Emirates",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she now leads Talent Acquisition at Deriv and is no longer at Microsoft.",
+      "Her visible headline highlights building AI-first hiring systems.",
+      "Deriv's official careers site describes AI roles across engineering, product teams, and business functions, but her Dubai location is outside the Bengaluru priority."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_SOURCE_COMPANY_STALE",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_DERIV_HEAD_OF_TA_DUBAI_CONFIRMED",
+      "note": "Strong AI-first recruiting leader, but the source's Microsoft classification is stale and no India remit is established."
+    },
+    "roleVerification": {
+      "title": "Deriv AI careers across engineering and business functions",
+      "result": "CURRENT_AI_CAREERS_PIPELINE_NO_JUNIOR_REQ_CONFIRMED",
+      "url": "https://careers.deriv.com/",
+      "note": "Deriv's official careers site confirms AI opportunities across product engineering and tech-minded business functions. No junior or India-specific requisition is cited.",
+      "verifiedAt": "2026-07-26T12:40:00.000Z"
+    },
+    "liveRole": "Deriv AI-first engineering or business-function pipeline — junior route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:35:28.107Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:neha-b-ab05a929",
+    "channel": "LINKEDIN",
+    "status": "ADVISORY_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.928Z",
+    "lastSeenAt": "2026-07-28T11:38:42.789Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Neha B.",
+    "title": "Senior Recruiter, Asia Pacific, McKinsey & Company",
+    "company": "ANSR",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Business Analyst — McKinsey Digital, Bengaluru — listing / careers search.",
+    "profileUrl": "https://www.linkedin.com/in/neha-b-ab05a929",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 45,
+    "priorityReason": "current ANSR GCC talent strategist in Bengaluru, but leadership-hiring focus and no aligned entry-level role",
+    "connectionNote": "Hi Neha — your GCC-building work at ANSR stood out. 2026 AI/ML grad in Bengaluru seeking referral for Analyst or AI GTM roles. Worth connecting?",
+    "initialDm": "Thanks, Neha. I’m graduating 2026 and hoping for an ANSR / GCC referral into Business Analyst or AI GTM Strategist roles for Bengaluru-based teams. Proof: founder + growth operator — Rs.2.75Cr pipeline, 500+ B2B clients. Referral or right GCC contact?",
+    "followUpDm": "Hi Neha — follow-up on ANSR/GCC referral. Happy to share a short GTM + ops proof doc. Useful for early-career GCC roles?",
+    "profileCheckedAt": "2026-07-25T01:43:00.000Z",
+    "profileEvidence": [
+      "Current company: ANSR",
+      "Talent Acquisition Strategist focused on leadership hiring and GCCs",
+      "Profile lists Ex-McKinsey & Co.",
+      "Bengaluru",
+      "Second-degree connection with mutual connection Sujit kumar"
+    ],
+    "contactVerification": {
+      "result": "CURRENT_ANSR_GCC_TALENT_STRATEGIST_CONFIRMED",
+      "note": "Useful Bengaluru GCC network contact, but the source's McKinsey classification and early-career assumption are stale."
+    },
+    "updatedAt": "2026-07-26T12:40:17.483Z",
+    "companyEdited": true,
+    "profileHeadline": "Talent Acquisition Strategist | Leadership Hiring | Building High-Impact GCCs | Ex-Citi, Ex-McKinsey",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "The authenticated LinkedIn profile confirms she now works at ANSR and is no longer at McKinsey.",
+      "Her visible scope is talent-acquisition strategy, leadership hiring, and building high-impact GCCs.",
+      "She is based in Bengaluru and has one visible mutual connection."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_SOURCE_COMPANY_STALE",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:55:00.000Z"
+    },
+    "roleVerification": {
+      "title": "ANSR and ANSR GCC careers",
+      "result": "CURRENT_GCC_JOB_PIPELINE_NO_ENTRY_LEVEL_REQ_CONFIRMED",
+      "url": "https://ansr.com/careers/",
+      "note": "ANSR's official careers page confirms a large GCC job marketplace and Bengaluru opportunities, but no entry-level requisition aligned to the candidate was confirmed.",
+      "verifiedAt": "2026-07-26T12:55:00.000Z"
+    },
+    "liveRole": "ANSR Bengaluru GCC AI, data, and growth pipeline — entry-level route requested",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:gaurav-jain-7aaa85a",
+    "channel": "LINKEDIN",
+    "status": "ADVISORY_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.926Z",
+    "lastSeenAt": "2026-07-28T11:38:42.789Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Gaurav Jain",
+    "title": "GenAI / HR Transformation / Digital, PwC",
+    "company": "PwC",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "Associate — Technology Consulting, Bengaluru, freshers welcome — Job ID 266325WD (apply via pwc.in/careers). Also check the Campus Careers page for Digital/Analytics Associate tracks.",
+    "profileUrl": "https://www.linkedin.com/in/gaurav-jain-7aaa85a",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 35,
+    "priorityReason": "current PwC practitioner but not verified as a recruiter; advisory contact only",
+    "connectionNote": "Hi Gaurav — your GenAI / HR transformation work at PwC stood out. 2026 AI/ML grad seeking referral for Associate Tech Consulting (266325WD). Open to connect?",
+    "initialDm": "Thanks, Gaurav. I’m a 2026 AI/ML grad hoping for a PwC referral into Associate — Technology Consulting, Bengaluru (freshers welcome). Proof: AI GTM operator — Rs.40K → Rs.2.75Cr pipeline, 54% CPL cut, LLM workflow builds. Referral or right contact for 266325WD?",
+    "followUpDm": "Hi Gaurav — follow-up on PwC Tech Consulting referral. I can share a one-page on GenAI-assisted GTM work. Worth sending for the Bengaluru associate req?",
+    "profileHeadline": "PwC | GenAI | HR Transformation | Digital Enablement | Automation | Change Management",
+    "profileLocation": "Gurugram, Haryana, India",
+    "profileFacts": [
+      "Current LinkedIn profile confirms PwC India.",
+      "Headline centers on GenAI, HR transformation, digital enablement, automation, and change management.",
+      "The visible profile does not identify him as a recruiter or talent-acquisition owner."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:44:43.158Z"
+    },
+    "contactVerification": {
+      "result": "CURRENT_NON_RECRUITER",
+      "note": "Retained as a possible advisory/network contact, but suppressed from the recruiter outreach queue."
+    },
+    "roleVerification": {
+      "title": "Associate - Technology Consulting, Bengaluru, 266325WD",
+      "result": "STALE_SPECIFIC_REQ",
+      "url": "https://www.pwc.in/careers/job-search.html",
+      "note": "The specific requisition could not be confirmed on PwC India’s current official careers portal. PwC currently publishes separate student/campus and experienced-career routes.",
+      "verifiedAt": "2026-07-26T11:44:43.158Z"
+    },
+    "liveRole": "PwC India student and campus roles — use official careers portal",
+    "updatedAt": "2026-07-26T12:14:26.883Z",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:nitasha-seth-998123135",
+    "channel": "LINKEDIN",
+    "status": "ADVISORY_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.945Z",
+    "lastSeenAt": "2026-07-28T11:38:42.792Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Nitasha Seth",
+    "title": "Lead, Marketing Strategy (India), Netflix",
+    "company": "Netflix",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/nitasha-seth-998123135",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 20,
+    "priorityReason": "current Netflix product practitioner, not a recruiter; advisory networking only",
+    "connectionNote": "Hi Nitasha — your Netflix acquisition + platform product work stood out. 2026 AI/ML grad seeking internal referral for Revenue Analytics Associate. Worth connecting?",
+    "initialDm": "Thanks, Nitasha. I’m graduating 2026 and hoping for an internal Netflix referral into Associate, APAC Revenue Analytics or Business Analyst roles. I’ve run growth analytics at founder scale — Rs.2.75Cr pipeline from Rs.40K, 54% CPL cut. Could you refer or point me to TA?",
+    "followUpDm": "Hi Nitasha — follow-up on Netflix referral. Happy to share a one-page revenue funnel case aligned to acquisition analytics. Useful?",
+    "profileHeadline": "Product Manager - Acquisition and Platform",
+    "profileLocation": "Los Gatos, California, United States",
+    "profileFacts": [
+      "Current LinkedIn profile identifies Nitasha Seth as a Netflix Product Manager for Acquisition and Platform.",
+      "No recruiting or talent-acquisition remit is visible.",
+      "The source's classification as a hiring contact is unsupported."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "contactVerification": {
+      "result": "NOT_A_RECRUITER_ADVISORY_ONLY",
+      "note": "Retain only as a product/acquisition practitioner contact; do not use recruiter messaging."
+    },
+    "roleVerification": {
+      "result": "NOT_APPLICABLE_CONTACT_SCOPE_MISMATCH",
+      "note": "No requisition is cited because the profile does not support recruiter routing.",
+      "verifiedAt": "2026-07-26T12:17:30.435Z"
+    },
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:19:13.379Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:arpitsingh17",
+    "channel": "LINKEDIN",
+    "status": "ADVISORY_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.944Z",
+    "lastSeenAt": "2026-07-28T11:38:42.792Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Arpit Singh",
+    "title": "recruits for Apple India, Bangalore (skews ML/engineering — relevance to marketing hiring uncertain)",
+    "company": "Apple",
+    "tier": "",
+    "openRole": "",
+    "profileUrl": "https://www.linkedin.com/in/arpitsingh17",
+    "sourceFile": "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md",
+    "sourceFiles": [
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 18,
+    "priorityReason": "Apple Bengaluru technical practitioner, but no recruiting remit; advisory networking only",
+    "connectionNote": "Hi Arpit — your Apple India recruiting work stood out. 2026 AI/ML grad seeking referral for Analyst or ops roles in Bengaluru. Open to connect?",
+    "initialDm": "Thanks, Arpit. I’m a 2026 AI/ML grad hoping for an Apple India referral into Business Analyst or operations/analytics early-career roles in Bengaluru. Proof: scaled 500+ B2B clients + 10K orders with tight ops systems. Referral or right Apple TA contact?",
+    "followUpDm": "Hi Arpit — follow-up on Apple referral. I can share ops-scale proof from my venture work. Worth it for Bengaluru early-career routes?",
+    "profileHeadline": "Hardware Systems Engineer @ Apple | Leading Product Bring-Up, Debug & Test Strategy",
+    "profileLocation": "Bengaluru, Karnataka, India",
+    "profileFacts": [
+      "Current LinkedIn profile identifies Arpit Singh as a Hardware Systems Engineer at Apple.",
+      "No recruiting or hiring remit is visible on the current profile.",
+      "The source's classification as a direct hiring contact is not supported."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T12:08:21.399Z"
+    },
+    "contactVerification": {
+      "result": "NOT_A_RECRUITER_ADVISORY_ONLY",
+      "note": "Do not use recruiter messaging; retain only as a possible technical networking contact."
+    },
+    "roleVerification": {
+      "result": "NOT_APPLICABLE_CONTACT_SCOPE_MISMATCH",
+      "note": "No role verification performed because the current profile does not support recruiter routing.",
+      "verifiedAt": "2026-07-26T12:08:21.399Z"
+    },
+    "updatedAt": "2026-07-26T12:14:26.594Z",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:athul-jayakumar-683562166",
+    "channel": "LINKEDIN",
+    "status": "STALE_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.927Z",
+    "lastSeenAt": "2026-07-28T11:38:42.789Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Athul Jayakumar",
+    "title": "Talent Acquisition Consultant, EY",
+    "company": "EY",
+    "tier": "Tier 1 — Big consulting (Deloitte, PwC, EY, McKinsey, BCG, Accenture)",
+    "openRole": "EY GDS Consulting – AI and DATA (most confirmed listings are Senior-level, 3+ yrs). Check EY's Student & Entry-Level Programs page (ey.com/en_in/careers/student-entry-level-programs) and filter careers.ey.com to \"Staff/Analyst\" level.",
+    "profileUrl": "https://www.linkedin.com/in/athul-jayakumar-683562166",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md",
+      "Linked In -Outreach -DM & IDs/Big4_MBB_FAANG_LinkedIn_Contacts.md"
+    ],
+    "priorityScore": 0,
+    "priorityReason": "stale EY employer classification",
+    "connectionNote": "Hi Athul — your EY GDS TA consulting work stood out. 2026 AI/ML grad seeking referral for entry-level AI/Data roles. Worth connecting?",
+    "initialDm": "Thanks, Athul. I’m graduating 2026 and hoping for an EY GDS referral into entry-level AI/Data or Business Analyst routes. Proof: Rs.40K → Rs.2.75Cr pipeline, LLM workflow automation, 54% CPL cut. Referral or right GDS contact?",
+    "followUpDm": "Hi Athul — follow-up on EY GDS referral. Happy to share a one-page AI + analytics proof doc. Useful for entry-level reqs?",
+    "profileHeadline": "Co-Founder at Future4 Global LLP | Ex-Nissan, EY, Hiyamee",
+    "profileLocation": "Kochi, Kerala, India",
+    "profileFacts": [
+      "Current LinkedIn headline identifies him as Co-Founder at Future4 Global LLP.",
+      "EY is explicitly listed as a former employer.",
+      "The source’s current EY Talent Acquisition Consultant classification is stale."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:44:43.158Z"
+    },
+    "contactVerification": {
+      "result": "STALE_EMPLOYER",
+      "note": "Suppressed from EY recruiter outreach because the current profile identifies a different employer and marks EY as former."
+    },
+    "roleVerification": {
+      "title": "EY GDS India entry-level AI and Data route",
+      "result": "CONTACT_NOT_CURRENT_FOR_EMPLOYER",
+      "url": "https://www.ey.com/en_in/careers/student-entry-level-programs",
+      "note": "No role is cited in outreach because the contact is no longer presented as an EY recruiter.",
+      "verifiedAt": "2026-07-26T11:44:43.158Z"
+    },
+    "liveRole": "Suppressed — source employer is stale",
+    "updatedAt": "2026-07-26T12:14:26.725Z",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  },
+  {
+    "id": "linkedin:suchetajain",
+    "channel": "LINKEDIN",
+    "status": "STALE_CONTACT",
+    "addedAt": "2026-07-25T01:13:11.934Z",
+    "lastSeenAt": "2026-07-28T11:38:42.791Z",
+    "sentAt": null,
+    "repliedAt": null,
+    "followUpSentAt": null,
+    "error": null,
+    "name": "Sucheta Jain",
+    "title": "apply directly and consider the job poster on LinkedIn, or Sucheta Jain (scope unconfirmed)",
+    "company": "Independent Consultant",
+    "tier": "Tier 2 — Big Tech (Google, Microsoft, Meta, Amazon, Salesforce, Adobe, IBM)",
+    "openRole": "Marketing Science Partner, India (Bangalore/Mumbai/Gurugram) — listing. Note: role requires 4+ years — position as a stretch application.",
+    "profileUrl": "https://www.linkedin.com/in/suchetajain",
+    "sourceFile": "Lead_Gen_Outreach_July2026.md",
+    "sourceFiles": [
+      "Lead_Gen_Outreach_July2026.md"
+    ],
+    "priorityScore": 0,
+    "priorityReason": "stale Meta classification; current independent consultant in the United States",
+    "connectionNote": "Hi Sucheta — your TA leadership background stood out. 2026 AI/ML grad seeking referral for Meta Marketing Science or Growth roles. Open to connect?",
+    "initialDm": "Thanks, Sucheta. I’m a 2026 AI/ML grad hoping for a referral into Meta India Marketing Science Partner or Performance Marketing early-career roles. Proof: Rs.40K → Rs.2.75Cr pipeline, 54% CPL cut. Referral or right Meta hiring contact?",
+    "followUpDm": "Hi Sucheta — follow-up on Meta referral. I can share a one-page marketing science proof doc. Worth it for India-eligible roles?",
+    "nameEdited": true,
+    "companyEdited": true,
+    "profileHeadline": "Talent Acquisition Leader",
+    "profileLocation": "San Francisco Bay Area",
+    "profileFacts": [
+      "The authenticated LinkedIn profile identifies Sucheta Jain as a Talent Acquisition Leader.",
+      "Her current employer is Independent Consultant, not Meta.",
+      "Her profile is based in the San Francisco Bay Area and does not establish an India-specific Meta recruiting remit."
+    ],
+    "profileVerification": {
+      "result": "CURRENT_PROFILE_CONFIRMED_SOURCE_CLASSIFICATION_STALE",
+      "source": "Authenticated LinkedIn profile",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "contactVerification": {
+      "result": "STALE_META_CLASSIFICATION",
+      "note": "Do not use this contact as a Meta India recruiter."
+    },
+    "roleVerification": {
+      "title": "Meta India marketing or early-career pipeline",
+      "result": "CONTACT_ROUTE_STALE_NO_ROLE_CITED",
+      "url": "https://www.metacareers.com/jobs",
+      "note": "The source's Meta routing claim is contradicted by the current profile. No requisition is cited.",
+      "verifiedAt": "2026-07-26T11:31:48.686Z"
+    },
+    "liveRole": "None — source contact classification is stale",
+    "connectionNoteEdited": true,
+    "initialDmEdited": true,
+    "followUpDmEdited": true,
+    "updatedAt": "2026-07-26T12:27:16.654Z",
+    "dmRewrittenAt": "2026-07-26T20:02:11.936Z"
+  }
+]

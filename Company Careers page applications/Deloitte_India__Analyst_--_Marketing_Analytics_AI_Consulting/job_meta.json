@@ -1,0 +1,53 @@
+{
+  "id": 46,
+  "company": "Deloitte India",
+  "role": "Analyst -- Marketing Analytics / AI Consulting",
+  "url": "https://jobs2.deloitte.com/in/en/search-results?keywords=marketing+analytics+AI",
+  "resolved_posting_url": "https://jobs2.deloitte.com/in/en/search-results?keywords=marketing+analytics+AI",
+  "resolved_title": "Analyst -- Marketing Analytics / AI Consulting",
+  "match_score": 0.0,
+  "platform": "generic",
+  "scrape_status": "fallback_metadata",
+  "scraped_at": "2026-06-14T06:15:19Z",
+  "location": "Bangalore / Hyderabad, India",
+  "salary": "10-16 LPA (Analyst) -> 20-30 LPA (Consultant, 2-3 years)",
+  "job_type": "AI + MarTech",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (10-16 LPA (Analyst) -> 20-30 LPA (Consultant, 2-3 years)) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Deloitte's CMO Advisory and Marketing Analytics practice works with Fortune 500 CMOs. Your financial modeling, competitive intelligence, and go-to-market experience maps directly. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:50.625311+00:00",
+  "job_id": 46,
+  "source": "career_page"
+}

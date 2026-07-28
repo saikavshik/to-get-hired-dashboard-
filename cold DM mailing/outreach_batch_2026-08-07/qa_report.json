@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "messages_checked": 50,
+  "unique_recipients": 50,
+  "unique_companies": 50,
+  "unique_subjects": 50,
+  "unique_bodies": 50,
+  "cv_path": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Latest VSaiKavshik_ATS_Polished_CV.pdf",
+  "cv_sha256": "6c5cbf25fd896ad369dee270ef20d495d580efe7c17a0a231f27cf050ad79984",
+  "issues": []
+}

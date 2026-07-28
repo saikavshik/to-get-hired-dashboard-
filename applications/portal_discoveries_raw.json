@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-06-21T12:43:17.587866+00:00",
+  "recency_days": 7,
+  "portal_hits": [],
+  "seeds": [
+    {
+      "company": "Accenture Song",
+      "role": "AI Marketing Strategist / GTM Consultant (Entry)",
+      "location": "Bangalore, India",
+      "salary": "13-22 LPA",
+      "url": "https://www.accenture.com/in-en/careers/jobsearch?jk=ai+marketing",
+      "source_portal": "career_page",
+      "notes": "Accenture Song GTM + AI marketing; 0-2 yrs B.Tech eligible.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "Databricks",
+      "role": "AI Implementation Associate / Marketing Technology Analyst",
+      "location": "Remote (India-eligible)",
+      "salary": "18-28 LPA",
+      "url": "https://www.databricks.com/company/careers/open-positions?department=Marketing",
+      "source_portal": "career_page",
+      "notes": "MarTech + AI lakehouse marketing; strong AI implementation fit.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "HubSpot",
+      "role": "AI Enablement Strategist / Marketing Automation Analyst",
+      "location": "Remote (India-eligible)",
+      "salary": "15-24 LPA",
+      "url": "https://www.hubspot.com/careers/jobs?q=ai+marketing",
+      "source_portal": "career_page",
+      "notes": "CRM + AI workflow implementation; HubSpot stack on CV.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "IBM India",
+      "role": "AI Implementation Consultant / watsonx Marketing Associate",
+      "location": "Bangalore, India",
+      "salary": "14-22 LPA",
+      "url": "https://www.ibm.com/careers/search?query=ai+marketing",
+      "source_portal": "career_page",
+      "notes": "watsonx + digital marketing transformation at analyst band.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "Salesforce India",
+      "role": "AI GTM Strategist / Marketing Cloud Implementation Analyst",
+      "location": "Hyderabad / Bangalore, India",
+      "salary": "16-26 LPA",
+      "url": "https://careers.salesforce.com/en/jobs/?search=ai+marketing",
+      "source_portal": "career_page",
+      "notes": "Futureforce / 0-2 yr tracks; AI + CRM implementation.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "Zoho Corporation",
+      "role": "AI Workflow Strategist / MarTech Implementation Analyst",
+      "location": "Chennai / Remote, India",
+      "salary": "12-20 LPA",
+      "url": "https://www.zohocorp.com/careers/",
+      "source_portal": "career_page",
+      "notes": "Zoho CRM + AI automation; product marketing implementation.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "Freshworks",
+      "role": "AI Marketing Implementation Associate",
+      "location": "Chennai / Bangalore, India",
+      "salary": "14-22 LPA",
+      "url": "https://careers.freshworks.com/jobs?query=marketing+ai",
+      "source_portal": "career_page",
+      "notes": "SaaS GTM + AI-native product marketing.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    },
+    {
+      "company": "Razorpay",
+      "role": "Growth AI Strategist / Performance Marketing Analyst",
+      "location": "Bangalore, India",
+      "salary": "15-24 LPA",
+      "url": "https://razorpay.com/jobs/?search=growth+marketing",
+      "source_portal": "career_page",
+      "notes": "Fintech growth + automation pipelines.",
+      "discovered_at": "2026-06-21T12:43:17.587720+00:00",
+      "recency_days": 7
+    }
+  ]
+}

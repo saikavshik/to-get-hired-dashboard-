@@ -1,0 +1,152 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: To Get Hired · Command Center
+        - heading "Overall Approach & Plan of Action" [level=1] [ref=e8]
+        - paragraph [ref=e9]: Every channel to schedule HR interviews — career pages, portals, LinkedIn DMs, cold email, references, and profile improvement — connected to your workspace results.
+      - generic [ref=e10]:
+        - generic [ref=e11]: SK
+        - generic [ref=e12]:
+          - strong [ref=e13]: V. Sai Kavshik
+          - text: AI GTM & Product Growth Operator · Bangalore
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: "122"
+          - generic [ref=e17]: Applications
+        - generic [ref=e18]:
+          - generic [ref=e19]: "31"
+          - generic [ref=e20]: Emails Sent
+        - generic [ref=e21]:
+          - generic [ref=e22]: "29"
+          - generic [ref=e23]: Primary Refs
+        - generic [ref=e24]:
+          - generic [ref=e25]: "41"
+          - generic [ref=e26]: Needs Human
+  - navigation [ref=e27]:
+    - generic [ref=e28]:
+      - button "Overview" [ref=e29] [cursor=pointer]
+      - button "Career Pages" [ref=e30] [cursor=pointer]
+      - button "Third-Party" [ref=e31] [cursor=pointer]
+      - button "LinkedIn DMs" [ref=e32] [cursor=pointer]
+      - button "Cold Email" [ref=e33] [cursor=pointer]
+      - button "References" [ref=e34] [cursor=pointer]
+      - button "Learning" [ref=e35] [cursor=pointer]
+      - button "Interview Prep" [ref=e36] [cursor=pointer]
+      - button "Tech Parks" [ref=e37] [cursor=pointer]
+  - main [ref=e38]:
+    - generic [ref=e39]:
+      - heading "Command Center Overview" [level=2] [ref=e40]
+      - paragraph [ref=e41]: "Unified view of every channel used to schedule HR interviews. Snapshot: 7/25/2026, 5:04:35 AM"
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: "122"
+          - generic [ref=e45]: Total Applications
+        - generic [ref=e46]:
+          - generic [ref=e47]: "68"
+          - generic [ref=e48]: Career Pages
+        - generic [ref=e49]:
+          - generic [ref=e50]: "54"
+          - generic [ref=e51]: Portal Apps
+        - generic [ref=e52]:
+          - generic [ref=e53]: "31"
+          - generic [ref=e54]: Emails Sent
+        - generic [ref=e55]:
+          - generic [ref=e56]: "29"
+          - generic [ref=e57]: Primary Refs
+        - generic [ref=e58]:
+          - generic [ref=e59]: "41"
+          - generic [ref=e60]: Needs Human
+        - generic [ref=e61]:
+          - generic [ref=e62]: "15"
+          - generic [ref=e63]: Cert Queue
+        - generic [ref=e64]:
+          - generic [ref=e65]: "100"
+          - generic [ref=e66]: MCQ Bank
+    - generic [ref=e67]:
+      - heading "Channel Health" [level=2] [ref=e68]
+      - paragraph [ref=e69]: Click a channel to drill down
+      - generic [ref=e70]:
+        - button "Career Pages 68 Direct company applications" [ref=e71] [cursor=pointer]:
+          - heading "Career Pages" [level=3] [ref=e72]
+          - generic [ref=e74]: "68"
+          - generic [ref=e75]: Direct company applications
+        - button "Third-Party Platforms 54 Naukri, Indeed, Wellfound…" [ref=e76] [cursor=pointer]:
+          - heading "Third-Party Platforms" [level=3] [ref=e77]
+          - generic [ref=e79]: "54"
+          - generic [ref=e80]: Naukri, Indeed, Wellfound…
+        - button "LinkedIn DMs 1851 Connection requests & InMail" [ref=e81] [cursor=pointer]:
+          - heading "LinkedIn DMs" [level=3] [ref=e82]
+          - generic [ref=e84]: "1851"
+          - generic [ref=e85]: Connection requests & InMail
+        - button "Cold Email 31 Meet Method outreach" [ref=e86] [cursor=pointer]:
+          - heading "Cold Email" [level=3] [ref=e87]
+          - generic [ref=e89]: "31"
+          - generic [ref=e90]: Meet Method outreach
+        - button "References 232 Primary + secondary reference pool" [ref=e91] [cursor=pointer]:
+          - heading "References" [level=3] [ref=e92]
+          - generic [ref=e94]: "232"
+          - generic [ref=e95]: Primary + secondary reference pool
+        - button "Learning 15 Certs, CV, skills" [ref=e96] [cursor=pointer]:
+          - heading "Learning" [level=3] [ref=e97]
+          - generic [ref=e99]: "15"
+          - generic [ref=e100]: Certs, CV, skills
+    - generic [ref=e101]:
+      - heading "Linked Dashboards & Tools" [level=2] [ref=e102]
+      - paragraph [ref=e103]: Sibling apps in the To Get Hired workspace
+      - link "Next.js Applications Dashboard applications/db_snapshot command center →" [ref=e104] [cursor=pointer]:
+        - /url: http://localhost:3000
+        - generic [ref=e105]:
+          - strong [ref=e106]: Next.js Applications Dashboard
+          - generic [ref=e107]: applications/db_snapshot command center
+        - generic [ref=e108]: →
+      - link "Cold Email Dashboard (Meet Method) Email builder + tracker CRM →" [ref=e109] [cursor=pointer]:
+        - /url: http://localhost:5174/
+        - generic [ref=e110]:
+          - strong [ref=e111]: Cold Email Dashboard (Meet Method)
+          - generic [ref=e112]: Email builder + tracker CRM
+        - generic [ref=e113]: →
+      - link "Job Leads June 2026 Interactive job leads canvas →" [ref=e114] [cursor=pointer]:
+        - /url: ../job-leads-june2026.html
+        - generic [ref=e115]:
+          - strong [ref=e116]: Job Leads June 2026
+          - generic [ref=e117]: Interactive job leads canvas
+        - generic [ref=e118]: →
+      - link "Apply Bot Semi-automated application pipeline →" [ref=e119] [cursor=pointer]:
+        - /url: ../apply-bot/
+        - generic [ref=e120]:
+          - strong [ref=e121]: Apply Bot
+          - generic [ref=e122]: Semi-automated application pipeline
+        - generic [ref=e123]: →
+      - link "Tech Parks Matrix (consolidated.md) Sriram Mama referral map →" [ref=e124] [cursor=pointer]:
+        - /url: ../consolidated.md
+        - generic [ref=e125]:
+          - strong [ref=e126]: Tech Parks Matrix (consolidated.md)
+          - generic [ref=e127]: Sriram Mama referral map
+        - generic [ref=e128]: →
+    - generic [ref=e129]:
+      - heading "More Channels (Brainstorm)" [level=2] [ref=e130]
+      - paragraph [ref=e131]: Future or supplementary approaches
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - heading "Recruiter agencies" [level=3] [ref=e134]
+          - paragraph [ref=e136]: Top Bangalore agencies TBD
+        - generic [ref=e137]:
+          - heading "Campus / alumni networks" [level=3] [ref=e138]
+          - paragraph [ref=e140]: Tied to References vertical
+        - generic [ref=e141]:
+          - heading "Hackathons / Unstop" [level=3] [ref=e142]
+          - paragraph [ref=e144]: Visibility + learning
+        - generic [ref=e145]:
+          - heading "Twitter/X personal brand" [level=3] [ref=e146]
+          - paragraph [ref=e148]: Optional channel
+        - generic [ref=e149]:
+          - heading "Portfolio / case studies" [level=3] [ref=e150]
+          - paragraph [ref=e152]: QD Prints + QD & Co GTM work
+  - contentinfo [ref=e153]:
+    - text: "Overall Approach Dashboard · Snapshot: 7/25/2026, 5:04:35 AM ·"
+    - link "Cold Email" [ref=e154] [cursor=pointer]:
+      - /url: http://localhost:5174
+    - text: ·
+    - link "Next.js Dashboard" [ref=e155] [cursor=pointer]:
+      - /url: http://localhost:3000

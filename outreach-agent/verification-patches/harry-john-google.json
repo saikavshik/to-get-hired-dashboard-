@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Talent acquisition manager at Google | Ex-HR at Microsoft",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms he is a Talent Acquisition Manager at Google in Bengaluru.",
+    "His About section says he specializes in identifying and engaging candidates through innovative sourcing strategies.",
+    "His featured and recent post describes founder demand for Power BI dashboards, Excel automation, UX/UI, marketing analytics and data analytics.",
+    "He has prior HR experience at Microsoft and describes more than 15 years across talent acquisition and HR."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and visible activity",
+    "verifiedAt": "2026-07-26T13:28:58.791Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_GOOGLE_BENGALURU_TA_MANAGER_CONFIRMED",
+    "note": "Direct Bengaluru recruiting manager with a visible analytics and founder-demand hook."
+  },
+  "roleVerification": {
+    "title": "Google Bengaluru university-graduate and early-career pipeline",
+    "result": "CURRENT_EARLY_CAREER_SEARCH_NO_ALIGNED_LIVE_REQ_CONFIRMED",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India",
+    "note": "Google Careers currently shows Bengaluru early-career and university-graduate roles, including hardware, networking and PhD software-engineering openings. None matches the candidate's confirmed qualifications closely enough to cite. The old Digital Business Marketing Apprenticeship remains omitted.",
+    "verifiedAt": "2026-07-26T13:28:58.791Z"
+  },
+  "liveRole": "Google Bengaluru early-career AI, analytics, operations or commercial pipeline - correct job family requested",
+  "connectionNote": "Hi Harry - your post on demand for Power BI, automation and marketing analytics stood out. I'm a 2026 AI/ML grad and founder exploring Google Bengaluru early-career roles. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Harry - your note that founders are actively seeking Power BI, Excel automation and marketing/data analytics talent caught my eye. I'm a 2026 AI/ML grad and founder; I built a Rs 2.75Cr pipeline from Rs 40K using analytics. Google Careers has live Bengaluru early-career roles, but none aligned that I can verify. Which job family or alert should I follow?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Harry: I can share a one-page proof sheet combining Python/AI projects with dashboarding and a Rs 2.75Cr growth case. Since no aligned role is live, which Google Bengaluru job family or early-career alert should I monitor?",
+  "followUpDmEdited": true,
+  "priorityScore": 92,
+  "priorityReason": "current Google Bengaluru TA manager; visible analytics demand; verified early-career search; strong AI and commercial evidence"
+}

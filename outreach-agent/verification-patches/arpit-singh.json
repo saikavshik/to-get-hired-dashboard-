@@ -1,0 +1,31 @@
+{
+  "profileHeadline": "Hardware Systems Engineer @ Apple | Leading Product Bring-Up, Debug & Test Strategy",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "Current LinkedIn profile identifies Arpit Singh as a Hardware Systems Engineer at Apple.",
+    "No recruiting or hiring remit is visible on the current profile.",
+    "The source's classification as a direct hiring contact is not supported."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:08:21.399Z"
+  },
+  "contactVerification": {
+    "result": "NOT_A_RECRUITER_ADVISORY_ONLY",
+    "note": "Do not use recruiter messaging; retain only as a possible technical networking contact."
+  },
+  "roleVerification": {
+    "result": "NOT_APPLICABLE_CONTACT_SCOPE_MISMATCH",
+    "note": "No role verification performed because the current profile does not support recruiter routing.",
+    "verifiedAt": "2026-07-26T12:08:21.399Z"
+  },
+  "connectionNote": "Hi Arpit — your Apple hardware-systems work across product bring-up, debug and test strategy stood out. I’m a 2026 AI/ML grad in Bengaluru. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Arpit — your product bring-up, debug and test strategy work at Apple caught my eye. I’m a 2026 AI/ML grad in Bengaluru exploring applied AI in engineering operations. I know you’re a hardware engineer, not a recruiter; I’d value one candid question: which technical skills or projects make an early-career profile credible for Apple India hardware or AI teams?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Arpit: I can share a one-page AI/ML project snapshot if useful. From an engineer’s perspective, what proof would make an early-career Apple India candidate worth an internal conversation?",
+  "followUpDmEdited": true,
+  "priorityScore": 18,
+  "priorityReason": "Apple Bengaluru technical practitioner, but no recruiting remit; advisory networking only"
+}

@@ -1,0 +1,3 @@
+[2026-06-14T06:17:51Z] start id=60 platform=workday url=https://apply.deloitte.com/careers/SearchJobs/Management%20Consulting
+[2026-06-14T06:18:00Z] listing links found: 84
+[2026-06-14T06:18:00Z] best match score=6.0 url=https://apply.deloitte.com/en_US/careers/JobDetail/Junior-Financial-Management-Consultant/353475

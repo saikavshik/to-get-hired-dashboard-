@@ -1,0 +1,968 @@
+[
+  {
+    "job_id": 17,
+    "company": "Amazon (Canada)",
+    "role": "Marketing Manager / Digital Marketing Analyst",
+    "status": "needs_human",
+    "apply_url": "https://amazon.jobs/en/search?base_query=marketing&loc_query=Toronto",
+    "latest_listing_title": "Marketing Manager, Marketing & Program, Amazon Business",
+    "latest_listing_url": "https://amazon.jobs/en/jobs/10439965/marketing-manager-marketing-program-amazon-business",
+    "blocker": "Login/account gate requires user",
+    "last_steps": [
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_17_Marketing_Manager_Marketing_Program.png",
+      "submit_skipped:login_page",
+      "submit_failed:None",
+      "screenshot:apply_17_Marketing_Manager_Marketing_Program.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_Canada__Marketing_Manager_Digital_Marketing_Analyst\\pre_submit_17_Marketing_Manager_Marketing_Program.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_Canada__Marketing_Manager_Digital_Marketing_Analyst\\apply_17_Marketing_Manager_Marketing_Program.png"
+    ],
+    "next_action": "User sign in to the employer portal, then rerun apply-bot with --use-profile or complete final submit manually."
+  },
+  {
+    "job_id": 23,
+    "company": "Amazon (Prague)",
+    "role": "Digital Marketing Analyst / Growth Associate",
+    "status": "needs_human",
+    "apply_url": "https://amazon.jobs/en/search?base_query=marketing&loc_query=Prague",
+    "latest_listing_title": "Sr. Marketing Manager, Growth Marketing",
+    "latest_listing_url": "https://amazon.jobs/en/jobs/10448113/sr-marketing-manager-growth-marketing",
+    "blocker": "Login/account gate requires user",
+    "last_steps": [
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_23_Sr_Marketing_Manager_Growth_Marketing.png",
+      "submit_skipped:login_page",
+      "submit_failed:None",
+      "screenshot:apply_23_Sr_Marketing_Manager_Growth_Marketing.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_Prague__Digital_Marketing_Analyst_Growth_Associate\\pre_submit_23_Sr_Marketing_Manager_Growth_Marketing.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_Prague__Digital_Marketing_Analyst_Growth_Associate\\apply_23_Sr_Marketing_Manager_Growth_Marketing.png"
+    ],
+    "next_action": "User sign in to the employer portal, then rerun apply-bot with --use-profile or complete final submit manually."
+  },
+  {
+    "job_id": 10,
+    "company": "Amazon (USA)",
+    "role": "Marketing Manager / Growth Analyst (Amazon Ads)",
+    "status": "needs_human",
+    "apply_url": "https://amazon.jobs/en/search?base_query=marketing+growth&loc_query=Seattle",
+    "latest_listing_title": "Growth Marketing Manager, Amazon Fashion",
+    "latest_listing_url": "https://amazon.jobs/en/jobs/10464530/growth-marketing-manager-amazon-fashion",
+    "blocker": "Login/account gate requires user",
+    "last_steps": [
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_10_Growth_Marketing_Manager_Amazon_Fashion.png",
+      "submit_skipped:login_page",
+      "submit_failed:None",
+      "screenshot:apply_10_Growth_Marketing_Manager_Amazon_Fashion.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_USA__Marketing_Manager_Growth_Analyst_Amazon_Ads\\pre_submit_10_Growth_Marketing_Manager_Amazon_Fashion.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_USA__Marketing_Manager_Growth_Analyst_Amazon_Ads\\apply_10_Growth_Marketing_Manager_Amazon_Fashion.png"
+    ],
+    "next_action": "User sign in to the employer portal, then rerun apply-bot with --use-profile or complete final submit manually."
+  },
+  {
+    "job_id": 4010,
+    "company": "Google",
+    "role": "Strategy and Operations Senior Associate, APAC, Commercial Deals",
+    "status": "needs_human",
+    "apply_url": "https://careers.google.com/jobs/results/89712759389725382-strategy-and-operations-senior-associate/",
+    "latest_listing_title": "Strategy and Operations Senior Associate, APAC, Commercial Deals",
+    "latest_listing_url": "https://careers.google.com/jobs/results/89712759389725382-strategy-and-operations-senior-associate/",
+    "blocker": "Login/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_4010_Strategy_and_Operations_Senior_Associate.png",
+      "submit_skipped:login_page",
+      "submit_failed:None",
+      "screenshot:apply_4010_Strategy_and_Operations_Senior_Associate.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Google__Strategy_and_Operations_Senior_Associate_APAC_Commercial_Deals\\pre_submit_4010_Strategy_and_Operations_Senior_Associate.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Google__Strategy_and_Operations_Senior_Associate_APAC_Commercial_Deals\\apply_4010_Strategy_and_Operations_Senior_Associate.png"
+    ],
+    "next_action": "User sign in to the employer portal, then rerun apply-bot with --use-profile or complete final submit manually."
+  },
+  {
+    "job_id": 50,
+    "company": "Intuit India",
+    "role": "Growth Marketing Manager / Product Marketing Analyst",
+    "status": "needs_human",
+    "apply_url": "https://jobs.intuit.com/search-jobs/marketing+growth/india",
+    "latest_listing_title": "Fall 2026: Product Marketing and Partnerships Strategy Co-op (8-months) Toronto, Canada",
+    "latest_listing_url": "https://jobs.intuit.com/job/toronto/fall-2026-product-marketing-and-partnerships-strategy-co-op-8-months/27595/97231134912",
+    "blocker": "Login/account gate requires user",
+    "last_steps": [
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_50_Fall_2026_Product_Marketing_and_Partner.png",
+      "submit_skipped:login_page",
+      "submit_failed:None",
+      "screenshot:apply_50_Fall_2026_Product_Marketing_and_Partner.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Intuit_India__Growth_Marketing_Manager_Product_Marketing_Analyst\\pre_submit_50_Fall_2026_Product_Marketing_and_Partner.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Intuit_India__Growth_Marketing_Manager_Product_Marketing_Analyst\\apply_50_Fall_2026_Product_Marketing_and_Partner.png"
+    ],
+    "next_action": "User sign in to the employer portal, then rerun apply-bot with --use-profile or complete final submit manually."
+  },
+  {
+    "job_id": 3001,
+    "company": "AlgoSec",
+    "role": "GTM Engineer, India",
+    "status": "needs_human",
+    "apply_url": "https://revpath.dealhub.io/jobs/473569582/apply",
+    "latest_listing_title": "GTM Engineer, India",
+    "latest_listing_url": "https://revpath.dealhub.io/jobs/473569582/apply",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_3001_GTM_Engineer_India.png",
+      "submit_failed:None",
+      "screenshot:apply_3001_GTM_Engineer_India.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\AlgoSec__GTM_Engineer_India\\pre_submit_3001_GTM_Engineer_India.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\AlgoSec__GTM_Engineer_India\\pre_submit_3001_Go-to-Market_Engineer_-_Gurgaon_India.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\AlgoSec__GTM_Engineer_India\\apply_3001_GTM_Engineer_India.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\AlgoSec__GTM_Engineer_India\\apply_3001_Go-to-Market_Engineer_-_Gurgaon_India.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 4011,
+    "company": "Amazon",
+    "role": "Field Developer Marketing Manager, AWS Developer Experience",
+    "status": "needs_human",
+    "apply_url": "https://www.amazon.jobs/pt/jobs/10432593/field-developer-marketing-manager-aws-developer-experience-aws-developer-experience",
+    "latest_listing_title": "Field Developer Marketing Manager, AWS Developer Experience",
+    "latest_listing_url": "https://www.amazon.jobs/pt/jobs/10432593/field-developer-marketing-manager-aws-developer-experience-aws-developer-experience",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_4011_Field_Developer_Marketing_Manager_AWS_D.png",
+      "submitted:css:button[type=\"submit\"]",
+      "screenshot:apply_4011_Field_Developer_Marketing_Manager_AWS_D.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Field_Developer_Marketing_Manager_AWS_Developer_Experience\\pre_submit_4011_Field_Developer_Marketing_Manager_AWS_D.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Field_Developer_Marketing_Manager_AWS_Developer_Experience\\apply_4011_Field_Developer_Marketing_Manager_AWS_D.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 4012,
+    "company": "Amazon",
+    "role": "Growth Marketing Manager, Amazon Fashion",
+    "status": "needs_human",
+    "apply_url": "https://www.amazon.jobs/en/jobs/10464530/growth-marketing-manager-amazon-fashion",
+    "latest_listing_title": "Growth Marketing Manager, Amazon Fashion",
+    "latest_listing_url": "https://www.amazon.jobs/en/jobs/10464530/growth-marketing-manager-amazon-fashion",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_4012_Growth_Marketing_Manager_Amazon_Fashion.png",
+      "submitted:css:button[type=\"submit\"]",
+      "screenshot:apply_4012_Growth_Marketing_Manager_Amazon_Fashion.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Growth_Marketing_Manager_Amazon_Fashion\\pre_submit_4012_Growth_Marketing_Manager_Amazon_Fashion.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Growth_Marketing_Manager_Amazon_Fashion\\pre_submit_4012_Outbound_Marketing_Manager_Prime_Video.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Growth_Marketing_Manager_Amazon_Fashion\\apply_4012_Growth_Marketing_Manager_Amazon_Fashion.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Amazon__Growth_Marketing_Manager_Amazon_Fashion\\apply_4012_Outbound_Marketing_Manager_Prime_Video.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 38,
+    "company": "Amazon India",
+    "role": "Marketing Manager -- Performance & Growth (AWS / Prime / Amazon Ads)",
+    "status": "needs_human",
+    "apply_url": "https://amazon.jobs/en/search?base_query=marketing+growth+performance&loc_query=Bangalore",
+    "latest_listing_title": "Sr. Performance Marketing Mgr, Veeqo",
+    "latest_listing_url": "https://amazon.jobs/en/jobs/10462406/sr-performance-marketing-mgr-veeqo",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_38_Sr_Performance_Marketing_Mgr_Veeqo.png",
+      "submitted:css:button[type=\"submit\"]",
+      "screenshot:apply_38_Sr_Performance_Marketing_Mgr_Veeqo.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_India__Marketing_Manager_--_Performance_Growth_AWS_Prime_Amazon_Ads\\pre_submit_38_Sr_Performance_Marketing_Mgr_Veeqo.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Amazon_India__Marketing_Manager_--_Performance_Growth_AWS_Prime_Amazon_Ads\\apply_38_Sr_Performance_Marketing_Mgr_Veeqo.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 3003,
+    "company": "CredHive",
+    "role": "Founder's Office - GTM",
+    "status": "needs_human",
+    "apply_url": "https://revpath.dealhub.io/jobs/507153347/apply",
+    "latest_listing_title": "Founder's Office - GTM",
+    "latest_listing_url": "https://revpath.dealhub.io/jobs/507153347/apply",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_3003_Founder_s_Office_-_GTM.png",
+      "submit_failed:None",
+      "screenshot:apply_3003_Founder_s_Office_-_GTM.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\CredHive__Founders_Office_-_GTM\\pre_submit_3003_Founder_s_Office_-_GTM.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\CredHive__Founders_Office_-_GTM\\apply_3003_Founder_s_Office_-_GTM.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 55,
+    "company": "Deloitte India",
+    "role": "Growth Strategy Analyst",
+    "status": "needs_human",
+    "apply_url": "https://apply.deloitte.com/careers/SearchJobs/Growth%20Strategy",
+    "latest_listing_title": "Consultant, Strategy, Growth, and Transformation",
+    "latest_listing_url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultant-Strategy-Growth-and-Transformation/358107",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_55_Consultant_Strategy_Growth_and_Transf.png",
+      "submit_failed:None",
+      "screenshot:apply_55_Consultant_Strategy_Growth_and_Transf.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Growth_Strategy_Analyst\\pre_submit_55_Consultant_Strategy_Growth_and_Transf.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Growth_Strategy_Analyst\\apply_55_Consultant_Strategy_Growth_and_Transf.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 57,
+    "company": "Deloitte India",
+    "role": "Management Consultant Analyst",
+    "status": "needs_human",
+    "apply_url": "https://apply.deloitte.com/careers/SearchJobs/Management%20Consulting",
+    "latest_listing_title": "Delivery Consultant, Technical Change Management",
+    "latest_listing_url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-Technical-Change-Management/356230",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_57_Delivery_Consultant_Technical_Change_Ma.png",
+      "submit_failed:None",
+      "screenshot:apply_57_Delivery_Consultant_Technical_Change_Ma.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Management_Consultant_Analyst\\pre_submit_57_Delivery_Consultant_Technical_Change_Ma.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Management_Consultant_Analyst\\apply_57_Delivery_Consultant_Technical_Change_Ma.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 59,
+    "company": "Deloitte India",
+    "role": "AI & Data Analyst -- USI Practice",
+    "status": "needs_human",
+    "apply_url": "https://apply.deloitte.com/careers/SearchJobs/?3_57_3=7601&3_65_3=1050",
+    "latest_listing_title": "AI & Data Analyst -- USI Practice",
+    "latest_listing_url": "https://apply.deloitte.com/careers/SearchJobs/?3_57_3=7601&3_65_3=1050",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_59_AI_Data_Analyst_--_USI_Practice.png",
+      "submitted:css:button[type=\"submit\"]",
+      "screenshot:apply_59_AI_Data_Analyst_--_USI_Practice.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__AI_Data_Analyst_--_USI_Practice\\pre_submit_59_AI_Data_Analyst_--_USI_Practice.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__AI_Data_Analyst_--_USI_Practice\\apply_59_AI_Data_Analyst_--_USI_Practice.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 60,
+    "company": "Deloitte India",
+    "role": "Technology Consulting Analyst",
+    "status": "needs_human",
+    "apply_url": "https://apply.deloitte.com/careers/SearchJobs/Technology%20Consulting",
+    "latest_listing_title": "Manager, Oracle Implementation - Tax Technology Consulting",
+    "latest_listing_url": "https://apply.deloitte.com/en_US/careers/JobDetail/Manager-Oracle-Implementation-Tax-Technology-Consulting/350497",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_60_Manager_Oracle_Implementation_-_Tax_Tec.png",
+      "submit_failed:None",
+      "screenshot:apply_60_Manager_Oracle_Implementation_-_Tax_Tec.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Technology_Consulting_Analyst\\pre_submit_60_Manager_Oracle_Implementation_-_Tax_Tec.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Deloitte_India__Technology_Consulting_Analyst\\apply_60_Manager_Oracle_Implementation_-_Tax_Tec.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 31,
+    "company": "Freshworks",
+    "role": "Specialist - Marketing Operations",
+    "status": "needs_human",
+    "apply_url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Freshworks/publication/c3e2e4f8-904c-4dfc-b35d-2ffcba0494de?dcr_ci=Freshworks",
+    "latest_listing_title": "Specialist - Marketing Operations",
+    "latest_listing_url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Freshworks/publication/c3e2e4f8-904c-4dfc-b35d-2ffcba0494de?dcr_ci=Freshworks",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_31_Specialist_-_Marketing_Operations.png",
+      "submit_failed:None",
+      "screenshot:apply_31_Specialist_-_Marketing_Operations.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Freshworks__Growth_Marketing_Associate_Marketing_Analytics_Analyst\\pre_submit_31_Specialist_-_Marketing_Operations.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Freshworks__Growth_Marketing_Associate_Marketing_Analytics_Analyst\\pre_submit_31_Growth_Marketing_Associate_Marketing_A.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Freshworks__Growth_Marketing_Associate_Marketing_Analytics_Analyst\\apply_31_Specialist_-_Marketing_Operations.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Freshworks__Growth_Marketing_Associate_Marketing_Analytics_Analyst\\apply_31_Growth_Marketing_Associate_Marketing_A.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 4009,
+    "company": "Google",
+    "role": "Sales Operations Senior Associate",
+    "status": "needs_human",
+    "apply_url": "https://careers.google.com/jobs/results/106357561547989702-sales-operations-senior-associate/",
+    "latest_listing_title": "Sales Operations Senior Associate",
+    "latest_listing_url": "https://careers.google.com/jobs/results/106357561547989702-sales-operations-senior-associate/",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_4009_Sales_Operations_Senior_Associate.png",
+      "submit_failed:None",
+      "screenshot:apply_4009_Sales_Operations_Senior_Associate.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Google__Sales_Operations_Senior_Associate\\pre_submit_4009_Sales_Operations_Senior_Associate.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Google__Sales_Operations_Senior_Associate\\apply_4009_Sales_Operations_Senior_Associate.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 3002,
+    "company": "Granicus",
+    "role": "Associate AI Solutions Advisor",
+    "status": "needs_human",
+    "apply_url": "https://careers-granicus.icims.com/jobs/10227/associate-ai-solutions-advisor/job",
+    "latest_listing_title": "Associate AI Solutions Advisor",
+    "latest_listing_url": "https://careers-granicus.icims.com/jobs/10227/associate-ai-solutions-advisor/job",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_3002_Associate_AI_Solutions_Advisor.png",
+      "submit_failed:Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"submit\\\"]\").first\n    - locator resolved to <input disabled value=\"Next\" type=\"submit\" id=\"enterEmailSubmitButton\" class=\"iCIMS_PrimaryButton gdprAnswerSubmitButton\"/>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    9 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 500ms\n",
+      "screenshot:apply_3002_Associate_AI_Solutions_Advisor.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Granicus__Associate_AI_Solutions_Advisor\\pre_submit_3002_Associate_AI_Solutions_Advisor.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Granicus__Associate_AI_Solutions_Advisor\\apply_3002_Associate_AI_Solutions_Advisor.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 4014,
+    "company": "KPMG India",
+    "role": "Analyst - Digital Strategy: Industry 4.0 and Emerging Tech",
+    "status": "needs_human",
+    "apply_url": "https://builtin.com/job/analyst-digital-strategy-industry-4-0-and-emerging-tech-blockchain-ai-iot-cloud-etc-digital-enterprise/9623334",
+    "latest_listing_title": "Analyst - Digital Strategy: Industry 4.0 and Emerging Tech",
+    "latest_listing_url": "https://builtin.com/job/analyst-digital-strategy-industry-4-0-and-emerging-tech-blockchain-ai-iot-cloud-etc-digital-enterprise/9623334",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_4014_Analyst_-_Digital_Strategy_Industry_4_0.png",
+      "submit_failed:None",
+      "screenshot:apply_4014_Analyst_-_Digital_Strategy_Industry_4_0.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\KPMG_India__Analyst_-_Digital_Strategy_Industry_40_and_Emerging_Tech\\pre_submit_4014_Analyst_-_Digital_Strategy_Industry_4_0.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\KPMG_India__Analyst_-_Digital_Strategy_Industry_40_and_Emerging_Tech\\apply_4014_Analyst_-_Digital_Strategy_Industry_4_0.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 9,
+    "company": "Meta (USA)",
+    "role": "Marketing Science Analyst / Growth Marketing",
+    "status": "needs_human",
+    "apply_url": "https://www.metacareers.com/jobs/?q=marketing+science+analyst",
+    "latest_listing_title": "Marketing Science Analyst / Growth Marketing",
+    "latest_listing_url": "https://www.metacareers.com/jobs/?q=marketing+science+analyst",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_9_Marketing_Science_Analyst_Growth_Marke.png",
+      "submit_failed:None",
+      "screenshot:apply_9_Marketing_Science_Analyst_Growth_Marke.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Meta_USA__Marketing_Science_Analyst_Growth_Marketing\\pre_submit_9_Marketing_Science_Analyst_Growth_Marke.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Meta_USA__Marketing_Science_Analyst_Growth_Marketing\\apply_9_Marketing_Science_Analyst_Growth_Marke.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 4002,
+    "company": "OpenAI",
+    "role": "Growth Marketing, Creative System and Optimization",
+    "status": "needs_human",
+    "apply_url": "https://openai.com/careers/growth-marketing-creative-system-and-optimization-san-francisco/",
+    "latest_listing_title": "Growth Marketing, Creative System and Optimization",
+    "latest_listing_url": "https://jobs.ashbyhq.com/openai/02ee1352-9c8f-4efc-8127-d8f4eaed4474/application",
+    "blocker": "Ashby anti-spam gate after submit attempt",
+    "last_steps": [
+      "live_checked:Growth Marketing, Creative System and Optimization on OpenAI/Ashby",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "form_filled:legal name, preferred name, email, phone, location, start date, US work authorization, visa sponsorship, US office cadence, additional information, arbitration acknowledgement, certification checkbox",
+      "pre_submit_screenshot:pre_submit_4002_OpenAI_Growth_Marketing_Creative_ready.png",
+      "submit_attempted:Ashby ApiSubmitMultipleFormsAction returned page-level spam flag",
+      "screenshot:submitted_or_blocked_4002_OpenAI_Growth_Marketing_Creative.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Growth_Marketing_Creative_System_and_Optimization\\pre_submit_4002_OpenAI_Growth_Marketing_Creative_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Growth_Marketing_Creative_System_and_Optimization\\submitted_or_blocked_4002_OpenAI_Growth_Marketing_Creative.png"
+    ],
+    "next_action": "Retry manually from the Ashby URL; use only the canonical root CV."
+  },
+  {
+    "job_id": 20,
+    "company": "SAP (Prague)",
+    "role": "SAP iXp Intern - Sustainability Communications & Content Specialist",
+    "status": "needs_human",
+    "apply_url": "https://jobs.sap.com/talentcommunity/apply/1405852133/?locale=en_US",
+    "latest_listing_title": "SAP iXp Intern - Sustainability Communications & Content Specialist",
+    "latest_listing_url": "https://jobs.sap.com/talentcommunity/apply/1405852133/?locale=en_US",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_20_SAP_iXp_Intern_-_Sustainability_Communic.png",
+      "submitted:css:input[type=\"submit\"]",
+      "screenshot:apply_20_SAP_iXp_Intern_-_Sustainability_Communic.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\SAP_Prague__Digital_Marketing_Specialist_Marketing_Technology_Analyst\\pre_submit_20_SAP_iXp_Intern_-_Sustainability_Communic.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\SAP_Prague__Digital_Marketing_Specialist_Marketing_Technology_Analyst\\apply_20_SAP_iXp_Intern_-_Sustainability_Communic.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 3004,
+    "company": "SalesMonk.ai",
+    "role": "GTM Engineer",
+    "status": "needs_human",
+    "apply_url": "https://revpath.dealhub.io/jobs/505803145/apply",
+    "latest_listing_title": "GTM Engineer",
+    "latest_listing_url": "https://revpath.dealhub.io/jobs/505803145/apply",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:CRM / marketing automation experience",
+      "pre_submit_screenshot:pre_submit_3004_GTM_Engineer.png",
+      "submit_failed:None",
+      "screenshot:apply_3004_GTM_Engineer.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\SalesMonkai__GTM_Engineer\\pre_submit_3004_GTM_Engineer.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\SalesMonkai__GTM_Engineer\\apply_3004_GTM_Engineer.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 1005,
+    "company": "Salesforce India",
+    "role": "AI GTM Strategist / Marketing Cloud Implementation Analyst",
+    "status": "needs_human",
+    "apply_url": "https://careers.salesforce.com/en/jobs/?search=ai+marketing",
+    "latest_listing_title": "AI GTM Strategist / Marketing Cloud Implementation Analyst",
+    "latest_listing_url": "https://careers.salesforce.com/en/jobs/?search=ai+marketing",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_1005_AI_GTM_Strategist_Marketing_Cloud_Impl.png",
+      "submit_failed:None",
+      "screenshot:apply_1005_AI_GTM_Strategist_Marketing_Cloud_Impl.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Salesforce_India__AI_GTM_Strategist_Marketing_Cloud_Implementation_Analyst\\pre_submit_1005_AI_GTM_Strategist_Marketing_Cloud_Impl.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Salesforce_India__AI_GTM_Strategist_Marketing_Cloud_Implementation_Analyst\\apply_1005_AI_GTM_Strategist_Marketing_Cloud_Impl.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 3006,
+    "company": "Speechify",
+    "role": "Go-to-Market Engineer - Gurgaon, India",
+    "status": "needs_human",
+    "apply_url": "https://revpath.dealhub.io/jobs/481024218/apply",
+    "latest_listing_title": "Go-to-Market Engineer - Gurgaon, India",
+    "latest_listing_url": "https://revpath.dealhub.io/jobs/481024218/apply",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_3006_Go-to-Market_Engineer_-_Gurgaon_India.png",
+      "submit_failed:None",
+      "screenshot:apply_3006_Go-to-Market_Engineer_-_Gurgaon_India.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Speechify__Go-to-Market_Engineer_-_Gurgaon_India\\pre_submit_3006_Go-to-Market_Engineer_-_Gurgaon_India.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Speechify__Go-to-Market_Engineer_-_Gurgaon_India\\pre_submit_3006_GTM_Lead_Go-To-Market_Strategy_Revenu.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Speechify__Go-to-Market_Engineer_-_Gurgaon_India\\apply_3006_Go-to-Market_Engineer_-_Gurgaon_India.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Speechify__Go-to-Market_Engineer_-_Gurgaon_India\\apply_3006_GTM_Lead_Go-To-Market_Strategy_Revenu.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 7,
+    "company": "Zoho Corporation",
+    "role": "Digital Marketing Specialist / MarTech Analyst",
+    "status": "needs_human",
+    "apply_url": "https://careers.zohocorp.com/jobs/Careers",
+    "latest_listing_title": "Digital Marketing Specialist / MarTech Analyst",
+    "latest_listing_url": "https://careers.zohocorp.com/jobs/Careers",
+    "blocker": "CV upload/account gate requires user",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_7_Digital_Marketing_Specialist_MarTech_A.png",
+      "submit_failed:None",
+      "screenshot:apply_7_Digital_Marketing_Specialist_MarTech_A.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Zoho_Corporation__Digital_Marketing_Specialist_MarTech_Analyst\\pre_submit_7_Digital_Marketing_Specialist_MarTech_A.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Zoho_Corporation__Digital_Marketing_Specialist_MarTech_Analyst\\apply_7_Digital_Marketing_Specialist_MarTech_A.png"
+    ],
+    "next_action": "User account/profile or upload widget needs manual completion; use specified root CV only."
+  },
+  {
+    "job_id": 4003,
+    "company": "OpenAI",
+    "role": "GTM Growth Product Manager, Agentic Systems",
+    "status": "needs_human",
+    "apply_url": "https://openai.com/careers/gtm-growth-product-manager-agentic-systems-san-francisco/",
+    "latest_listing_title": "GTM Growth Product Manager, Agentic Systems",
+    "latest_listing_url": "https://jobs.ashbyhq.com/openai/73e59b84-2e87-4637-8c4a-d271784afb30/application",
+    "blocker": "Ashby anti-spam gate after submit attempt",
+    "last_steps": [
+      "live_checked:GTM Growth Product Manager, Agentic Systems on OpenAI/Ashby",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "form_filled:legal name, preferred name, email, phone, location, start date, US work authorization, visa sponsorship, US office cadence, additional information, arbitration acknowledgement, certification checkbox",
+      "pre_submit_screenshot:pre_submit_4003_OpenAI_GTM_Growth_PM_ready.png",
+      "submit_attempted:Ashby ApiSubmitMultipleFormsAction returned page-level spam flag",
+      "screenshot:submitted_or_blocked_4003_OpenAI_GTM_Growth_PM.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__GTM_Growth_Product_Manager_Agentic_Systems\\pre_submit_4003_OpenAI_GTM_Growth_PM_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__GTM_Growth_Product_Manager_Agentic_Systems\\submitted_or_blocked_4003_OpenAI_GTM_Growth_PM.png"
+    ],
+    "next_action": "Retry manually from the Ashby URL; use only the canonical root CV."
+  },
+  {
+    "job_id": 4004,
+    "company": "OpenAI",
+    "role": "Developer Marketing Lead, India",
+    "status": "needs_human",
+    "apply_url": "https://openai.com/careers/developer-marketing-lead-india-india-remote/",
+    "latest_listing_title": "Developer Marketing Lead, India",
+    "latest_listing_url": "https://jobs.ashbyhq.com/openai/edcd9e30-f517-4810-b0e0-8e76d31b7d8e/application",
+    "blocker": "Ashby anti-spam gate after submit attempt",
+    "last_steps": [
+      "live_checked:Developer Marketing Lead, India on OpenAI/Ashby",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "form_filled:legal name, preferred name, email, phone, location, start date, work authorization, office cadence, visa sponsorship, additional information, certification checkbox",
+      "pre_submit_screenshot:pre_submit_4004_OpenAI_Developer_Marketing_Lead_ready.png",
+      "submit_attempted:Ashby ApiSubmitSingleApplicationFormAction returned page-level spam flag",
+      "screenshot:submitted_or_blocked_4004_OpenAI_Developer_Marketing_Lead.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Developer_Marketing_Lead_India\\pre_submit_4004_OpenAI_Developer_Marketing_Lead_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\OpenAI__Developer_Marketing_Lead_India\\submitted_or_blocked_4004_OpenAI_Developer_Marketing_Lead.png"
+    ],
+    "next_action": "Retry manually from the Ashby URL; use only the canonical root CV."
+  },
+  {
+    "job_id": 2,
+    "company": "Shopify",
+    "role": "Growth Marketing Analyst / Performance Marketing Associate",
+    "status": "needs_human",
+    "apply_url": "https://www.shopify.com/careers/search?q=growth+marketing",
+    "latest_listing_title": "Lead Editor, Content Performance REMOTE - AMERICAS",
+    "latest_listing_url": "https://www.shopify.com/careers/lead-editor-content-performance_b7099239-aecb-4cdb-a7da-dd49f0a34342?q=growth+marketing",
+    "blocker": "Needs manual review",
+    "last_steps": [
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "answer_matched:Years of relevant experience",
+      "pre_submit_screenshot:pre_submit_2_Lead_Editor_Content_Performance_REMOTE.png",
+      "submitted:css:input[type=\"submit\"]",
+      "screenshot:apply_2_Lead_Editor_Content_Performance_REMOTE.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Shopify__Growth_Marketing_Analyst_Performance_Marketing_Associate\\pre_submit_2_Lead_Editor_Content_Performance_REMOTE.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Company Careers page applications\\Shopify__Growth_Marketing_Analyst_Performance_Marketing_Associate\\apply_2_Lead_Editor_Content_Performance_REMOTE.png"
+    ],
+    "next_action": "Manual review from screenshot/log before final submission."
+  },
+  {
+    "job_id": 4013,
+    "company": "KPMG India",
+    "role": "Associate Consultant - Gen AI Business Analyst",
+    "status": "needs_human",
+    "apply_url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/INTG10041607",
+    "latest_listing_title": "Associate Consultant - Gen AI Business Analyst",
+    "latest_listing_url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/INTG10041607",
+    "blocker": "Oracle Cloud Candidate Experience did not expose an automatable apply button and CV upload requires human completion",
+    "last_steps": [
+      "goto:https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/",
+      "signin_wall:none",
+      "apply_button:not_found",
+      "cv_upload:needs_human",
+      "answer_matched:Why do you want to work at KPMG India?",
+      "answer_matched:Describe yourself / professional summary",
+      "answer_matched:What do you bring to the table?",
+      "answer_matched:Why should we hire you as a fresher?",
+      "answer_matched:Research automation experience",
+      "answer_matched:Years of professional experience",
+      "answer_matched:Education",
+      "answer_matched:Describe your most measurable marketing ",
+      "answer_matched:Describe a technical / AI project",
+      "answer_matched:Tools and platforms",
+      "answer_matched:Work authorization",
+      "answer_matched:Salary expectation",
+      "answer_matched:Notice period",
+      "answer_matched:LinkedIn / portfolio",
+      "pre_submit_screenshot:pre_submit_4013_Associate_Consultant_-_Gen_AI_Business_A.png",
+      "submit_failed:None",
+      "screenshot:apply_4013_Associate_Consultant_-_Gen_AI_Business_A.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\KPMG_India__Associate_Consultant_-_Gen_AI_Business_Analyst\\pre_submit_4013_Associate_Consultant_-_Gen_AI_Business_A.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\KPMG_India__Associate_Consultant_-_Gen_AI_Business_Analyst\\apply_4013_Associate_Consultant_-_Gen_AI_Business_A.png"
+    ],
+    "next_action": "Open the Oracle Cloud Candidate Experience URL, complete the manual apply/CV upload step using only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf, then submit manually if the page confirms the role is still open."
+  },
+  {
+    "job_id": 4005,
+    "company": "Anthropic",
+    "role": "Startup Partnerships - India",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5166398008",
+    "latest_listing_title": "Startup Partnerships - India",
+    "latest_listing_url": "https://job-boards.greenhouse.io/anthropic/jobs/5166398008",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:Startup Partnerships - India on Anthropic/Greenhouse",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "form_filled:legal name, email, phone, resume, LinkedIn, office cadence, relocation, visa sponsorship, Why Anthropic, AI policy, privacy, dashboard/SQL analysis, India AI startup priorities",
+      "pre_submit_screenshot:pre_submit_4005_Anthropic_Startup_Partnerships_ready.png",
+      "submit_attempted:Greenhouse returned HTTP 428 and requested email verification code",
+      "screenshot:submitted_or_blocked_4005_Anthropic_Startup_Partnerships.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Startup_Partnerships_-_India\\pre_submit_4005_Anthropic_Startup_Partnerships_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Startup_Partnerships_-_India\\submitted_or_blocked_4005_Anthropic_Startup_Partnerships.png"
+    ],
+    "next_action": "Enter the 8-character Greenhouse verification code sent to vsaikavshik2004@gmail.com, then submit manually; use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2001,
+    "company": "Drivetrain",
+    "role": "Associate - Growth Marketing",
+    "status": "needs_human",
+    "apply_url": "https://jobs.lever.co/drivetrain/83c03c6e-ab58-4760-b5eb-152ad46c7dee",
+    "latest_listing_title": "Drivetrain - Associate - Growth Marketing",
+    "latest_listing_url": "https://jobs.lever.co/drivetrain/83c03c6e-ab58-4760-b5eb-152ad46c7dee/apply",
+    "blocker": "Lever form remained unsubmitted after submit attempt; manual final submit/review required",
+    "last_steps": [
+      "live_checked:Associate - Growth Marketing",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2001_Drivetrain_Growth_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2001_Drivetrain_Growth.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Growth_Marketing\\pre_submit_2001_Drivetrain_Growth_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Growth_Marketing\\submitted_or_blocked_2001_Drivetrain_Growth.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2002,
+    "company": "Drivetrain",
+    "role": "Associate - Product Marketing",
+    "status": "needs_human",
+    "apply_url": "https://jobs.lever.co/drivetrain/e1d2e2b2-d9a5-40f6-b3c7-fbc75a715608",
+    "latest_listing_title": "Drivetrain - Associate - Product Marketing",
+    "latest_listing_url": "https://jobs.lever.co/drivetrain/e1d2e2b2-d9a5-40f6-b3c7-fbc75a715608/apply",
+    "blocker": "Lever form remained unsubmitted after submit attempt; manual final submit/review required",
+    "last_steps": [
+      "live_checked:Associate - Product Marketing",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2002_Drivetrain_Product_Marketing_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2002_Drivetrain_Product_Marketing.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Product_Marketing\\pre_submit_2002_Drivetrain_Product_Marketing_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Drivetrain__Associate_-_Product_Marketing\\submitted_or_blocked_2002_Drivetrain_Product_Marketing.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2003,
+    "company": "CloudSEK",
+    "role": "Marketing Operations and Performance Analyst",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/cloudsek/jobs/5812576004",
+    "latest_listing_title": "Marketing Operations and Performance Analyst",
+    "latest_listing_url": "https://job-boards.greenhouse.io/cloudsek/jobs/5812576004",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:Marketing Operations and Performance Analyst",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2003_CloudSEK_manual_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2003_CloudSEK_manual.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\CloudSEK__Marketing_Operations_and_Performance_Analyst\\pre_submit_2003_CloudSEK_manual_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\CloudSEK__Marketing_Operations_and_Performance_Analyst\\submitted_or_blocked_2003_CloudSEK_manual.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2004,
+    "company": "Scopely",
+    "role": "APAC Marketing Operations Manager",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/scopely/jobs/5141567008",
+    "latest_listing_title": "APAC Marketing Operations Manager",
+    "latest_listing_url": "https://job-boards.greenhouse.io/scopely/jobs/5141567008",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:APAC Marketing Operations Manager",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2004_Scopely_APAC_Marketing_Operations_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2004_Scopely_APAC_Marketing_Operations.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Scopely__APAC_Marketing_Operations_Manager\\pre_submit_2004_Scopely_APAC_Marketing_Operations_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Scopely__APAC_Marketing_Operations_Manager\\submitted_or_blocked_2004_Scopely_APAC_Marketing_Operations.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2005,
+    "company": "Shubhashray Housing India",
+    "role": "AI Native Marketing Lead",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/shubhashrayhousingcareers/jobs/4686330005",
+    "latest_listing_title": "AI Native Marketing Lead",
+    "latest_listing_url": "https://job-boards.greenhouse.io/shubhashrayhousingcareers/jobs/4686330005",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:AI Native Marketing Lead",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2005_Shubhashray_AI_Native_Marketing_Lead_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2005_Shubhashray_AI_Native_Marketing_Lead.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Shubhashray_Housing_India__AI_Native_Marketing_Lead\\pre_submit_2005_Shubhashray_AI_Native_Marketing_Lead_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Shubhashray_Housing_India__AI_Native_Marketing_Lead\\submitted_or_blocked_2005_Shubhashray_AI_Native_Marketing_Lead.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2006,
+    "company": "Saviynt",
+    "role": "AI Program Manager - Customer Experience",
+    "status": "needs_human",
+    "apply_url": "https://jobs.lever.co/saviynt/9e5cc5ac-a75c-491b-bd36-da4c61646d16",
+    "latest_listing_title": "Saviynt - AI Program Manager – Customer Experience",
+    "latest_listing_url": "https://jobs.lever.co/saviynt/9e5cc5ac-a75c-491b-bd36-da4c61646d16/apply",
+    "blocker": "Lever form remained unsubmitted after submit attempt; manual final submit/review required",
+    "last_steps": [
+      "live_checked:AI Program Manager - Customer Experience",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2006_Saviynt_AI_Program_Manager_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2006_Saviynt_AI_Program_Manager.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Saviynt__AI_Program_Manager_-_Customer_Experience\\pre_submit_2006_Saviynt_AI_Program_Manager_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Saviynt__AI_Program_Manager_-_Customer_Experience\\submitted_or_blocked_2006_Saviynt_AI_Program_Manager.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 2007,
+    "company": "Mindtickle",
+    "role": "Senior Field Marketing Associate",
+    "status": "needs_human",
+    "apply_url": "https://jobs.lever.co/mindtickle/059d83fe-6ad4-48da-ac4f-a3ddc446a80e",
+    "latest_listing_title": "Mindtickle - Senior Field Marketing Associate",
+    "latest_listing_url": "https://jobs.lever.co/mindtickle/059d83fe-6ad4-48da-ac4f-a3ddc446a80e/apply",
+    "blocker": "Lever form remained unsubmitted after submit attempt; manual final submit/review required",
+    "last_steps": [
+      "live_checked:Senior Field Marketing Associate",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_2007_Mindtickle_Senior_Field_Marketing_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_2007_Mindtickle_Senior_Field_Marketing.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Mindtickle__Senior_Field_Marketing_Associate\\pre_submit_2007_Mindtickle_Senior_Field_Marketing_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Mindtickle__Senior_Field_Marketing_Associate\\submitted_or_blocked_2007_Mindtickle_Senior_Field_Marketing.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 4007,
+    "company": "Anthropic",
+    "role": "Product Manager, Multi-Cloud Growth - Google",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5153924008",
+    "latest_listing_title": "Product Manager, Multi-Cloud Growth - Google",
+    "latest_listing_url": "https://job-boards.greenhouse.io/anthropic/jobs/5153924008",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:Product Manager, Multi-Cloud Growth - Google",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_4007_Anthropic_MultiCloud_PM_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_4007_Anthropic_MultiCloud_PM.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Product_Manager_API_Growth\\pre_submit_4007_Anthropic_MultiCloud_PM_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Product_Manager_API_Growth\\submitted_or_blocked_4007_Anthropic_MultiCloud_PM.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 4008,
+    "company": "Anthropic",
+    "role": "Data Scientist, GTM",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5196852008",
+    "latest_listing_title": "Data Scientist, GTM",
+    "latest_listing_url": "https://job-boards.greenhouse.io/anthropic/jobs/5196852008",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:Data Scientist, GTM",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_4008_Anthropic_Data_Scientist_GTM_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_4008_Anthropic_Data_Scientist_GTM.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Data_Scientist_GTM\\pre_submit_4008_Anthropic_Data_Scientist_GTM_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Data_Scientist_GTM\\submitted_or_blocked_4008_Anthropic_Data_Scientist_GTM.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 5001,
+    "company": "Anthropic",
+    "role": "Applied AI Claude Evangelist, Startups",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5116927008",
+    "latest_listing_title": "Applied AI Technical Evangelist, Startup Ecosystem",
+    "latest_listing_url": "https://job-boards.greenhouse.io/anthropic/jobs/5116927008",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:Applied AI Claude Evangelist, Startups",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_5001_Anthropic_Applied_AI_Evangelist_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_5001_Anthropic_Applied_AI_Evangelist.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Applied_AI_Claude_Evangelist__Startups\\pre_submit_5001_Anthropic_Applied_AI_Evangelist_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Applied_AI_Claude_Evangelist__Startups\\submitted_or_blocked_5001_Anthropic_Applied_AI_Evangelist.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  },
+  {
+    "job_id": 5002,
+    "company": "Anthropic",
+    "role": "Growth Account Executive, Startups",
+    "status": "needs_human",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
+    "latest_listing_title": "Growth Account Executive, Startups",
+    "latest_listing_url": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
+    "blocker": "Greenhouse requires 8-character human verification code sent to vsaikavshik2004@gmail.com after submit attempt",
+    "last_steps": [
+      "live_checked:Growth Account Executive, Startups",
+      "cv_uploaded:Latest VSaiKavshik_ATS_Polished_CV.pdf",
+      "cover_letter_available",
+      "pre_submit_screenshot:pre_submit_5002_Anthropic_Growth_AE_Startups_ready.png",
+      "submit_attempted:final portal did not confirm submission",
+      "screenshot:submitted_or_blocked_5002_Anthropic_Growth_AE_Startups.png"
+    ],
+    "screenshots": [
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Growth_Account_Executive__Startups\\pre_submit_5002_Anthropic_Growth_AE_Startups_ready.png",
+      "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Job portal applications\\Anthropic__Growth_Account_Executive__Startups\\submitted_or_blocked_5002_Anthropic_Growth_AE_Startups.png"
+    ],
+    "next_action": "Open the listing, complete the human verification/final submit step manually, and use only C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Latest VSaiKavshik_ATS_Polished_CV.pdf."
+  }
+]

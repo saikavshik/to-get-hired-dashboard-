@@ -1,0 +1,2 @@
+[2026-06-14T06:08:46Z] start id=36 platform=google_meta url=https://careers.google.com/jobs/results/?q=marketing+associate+bangalore
+[2026-06-14T06:12:05Z] listing scrape failed: firecrawl timeout

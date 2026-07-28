@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Executive Vice President - Talent and Business Operations at Bain & Company",
+  "profileLocation": "Gurgaon, Haryana, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she leads Talent and Business Operations at Bain & Company in India.",
+    "Her About section says she is passionate about optimizing talent strategy with leadership teams and mentoring the next generation of HR professionals.",
+    "Her activity describes mentorship and apprenticeship as Bain values that deeply resonate with her.",
+    "She recently marked 17 years at Bain while emphasizing continued learning, growth and recognition of potential."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and visible activity",
+    "verifiedAt": "2026-07-26T13:21:55.792Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_BAIN_INDIA_EXECUTIVE_TALENT_LEADER_CONFIRMED",
+    "note": "High-level India talent routing contact with explicit mentorship and apprenticeship focus."
+  },
+  "roleVerification": {
+    "title": "Bain India early-career consulting pipeline",
+    "result": "CURRENT_STUDENT_PROGRAM_PIPELINE_NO_LIVE_INDIA_REQ_CONFIRMED",
+    "url": "https://www.bain.com/careers/work-with-us/internships-programs/",
+    "note": "Official Bain careers confirms Asia and Australia Associate Consultant internships and lists Bengaluru, Mumbai and New Delhi among its Asia-Pacific offices. No current India requisition was confirmed; an older Batch of 2026 internship page is not treated as live.",
+    "verifiedAt": "2026-07-26T13:21:55.792Z"
+  },
+  "liveRole": "Bain India Associate Consultant or early-career consulting pipeline - correct route requested",
+  "connectionNote": "Hi Sonali - your focus on mentorship, apprenticeship and developing future talent at Bain stood out. I'm a 2026 AI/ML grad and founder exploring Bain India early-career routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Sonali - your view that mentorship and apprenticeship are core Bain values, plus 17 years of still learning there, stood out. I'm a 2026 AI/ML grad and founder; I turned Rs 40K into a Rs 2.75Cr pipeline while cutting CPL 54%. Bain's official student page confirms Asia-Pacific Associate Consultant pathways, but I found no live India req. Which India route should I watch?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Sonali: I can share a one-page case showing the hypothesis, Rs 40K test, 54% lower CPL and Rs 2.75Cr pipeline. If no India Associate Consultant intake is live, which campus or talent-community route should I follow?",
+  "followUpDmEdited": true,
+  "priorityScore": 94,
+  "priorityReason": "current Bain India executive talent leader; explicit mentorship and apprenticeship focus; verified Asia-Pacific student pipeline"
+}

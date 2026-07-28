@@ -1,0 +1,33 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+.vercel/
+
+# Generated at build — do not commit (rebuilt on deploy)
+Overall Approach and Plan of Action/public/workspace/
+Overall Approach and Plan of Action/public/cold-email/
+
+# Browser / bot caches
+**/chrome-profile/
+**/.next/
+**/followup_bodies/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+
+# Large / sensitive (add your own)
+# *.pdf
+
+# Python temp
+**/__pycache__/
+*.pyc
+apply-bot/tmp_*.out
+apply-bot/tmp_*.err
+
+# OneDrive sync artifacts (optional)
+~$*

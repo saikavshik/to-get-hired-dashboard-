@@ -1,0 +1,53 @@
+{
+  "id": 60,
+  "company": "Deloitte India",
+  "role": "Management Consultant Analyst",
+  "url": "https://apply.deloitte.com/careers/SearchJobs/Management%20Consulting",
+  "resolved_posting_url": "https://apply.deloitte.com/en_US/careers/JobDetail/Junior-Financial-Management-Consultant/353475",
+  "resolved_title": "Junior Financial Management Consultant",
+  "match_score": 6.0,
+  "platform": "workday",
+  "scrape_status": "resolved",
+  "scraped_at": "2026-06-14T06:18:24Z",
+  "location": "All India (Bangalore / Mumbai / Hyderabad / Delhi)",
+  "salary": "12-20 LPA (Analyst) -> 22-35 LPA (Consultant, 2 years)",
+  "job_type": "Strategy & Consulting",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Eligible to work in India."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (12-20 LPA (Analyst) -> 22-35 LPA (Consultant, 2 years)) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Core consulting role -- works across strategy, operations, and digital transformation engagements. Strong progression track. Your 12-step McKinsey-level market analysis + real-world client delivery experience gives you a meaningful edge in case interviews. Source: Job Opportunities Guide (CV-filtered)."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: workday. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:52.167934+00:00",
+  "job_id": 57,
+  "source": "career_page"
+}

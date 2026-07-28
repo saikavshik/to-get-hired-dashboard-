@@ -1,0 +1,35 @@
+{
+  "profileHeadline": "Senior Recruiter @ Meta | AI | HR Professional | Talent Acquisition | DEI Advocate",
+  "profileLocation": "San Ramon, California, United States",
+  "profileFacts": [
+    "Current LinkedIn profile confirms she is a Senior Recruiter at Meta with an AI focus and more than nine years in talent acquisition.",
+    "Her profile says she has supported engineering, product and product design, marketing, ads, legal, finance, sales, and customer support teams.",
+    "Her current location is California, and no India recruiting remit is visible.",
+    "LinkedIn currently shows no recent posts, so the draft does not invent an activity-based hook."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED_NO_RECENT_ACTIVITY",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T13:35:58.837Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_META_AI_RECRUITER_US_BASED",
+    "note": "Valid recruiter with broad cross-functional scope, but lower-priority for India routing until an India remit or globally eligible role is confirmed."
+  },
+  "roleVerification": {
+    "title": "Meta globally eligible early-career AI, analytics, or GTM pipeline",
+    "result": "CURRENT_META_CAREERS_SEARCH_NO_ALIGNED_INDIA_EARLY_CAREER_REQ_CONFIRMED",
+    "url": "https://www.metacareers.com/jobs",
+    "note": "Current official Meta Careers searches did not confirm an aligned India early-career requisition. No role ID or eligibility claim is used; the draft asks for the correct official channel.",
+    "verifiedAt": "2026-07-26T13:35:58.837Z"
+  },
+  "liveRole": "Meta globally eligible early-career AI, analytics, or GTM pipeline - correct official route requested",
+  "connectionNote": "Hi Joanna - your recruiting breadth across AI, product/design, marketing and ads at Meta stood out. I'm a 2026 AI/ML grad and founder in India exploring global early-career paths. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Joanna - your recruiting breadth across engineering, product/design, marketing and ads at Meta stood out. I'm a 2026 AI/ML grad and founder in India; a Rs 40K test became a Rs 2.75Cr pipeline. I know you're California-based, so I won't assume India scope. Is there a globally eligible Meta early-career AI, analytics or GTM path - or the right official channel to watch?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Joanna: I can share a one-page proof sheet combining AI/ML projects with the Rs 40K-to-Rs 2.75Cr commercial case. If your remit is US-only, which official Meta early-career channel should an India-based 2026 graduate monitor?",
+  "followUpDmEdited": true,
+  "priorityScore": 38,
+  "priorityReason": "current Meta AI recruiter with broad functional exposure, but US-based and no confirmed India remit or aligned India requisition"
+}

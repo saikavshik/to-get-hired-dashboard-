@@ -1,0 +1,252 @@
+{
+  "ran_at": "2026-07-06T18:26:29.452533+00:00",
+  "standard_cv": "C:\\Users\\USER\\OneDrive\\Desktop\\VS Code Files\\To Get Hired\\Printable Printable Printable Latest VSaiKavshik_ATS_Polished_CV.pdf",
+  "career_checked": 60,
+  "portal_checked": 15,
+  "new_verified_live_jobs": 7,
+  "dead_or_stale_existing": [
+    {
+      "id": 3,
+      "company": "Databricks",
+      "role": "Marketing Manager -- AI Solutions / Growth Marketing",
+      "status": "dead"
+    },
+    {
+      "id": 5,
+      "company": "Twilio",
+      "role": "Growth Marketing Manager / Digital Marketing Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 6,
+      "company": "Stripe",
+      "role": "Marketing Analyst / Growth Marketing Associate",
+      "status": "dead"
+    },
+    {
+      "id": 8,
+      "company": "Google (USA)",
+      "role": "Associate Marketing Manager -- Growth",
+      "status": "stale"
+    },
+    {
+      "id": 11,
+      "company": "Salesforce (USA)",
+      "role": "Marketing Cloud Associate / Growth Marketing",
+      "status": "stale"
+    },
+    {
+      "id": 13,
+      "company": "Google (UK)",
+      "role": "Marketing Analyst / Growth Associate",
+      "status": "stale"
+    },
+    {
+      "id": 15,
+      "company": "WPP Wavemaker (UK)",
+      "role": "Performance Marketing Executive / Analytics Graduate",
+      "status": "stale"
+    },
+    {
+      "id": 16,
+      "company": "Deloitte Digital (UK)",
+      "role": "Analyst -- Marketing and Customer Strategy",
+      "status": "stale"
+    },
+    {
+      "id": 19,
+      "company": "Deloitte Canada",
+      "role": "Business Analyst -- Marketing Analytics / AI Consulting",
+      "status": "stale"
+    },
+    {
+      "id": 25,
+      "company": "Salesforce India",
+      "role": "Marketing Cloud / Growth Marketing Associate",
+      "status": "stale"
+    },
+    {
+      "id": 27,
+      "company": "Razorpay",
+      "role": "Growth Marketing Manager / Performance Marketing Lead",
+      "status": "stale"
+    },
+    {
+      "id": 28,
+      "company": "PhonePe",
+      "role": "Digital Marketing Analyst / Performance Marketing Specialist",
+      "status": "stale"
+    },
+    {
+      "id": 29,
+      "company": "Swiggy",
+      "role": "Growth Marketing Associate / Performance Marketing Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 30,
+      "company": "Flipkart",
+      "role": "Marketing Manager -- Growth & Performance",
+      "status": "stale"
+    },
+    {
+      "id": 32,
+      "company": "Meesho",
+      "role": "Growth Marketing Manager / Performance Marketing Lead",
+      "status": "dead"
+    },
+    {
+      "id": 33,
+      "company": "CRED",
+      "role": "Digital Marketing Analyst / Performance Marketing Associate",
+      "status": "stale"
+    },
+    {
+      "id": 34,
+      "company": "Zepto",
+      "role": "Growth Marketing Analyst / Performance Marketing Associate",
+      "status": "stale"
+    },
+    {
+      "id": 35,
+      "company": "Groww",
+      "role": "Digital Marketing Analyst / Growth Marketing Associate",
+      "status": "stale"
+    },
+    {
+      "id": 36,
+      "company": "Google India",
+      "role": "Associate Marketing Manager -- Growth & Performance",
+      "status": "stale"
+    },
+    {
+      "id": 40,
+      "company": "Netflix India",
+      "role": "Growth Marketing Associate / Marketing Analyst",
+      "status": "dead"
+    },
+    {
+      "id": 41,
+      "company": "Zomato",
+      "role": "Growth Marketing Manager / Performance Marketing Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 43,
+      "company": "McKinsey & Company",
+      "role": "Business Analyst (Marketing & Sales / Digital practice)",
+      "status": "stale"
+    },
+    {
+      "id": 44,
+      "company": "BCG (Boston Consulting Group)",
+      "role": "Associate / Junior Consultant -- Marketing & Digital",
+      "status": "dead"
+    },
+    {
+      "id": 46,
+      "company": "Deloitte India",
+      "role": "Analyst -- Marketing Analytics / AI Consulting",
+      "status": "stale"
+    },
+    {
+      "id": 47,
+      "company": "IBM India (iX)",
+      "role": "Digital Marketing Analyst / AI Marketing Consultant",
+      "status": "stale"
+    },
+    {
+      "id": 48,
+      "company": "Publicis Sapient India",
+      "role": "Digital Strategy Analyst / Performance Marketing Associate",
+      "status": "dead"
+    },
+    {
+      "id": 52,
+      "company": "WPP India (GroupM / Wavemaker)",
+      "role": "Performance Marketing Executive / Programmatic Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 53,
+      "company": "Dentsu India (iProspect / Merkle)",
+      "role": "Performance Marketing Analyst / Growth Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 56,
+      "company": "Deloitte India",
+      "role": "Performance Marketing Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 58,
+      "company": "Walmart Global Tech India",
+      "role": "Associate Product Manager / Marketing Analytics Analyst",
+      "status": "stale"
+    },
+    {
+      "id": 1006,
+      "company": "Zoho Corporation",
+      "role": "AI Workflow Strategist / MarTech Implementation Analyst",
+      "status": "dead"
+    },
+    {
+      "id": 1008,
+      "company": "Razorpay",
+      "role": "Growth AI Strategist / Performance Marketing Analyst",
+      "status": "stale"
+    }
+  ],
+  "new_jobs": [
+    {
+      "id": 2001,
+      "company": "Drivetrain",
+      "role": "Associate - Growth Marketing",
+      "url": "https://jobs.lever.co/drivetrain/83c03c6e-ab58-4760-b5eb-152ad46c7dee",
+      "status": "verified_live"
+    },
+    {
+      "id": 2002,
+      "company": "Drivetrain",
+      "role": "Associate - Product Marketing",
+      "url": "https://jobs.lever.co/drivetrain/e1d2e2b2-d9a5-40f6-b3c7-fbc75a715608",
+      "status": "verified_live"
+    },
+    {
+      "id": 2003,
+      "company": "CloudSEK",
+      "role": "Marketing Operations and Performance Analyst",
+      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/5812576004",
+      "status": "verified_live"
+    },
+    {
+      "id": 2004,
+      "company": "Scopely",
+      "role": "APAC Marketing Operations Manager",
+      "url": "https://job-boards.greenhouse.io/scopely/jobs/5141567008",
+      "status": "verified_live"
+    },
+    {
+      "id": 2005,
+      "company": "Shubhashray Housing India",
+      "role": "AI Native Marketing Lead",
+      "url": "https://job-boards.greenhouse.io/shubhashrayhousingcareers/jobs/4686330005",
+      "status": "verified_live"
+    },
+    {
+      "id": 2006,
+      "company": "Saviynt",
+      "role": "AI Program Manager - Customer Experience",
+      "url": "https://jobs.lever.co/saviynt/9e5cc5ac-a75c-491b-bd36-da4c61646d16",
+      "status": "verified_live"
+    },
+    {
+      "id": 2007,
+      "company": "Mindtickle",
+      "role": "Senior Field Marketing Associate",
+      "url": "https://jobs.lever.co/mindtickle/059d83fe-6ad4-48da-ac4f-a3ddc446a80e",
+      "status": "verified_live"
+    }
+  ]
+}

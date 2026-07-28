@@ -1,0 +1,3 @@
+[2026-06-14T06:19:08Z] start id=43 platform=generic url=https://www.mckinsey.com/careers/search-jobs?q=business+analyst+marketing
+[2026-06-14T06:19:10Z] listing links found: 107
+[2026-06-14T06:19:10Z] best match score=9.5 url=https://www.mckinsey.com/careers/search-jobs/jobs/analyst-mckinseydigital-103329

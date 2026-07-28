@@ -1,0 +1,4 @@
+[2026-06-14T06:15:20Z] start id=47 platform=generic url=https://www.ibm.com/employment/#jobs?job-category=Marketing%20%26%20Communications&country=India
+[2026-06-14T06:15:26Z] listing scrape failed: Scrape ID: 019ec4c5-3f68-73cf-ac62-ddf08e3f5cec
+'country' is not recognized as an internal or external command,
+operable program or batch file.

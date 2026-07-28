@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Working with Talent Acquisition at IBM",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she currently works with Talent Acquisition at IBM.",
+    "She is based in Bengaluru, matching the target geography.",
+    "Her visible profile does not establish ownership of a specific early-career requisition, so the message asks for routing."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_IBM_BENGALURU_TA_CONTACT_CONFIRMED_SCOPE_LIMITED",
+    "note": "Useful secondary route; specific requisition ownership is not assumed."
+  },
+  "roleVerification": {
+    "title": "IBM India entry-level technology and consulting pipeline",
+    "result": "CURRENT_ENTRY_LEVEL_PIPELINE_NO_SPECIFIC_INDIA_REQ_CONFIRMED",
+    "url": "https://www.ibm.com/in-en/careers/career-opportunities",
+    "note": "IBM's official India page confirms student and recent-graduate pathways. No specific current India requisition is cited.",
+    "verifiedAt": "2026-07-26T12:40:00.000Z"
+  },
+  "liveRole": "IBM India entry-level pipeline — Bengaluru recruiter or program routing requested",
+  "connectionNote": "Hi Prathima — seeing your TA work at IBM Bengaluru caught my eye. I’m a 2026 AI/ML grad and founder exploring IBM’s entry-level routes. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Prathima — seeing your TA work at IBM Bengaluru caught my eye. I’m a 2026 AI/ML grad and founder; I use Python, SQL and analytics and built a ₹2.75Cr pipeline from ₹40K. IBM’s official entry-level page is active, but I found no India req I can truthfully cite. Could you point me to the right Bengaluru recruiter or program?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Prathima: I can send a one-page proof sheet linking my AI/ML work with a 54% CPL reduction and ₹2.75Cr pipeline. If this is outside your scope, who owns IBM Bengaluru’s entry-level technology or consulting intake?",
+  "followUpDmEdited": true,
+  "priorityScore": 78,
+  "priorityReason": "current IBM TA contact in Bengaluru; verified entry-level pipeline; secondary routing scope"
+}

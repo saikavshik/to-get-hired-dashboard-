@@ -1,0 +1,46 @@
+[
+  {
+    "email": "gunjan@rnftechnologies.com",
+    "reason": "Automatic response confirms the recruiter left RNF Technologies and supplied a replacement contact.",
+    "classification": "DEPARTED_COMPANY",
+    "gmail_message_id": "19f966d0d75eb743",
+    "detected_at": "2026-07-25T05:20:00+05:30",
+    "permanent": true,
+    "replacement_email": "anukriti.singh@rnf.tech",
+    "replacement_name": "Anukriti Singh"
+  },
+  {
+    "email": "mahendran.s@kovaion.com",
+    "reason": "Automatic out-of-office response; postpone rather than sending an immediate follow-up.",
+    "classification": "OUT_OF_OFFICE",
+    "gmail_message_id": "19f9658b2f20ab2e",
+    "detected_at": "2026-07-25T05:20:00+05:30",
+    "permanent": false,
+    "suppress_until": "2026-07-28T05:20:00+05:30"
+  },
+  {
+    "email": "ceo@farmvaidya.ai",
+    "reason": "Human reply explicitly stated that Farm Vaidya is currently not interested.",
+    "classification": "HUMAN_NOT_INTERESTED",
+    "gmail_message_id": "19fa3a82908d3c9d",
+    "detected_at": "2026-07-28T08:53:55+05:30",
+    "permanent": true
+  },
+  {
+    "email": "anukriti.singh@rnf.tech",
+    "reason": "Human HRBP reply stated that RNF Technologies has no open positions aligned with the profile.",
+    "classification": "HUMAN_NO_MATCHING_OPENINGS",
+    "gmail_message_id": "19fa29b540dd7ef6",
+    "detected_at": "2026-07-28T08:53:55+05:30",
+    "permanent": true
+  },
+  {
+    "email": "anand@capsitech.com",
+    "reason": "Capsitech replied with an explicit instruction to use its official career portal for recruitment review.",
+    "classification": "HUMAN_APPLICATION_PORTAL_REDIRECT",
+    "gmail_message_id": "19fa7c4f7341a212",
+    "detected_at": "2026-07-28T13:58:00+05:30",
+    "permanent": true,
+    "replacement_url": "https://www.capsitech.com/career/"
+  }
+]

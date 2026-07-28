@@ -1,0 +1,3 @@
+[2026-06-18T09:36:57Z] start id=1005 platform=generic url=https://careers.salesforce.com/en/jobs/?search=ai+marketing
+[2026-06-18T09:37:07Z] listing links found: 764
+[2026-06-18T09:37:07Z] best match score=8.0 url=https://careers.salesforce.com/en/jobs/jr346747/field-marketing-sr-analyst-executive-programs-india/

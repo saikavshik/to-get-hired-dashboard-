@@ -1,0 +1,36 @@
+{
+  "profileHeadline": "Talent Acquisition Leader - Salesforce",
+  "profileLocation": "Bengaluru, Karnataka, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms she is a Salesforce Talent Acquisition Leader in Bengaluru.",
+    "Her About section identifies her as an Entry Level Hiring Strategist with 16+ years of APAC recruiting experience.",
+    "Recent activity frames the agentic enterprise as profoundly human and operationally agentic.",
+    "Her featured content discusses how AI is changing hiring at Salesforce and why taking risks matters."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_AND_ACTIVITY_CONFIRMED",
+    "source": "Authenticated LinkedIn profile and visible recent activity",
+    "verifiedAt": "2026-07-26T13:19:34.887Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_SALESFORCE_BENGALURU_TA_AND_ENTRY_LEVEL_SCOPE_CONFIRMED",
+    "note": "High-value Bengaluru recruiting leader with explicit entry-level hiring strategy experience."
+  },
+  "roleVerification": {
+    "title": "Salesforce Futureforce India new-grad pathways",
+    "result": "CURRENT_FUTUREFORCE_PIPELINE_OLD_REQ_STALE",
+    "url": "https://careers.salesforce.com/en/university/",
+    "secondaryUrl": "https://careers.salesforce.com/en/university/solution-engineering/",
+    "note": "Official Salesforce careers confirms India new-grad pathways including Solution Engineering, Sales Strategy, Customer Success, Tech and Product. Source requisition JR312920 remains unavailable, and no aligned live India requisition was confirmed, so no job ID is cited.",
+    "verifiedAt": "2026-07-26T13:19:34.887Z"
+  },
+  "liveRole": "Salesforce India Futureforce Solution Engineering, Sales Strategy or Customer Success pipeline",
+  "connectionNote": "Hi Nandini - your 'profoundly human, operationally agentic' view and entry-level hiring focus stood out. I'm a 2026 AI/ML grad exploring Futureforce India. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Nandini - your 'profoundly human, operationally agentic' view and entry-level hiring focus stood out. I'm a 2026 AI/ML grad and founder; I turned Rs 40K into a Rs 2.75Cr pipeline. Salesforce's India Futureforce Solution Engineering route sits at tech x customer impact, but I found no live req. Could my AI + GTM evidence merit a brief screen or routing?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Nandini: I can share a one-page proof sheet combining AI/ML projects with a Rs 2.75Cr GTM case. Which Futureforce India route is most credible for that mix - Solution Engineering, Sales Strategy or Customer Success?",
+  "followUpDmEdited": true,
+  "priorityScore": 94,
+  "priorityReason": "current Salesforce Bengaluru TA leader; explicit entry-level strategist; verified India Futureforce pathways; strong AI and GTM fit"
+}

@@ -1,0 +1,3 @@
+[2026-06-18T09:37:47Z] start id=1007 platform=generic url=https://careers.freshworks.com/jobs?query=marketing+ai
+[2026-06-18T09:37:58Z] listing links found: 84
+[2026-06-18T09:37:58Z] no listing match above threshold; using page content

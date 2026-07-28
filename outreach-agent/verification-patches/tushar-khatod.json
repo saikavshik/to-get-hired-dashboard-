@@ -1,0 +1,36 @@
+{
+  "company": "Samsara",
+  "companyEdited": true,
+  "profileHeadline": "Senior Recruiting Program Manager - EMEA & India @ Samsara (NYSE: IOT)",
+  "profileLocation": "India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms he is now a Senior Recruiting Program Manager for EMEA and India at Samsara.",
+    "The source's Razorpay employer classification is stale and has been corrected.",
+    "Samsara's official careers site currently lists Bengaluru roles, but no aligned early-career requisition was confirmed."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_SAMSARA_EMEA_INDIA_RECRUITING_PROGRAM_MANAGER",
+    "note": "Valid current recruiter rerouted from stale Razorpay classification to Samsara."
+  },
+  "roleVerification": {
+    "title": "Samsara India early-career AI, analytics, or operations pipeline",
+    "result": "CURRENT_BENGALURU_PIPELINE_NO_ALIGNED_JUNIOR_REQ_CONFIRMED",
+    "url": "https://www.samsara.com/company/careers/roles",
+    "note": "Official site confirms active Bengaluru hiring, but visible aligned roles are senior; draft asks for the correct future early-career route.",
+    "verifiedAt": "2026-07-26T12:17:30.435Z"
+  },
+  "liveRole": "Samsara India early-career AI, analytics, or operations pipeline — correct route requested",
+  "connectionNote": "Hi Tushar — your EMEA & India recruiting-program remit at Samsara stood out. I’m a 2026 AI/ML grad and founder in Bengaluru. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Tushar — your EMEA & India recruiting-program remit at Samsara stood out. I’m a 2026 AI/ML grad and founder; a ₹40K test generated a ₹2.75Cr pipeline. Samsara’s official site shows Bengaluru hiring, but I found no aligned junior req and won’t assume one. Which early-career route should I track across AI, analytics or operations?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Tushar: I can share a one-page operating case plus AI/ML project evidence. Since you manage recruiting programs across India, which Samsara talent community or future pipeline best fits a 2026 Bengaluru graduate?",
+  "followUpDmEdited": true,
+  "priorityScore": 72,
+  "priorityReason": "current Samsara EMEA and India recruiting program manager; stale source employer corrected; Bengaluru pipeline value"
+}

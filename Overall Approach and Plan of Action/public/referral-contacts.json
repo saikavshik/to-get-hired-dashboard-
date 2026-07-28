@@ -1,0 +1,5556 @@
+{
+  "updatedAt": "2026-07-24",
+  "methodology": {
+    "primary": "Explicit referral/job/internship/HR evidence, or a relevant professional role with a warm/high-value connection signal.",
+    "secondary": "Vendor, supplier, peer, or unclear contact retained for review and possible promotion.",
+    "note": "This is a conservative first-pass classification. Tier changes made in the dashboard are saved in that browser."
+  },
+  "contacts": [
+    {
+      "name": "Arun Volvo ( Amma Ref.)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919741784883"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-07-22",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Arun Volvo ( Amma Ref.).vcf"
+      ],
+      "id": "arun-volvo-amma-ref-784883",
+      "companiesReached": []
+    },
+    {
+      "name": "Bharath PU Anchors & Speakers",
+      "relationship": "University / peer network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918147952639"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Well connected",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 5,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Bharath PU Anchors & Speakers.vcf"
+      ],
+      "id": "bharath-pu-anchors-speakers-952639",
+      "companiesReached": []
+    },
+    {
+      "name": "Call Vinoth Harshil Gym Trainer",
+      "relationship": "Warm personal / referred contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919483470306"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Working as product analyst in Brother s company can get job /internship reference · Pratap is. My uncle's second son working for. IT",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 13,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Call Vinoth Harshil Gym Trainer.vcf"
+      ],
+      "id": "call-vinoth-harshil-gym-trainer-470306",
+      "companiesReached": []
+    },
+    {
+      "name": "Deepak Corprate Agency Owner",
+      "relationship": "Important-contact archive",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918147313402"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-12-20",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Marketing, all forms digital & physical , film industry, Netflix launched Short films",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Deepak Corprate Agency Owner.vcf"
+      ],
+      "id": "deepak-corprate-agency-owner-313402",
+      "companiesReached": []
+    },
+    {
+      "name": "Digital Dhanu GBP Google Business Profile Developer",
+      "relationship": "Marketing professional",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918130854678"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Digital Dhanu",
+      "title": "",
+      "lastTouch": "2026-01-05",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "HOD in strate college - france HQ well connected with educational institutions & can get entry to education UG programs for marga · Helps in analysing and suggesting changes to GBP",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 7,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Digital Dhanu GBP Google Business Profile Developer.vcf"
+      ],
+      "id": "digital-dhanu-gbp-google-business-profile-developer-854678",
+      "companiesReached": []
+    },
+    {
+      "status": "active",
+      "phones": [
+        "447448596660"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Validate role and request a warm introduction",
+      "classificationReason": "Manually identified in the chat as a warm or job-relevant reference.",
+      "classificationScore": 5,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Dinakar Uncle",
+      "relationship": "Family / personal network",
+      "tier": "primary",
+      "lastTouch": "2026-07-19",
+      "notes": "Recent family-network contact saved directly in the chat.",
+      "id": "dinakar-uncle-596660",
+      "companiesReached": []
+    },
+    {
+      "name": "Febin Purchasing Manager Big Market",
+      "relationship": "University / peer network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918951399700"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Reference sriram · Connect with shatkar jiju banglore properties",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Febin Purchasing Manager Big Market.vcf"
+      ],
+      "id": "febin-purchasing-manager-big-market-399700",
+      "companiesReached": []
+    },
+    {
+      "id": "gokul",
+      "name": "Gokul",
+      "relationship": "Personal referral",
+      "status": "active",
+      "companiesReached": [],
+      "lastTouch": "",
+      "nextAction": "Request warm intros",
+      "notes": "Currently consulting",
+      "tier": "primary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "name": "Haanan IBM PU Alumni",
+      "relationship": "Alumni / professional network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919086406282"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Haanan IBM PU Alumni.vcf"
+      ],
+      "id": "haanan-ibm-pu-alumni-406282",
+      "companiesReached": []
+    },
+    {
+      "name": "Jay Target Manyata Tech Park",
+      "relationship": "Company / professional network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "917904079303"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-03-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "+91 79040 79303 · Works as a video editor & operates Performance marketing for target can help in getting a job in target us company \nBanglore office - manyata hybrid job",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 9,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Jay Target Manyata Tech Park.vcf"
+      ],
+      "id": "jay-target-manyata-tech-park-079303",
+      "companiesReached": []
+    },
+    {
+      "name": "Jigyasa Saxena",
+      "relationship": "Warm personal / referred contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "917060365590"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Corporate connects · https://www.linkedin.com/posts/sunil-sethi-70424b1_strategyjobs-businessdevelopment-mbajobs-activity-7336952444905525249-Owh9?utm_source=share&utm_medium=member_android&rcm=ACoAAAYuPxEBVBP4ITgqlZwe3vmBXfuMl8r70pI · Sunil Sethi was my ex boss extremely dynamic",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Jigyasa Saxena.vcf"
+      ],
+      "id": "jigyasa-saxena-365590",
+      "companiesReached": []
+    },
+    {
+      "name": "Jishnu Jio",
+      "relationship": "Company / professional network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919110472537"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Has e commerce store \nNavneeth reference · principal@saividya.ac.in",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Jishnu Jio.vcf"
+      ],
+      "id": "jishnu-jio-472537",
+      "companiesReached": []
+    },
+    {
+      "name": "Lasya BLR Tata Hr",
+      "relationship": "HR / recruiting contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919821330479"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-10-12",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 10,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Lasya BLR Tata Hr.vcf"
+      ],
+      "id": "lasya-blr-tata-hr-330479",
+      "companiesReached": []
+    },
+    {
+      "name": "Manoj Purchase Dept. Atria ( Glory Principal Pa Ma'am Ref.)",
+      "relationship": "Academic / faculty network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918147942045"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Atria university",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Manoj Purchase Dept. Atria ( Glory Principal Pa Ma'am Ref.).vcf"
+      ],
+      "id": "manoj-purchase-dept-atria-glory-principal-pa-ma-am-ref-942045",
+      "companiesReached": []
+    },
+    {
+      "id": "meeting-sunday",
+      "name": "Meeting Sunday",
+      "relationship": "Personal referral",
+      "status": "active",
+      "companiesReached": [],
+      "lastTouch": "",
+      "nextAction": "Follow up on intro status",
+      "notes": "Currently consulting",
+      "tier": "primary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "id": "prashant-mama",
+      "name": "Prashant Mama",
+      "relationship": "Family / mentor network",
+      "status": "active",
+      "companiesReached": [],
+      "lastTouch": "",
+      "nextAction": "Update on job search progress",
+      "notes": "Currently consulting",
+      "tier": "primary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "name": "Prashant Uncle Software Pos Pavani",
+      "relationship": "Technology professional",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919663709769"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Prashant Uncle Software Pos Pavani.vcf"
+      ],
+      "id": "prashant-uncle-software-pos-pavani-709769",
+      "companiesReached": []
+    },
+    {
+      "name": "Pratap",
+      "relationship": "Academic / faculty network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919949596855"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-07-23",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "https://isbedu.my.site.com/ApplicantPortalAccelerator/s/ISBAdmissionsRegistrationForm?locale=uk&utm_source=organic&utm_medium=website · 91-8790657258/\n7207660322\n\npgpyl@isb.edu\n\nwww.isb.edu/pgpyl\n\nfacebook.com/isb_admissions\n\ninstagram.com/isb_admissions · https://www.isb.edu/en/research-thought-leadership/faculty/faculty-directory/madhu-viswanathan.html · [Name] Pavani Gokul Shivaramchandran J\n[Mobile] +919591326289 · https://www.linkedin.com/school/presidency-university-india/",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Pratap.vcf",
+        "Prathap Mama Hyd. (IT Ref.).vcf"
+      ],
+      "id": "pratap-596855",
+      "companiesReached": []
+    },
+    {
+      "status": "active",
+      "phones": [
+        "919600874477"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Validate role and request a warm introduction",
+      "classificationReason": "Manually identified in the chat as a warm or job-relevant reference.",
+      "classificationScore": 5,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Raja Ram Uncle",
+      "relationship": "Shri Ram uncle’s cousin; Nana contact",
+      "tier": "primary",
+      "lastTouch": "2026-07-20",
+      "notes": "Explicitly offered to refer the CV within Oracle and also to Google and Amazon.",
+      "id": "raja-ram-uncle-874477",
+      "companiesReached": []
+    },
+    {
+      "status": "active",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Validate role and request a warm introduction",
+      "classificationReason": "Manually identified in the chat as a warm or job-relevant reference.",
+      "classificationScore": 5,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Sai Visu Mama",
+      "relationship": "Family referral; number to collect from Nana",
+      "tier": "primary",
+      "lastTouch": "2024-09-27",
+      "notes": "Chat reminder: take Sai Visu Mama’s number from Nana.",
+      "id": "sai-visu-mama",
+      "companiesReached": []
+    },
+    {
+      "name": "Sarfraz Data Science Head ( Soum Ref. )",
+      "relationship": "Warm personal / referred contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "917760449876"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 5,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sarfraz Data Science Head ( Soum Ref. ).vcf"
+      ],
+      "id": "sarfraz-data-science-head-soum-ref-449876",
+      "companiesReached": []
+    },
+    {
+      "name": "Shivam Tomar Graphic Designer",
+      "relationship": "Important-contact archive",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918892832916"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-01-26",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Worked with AAP and v.good graphic designer & video editor · Also Works in omnicorn and top marketing companies , works as creatives - SEM well connected for marketing role opportunities in big 5 marketing companies",
+      "classificationReason": "Explicit job, internship, referral, HR, or strong-network evidence in the chat.",
+      "classificationScore": 10,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shivam Tomar Graphic Designer.vcf"
+      ],
+      "id": "shivam-tomar-graphic-designer-832916",
+      "companiesReached": []
+    },
+    {
+      "name": "Shivanaga Reddy Sai Springs",
+      "relationship": "Important-contact archive",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "919632811222"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-05-03",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Super useful for Real estate connections, marketing Connected with top realtors owners like, Sattva salarpuria , Vajram , etc.",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shivanaga Reddy Sai Springs.vcf"
+      ],
+      "id": "shivanaga-reddy-sai-springs-811222",
+      "companiesReached": []
+    },
+    {
+      "id": "sriram-officer",
+      "name": "Sri Ram Mama's Officer",
+      "relationship": "Sri Ram Mama network",
+      "status": "active",
+      "companiesReached": [
+        "SEZ / tech park access"
+      ],
+      "lastTouch": "",
+      "nextAction": "Confirm visitor access before campus visits",
+      "notes": "Consulting — coordinate with Sriram Mama referral tree",
+      "tier": "primary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "name": "Sudarshan Iyer Anna USA ( Sukumar Mama Ref.)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "15132066168"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Microbiology degree & settled in us",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sudarshan Iyer Anna USA ( Sukumar Mama Ref.).vcf"
+      ],
+      "id": "sudarshan-iyer-anna-usa-sukumar-mama-ref-066168",
+      "companiesReached": []
+    },
+    {
+      "status": "active",
+      "phones": [],
+      "emails": [],
+      "urls": [
+        "https://www.linkedin.com/in/sunil-sethi-70424b1"
+      ],
+      "organization": "",
+      "title": "",
+      "nextAction": "Validate role and request a warm introduction",
+      "classificationReason": "Manually identified in the chat as a warm or job-relevant reference.",
+      "classificationScore": 5,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Sunil Sethi",
+      "relationship": "Former boss / corporate connection",
+      "tier": "primary",
+      "lastTouch": "2025-11-06",
+      "notes": "Saved as a highly regarded former boss and a potentially valuable corporate connection.",
+      "id": "sunil-sethi",
+      "companiesReached": []
+    },
+    {
+      "status": "active",
+      "phones": [],
+      "emails": [
+        "Syed_ahmed12@infosys.com"
+      ],
+      "urls": [
+        "https://www.linkedin.com/in/syedquiserahmed"
+      ],
+      "organization": "",
+      "title": "",
+      "nextAction": "Validate role and request a warm introduction",
+      "classificationReason": "Manually identified in the chat as a warm or job-relevant reference.",
+      "classificationScore": 5,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Syed Quiser Ahmed",
+      "relationship": "Infosys leadership contact via Zafar Sir’s club",
+      "tier": "primary",
+      "lastTouch": "2025-11-06",
+      "notes": "Identified in the chat as an Infosys head who attended a responsible-AI event.",
+      "id": "syed-quiser-ahmed",
+      "companiesReached": []
+    },
+    {
+      "name": "Venkat Ganesh 2phy1 Cai",
+      "relationship": "Company / professional network",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918296926195"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "https://www.linkedin.com/in/syedquiserahmed?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app · INFOSYS HEAD - Had come for an event on responsible ai talk through Zafar sir s club · My ID is Syed_ahmed12@infosys.com",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Venkat Ganesh 2phy1 Cai.vcf"
+      ],
+      "id": "venkat-ganesh-2phy1-cai-926195",
+      "companiesReached": []
+    },
+    {
+      "name": "Vishal Anna Bujji Nanama",
+      "relationship": "Warm personal / referred contact",
+      "tier": "primary",
+      "status": "active",
+      "phones": [
+        "918125998811"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-25",
+      "nextAction": "Validate role and request a warm introduction",
+      "notes": "Ceo Customize Duniya",
+      "classificationReason": "Relevant professional role plus a warm or high-value connection signal.",
+      "classificationScore": 4,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vishal Anna Bujji Nanama.vcf"
+      ],
+      "id": "vishal-anna-bujji-nanama-998811",
+      "companiesReached": []
+    },
+    {
+      "name": "A101 Manoj Katpadi Sai Springs",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919944344624",
+        "917676836577"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Lead",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "A101 Manoj Katpadi Sai Springs.vcf"
+      ],
+      "id": "a101-manoj-katpadi-sai-springs-344624",
+      "companiesReached": []
+    },
+    {
+      "name": "Abdul Khadir Marketing For Companies",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919619532309"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Abdul Khadir Marketing For Companies.vcf"
+      ],
+      "id": "abdul-khadir-marketing-for-companies-532309",
+      "companiesReached": []
+    },
+    {
+      "name": "Abdul Valki Exports (Varsities, Hoodies , Tshirts )",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919880511342"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Good quality varsities & decent price 750 /pcs - 85pcs, 2 prints ,1 embroidery\n\nBanglore vendor · VALKI EXPORTS PVT LTD https://g.co/kgs/YmbtK6C · Kr market bus stand \nBus courier ,( for better courier partners )\n\n\nA1 TRAVELS ✅\nhttps://maps.app.goo.gl/6LE7AC5XNw7Ms7EH7",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -9,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Abdul Valki Exports (Varsities, Hoodies , Tshirts ).vcf"
+      ],
+      "id": "abdul-valki-exports-varsities-hoodies-tshirts-511342",
+      "companiesReached": []
+    },
+    {
+      "name": "Abfrl Rittika Aggarwal",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919916925754"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Usefull for internships under marketing · Nana ref",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Abfrl Rittika Aggarwal.vcf"
+      ],
+      "id": "abfrl-rittika-aggarwal-925754",
+      "companiesReached": []
+    },
+    {
+      "name": "Abhinav Sir SOD Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919611809279"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Abhinav Sir SOD Pu.vcf"
+      ],
+      "id": "abhinav-sir-sod-pu-809279",
+      "companiesReached": []
+    },
+    {
+      "name": "Abhishek dsa Photography Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918217888029"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Abhishek dsa Photography Pu.vcf"
+      ],
+      "id": "abhishek-dsa-photography-pu-888029",
+      "companiesReached": []
+    },
+    {
+      "name": "AFZAL Sir CQMS NCC",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918317397649"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Real estate business , political connections, etc.",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "AFZAL Sir CQMS NCC.vcf"
+      ],
+      "id": "afzal-sir-cqms-ncc-397649",
+      "companiesReached": []
+    },
+    {
+      "name": "Ajay Sir Civil Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919663779663"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf"
+      ],
+      "id": "ajay-sir-civil-pu-779663",
+      "companiesReached": []
+    },
+    {
+      "name": "Ajithnath",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919448234662"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Screen printing",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ajithnath.vcf"
+      ],
+      "id": "ajithnath-234662",
+      "companiesReached": []
+    },
+    {
+      "name": "Akash Customized Apparels - Chamrajpet",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917019409654"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-04-17",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Akash Customized Apparels - Chamrajpet.vcf"
+      ],
+      "id": "akash-customized-apparels-chamrajpet-409654",
+      "companiesReached": []
+    },
+    {
+      "name": "Akmal 4th Yr Intership Intrested",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919490362478"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-01",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Akmal 4th Yr Intership Intrested.vcf"
+      ],
+      "id": "akmal-4th-yr-intership-intrested-362478",
+      "companiesReached": []
+    },
+    {
+      "name": "Akshay Kulcha Korner Owner It Gloves India",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919187095060"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-04-08",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Akshay Kulcha Korner Owner It Gloves India.vcf"
+      ],
+      "id": "akshay-kulcha-korner-owner-it-gloves-india-095060",
+      "companiesReached": []
+    },
+    {
+      "name": "Amal Agra Vendor Varsity Jackets, T Shirts",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917994861847"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Bel Internship \nTaiwan internship \nResearch paper publications · Bel Internship · Apparels printing",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -10,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Amal Agra Vendor Varsity Jackets, T Shirts.vcf"
+      ],
+      "id": "amal-agra-vendor-varsity-jackets-t-shirts-861847",
+      "companiesReached": []
+    },
+    {
+      "name": "Amir Cake Crew Delivery",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918002528177"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Amir Cake Crew Delivery.vcf"
+      ],
+      "id": "amir-cake-crew-delivery-528177",
+      "companiesReached": []
+    },
+    {
+      "name": "Amit Sharma BNB",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918839188864"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-02-07",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Amit Sharma BNB.vcf"
+      ],
+      "id": "amit-sharma-bnb-188864",
+      "companiesReached": []
+    },
+    {
+      "name": "Ananya DSA Core Committee",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919535101630"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ananya DSA Core Committee.vcf"
+      ],
+      "id": "ananya-dsa-core-committee-101630",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "8777089880"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Anikesh — Vibgyor High Yelahanka",
+      "relationship": "School contact",
+      "tier": "secondary",
+      "lastTouch": "2026-01-08",
+      "notes": "Vibgyor High, Yelahanka contact.",
+      "id": "anikesh-vibgyor-high-yelahanka-089880",
+      "companiesReached": []
+    },
+    {
+      "name": "Aniket MHS Ugc Agency",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919901890947"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-05-26",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Aniket MHS Ugc Agency.vcf"
+      ],
+      "id": "aniket-mhs-ugc-agency-890947",
+      "companiesReached": []
+    },
+    {
+      "name": "Anthony Raj(Gift Links) Apparels (ANZ)",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919739099016"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Anthony Raj(Gift Links) Apparels (ANZ).vcf"
+      ],
+      "id": "anthony-raj-gift-links-apparels-anz-099016",
+      "companiesReached": []
+    },
+    {
+      "name": "Anu Sukhdev PU",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919731451035"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Anu Sukhdev PU.vcf"
+      ],
+      "id": "anu-sukhdev-pu-451035",
+      "companiesReached": []
+    },
+    {
+      "name": "Anuj Performance Marketer Tivali Studio",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919501776070"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Tivali Studio",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Anuj Performance Marketer Tivali Studio.vcf"
+      ],
+      "id": "anuj-performance-marketer-tivali-studio-776070",
+      "companiesReached": []
+    },
+    {
+      "name": "Arbaz , Vallar Fitness T Shirt Requirements",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917892732910"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Wants to see sample for dry fit",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Arbaz , Vallar Fitness T Shirt Requirements.vcf"
+      ],
+      "id": "arbaz-vallar-fitness-t-shirt-requirements-732910",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "8951257907"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Areca Distributors Cottonpete",
+      "relationship": "Tableware distributor",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Areca-products distributor in Cottonpete.",
+      "id": "areca-distributors-cottonpete-257907",
+      "companiesReached": []
+    },
+    {
+      "name": "Arjun Geetham College Dsa",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918608853289"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Client follow up",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Arjun Geetham College Dsa.vcf"
+      ],
+      "id": "arjun-geetham-college-dsa-853289",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "918095530655"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Arsanal",
+      "relationship": "Performance-marketing peer",
+      "tier": "secondary",
+      "lastTouch": "2026-05-10",
+      "notes": "Looking for performance-marketing internships and projects.",
+      "id": "arsanal-530655",
+      "companiesReached": []
+    },
+    {
+      "name": "Aryan Nss Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919650087025"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Blood banks , LG- CSR activities · Dad is AWS director position",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Aryan Nss Pu.vcf"
+      ],
+      "id": "aryan-nss-pu-087025",
+      "companiesReached": []
+    },
+    {
+      "name": "Asif Sir OS PU Mohamed",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919916470097"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf"
+      ],
+      "id": "asif-sir-os-pu-mohamed-470097",
+      "companiesReached": []
+    },
+    {
+      "name": "Aurobindo Sir Marketing Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919740151846"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf"
+      ],
+      "id": "aurobindo-sir-marketing-pu-151846",
+      "companiesReached": []
+    },
+    {
+      "name": "Ayush Techno Sport Manufacturer Tiruppur",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917708439940"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ayush Techno Sport Manufacturer Tiruppur.vcf"
+      ],
+      "id": "ayush-techno-sport-manufacturer-tiruppur-439940",
+      "companiesReached": []
+    },
+    {
+      "name": "Azharuddin Dsa Photographer Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919059469239"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Azharuddin Dsa Photographer Pu.vcf"
+      ],
+      "id": "azharuddin-dsa-photographer-pu-469239",
+      "companiesReached": []
+    },
+    {
+      "name": "Balu Om Vijayalakshmi Printing Tirpur",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919159470701"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Balu Om Vijayalakshmi Printing Tirpur.vcf"
+      ],
+      "id": "balu-om-vijayalakshmi-printing-tirpur-470701",
+      "companiesReached": []
+    },
+    {
+      "name": "Bangi Kumar Concentrix Corp.",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "7799565199"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Concentrix",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Bangi Kumar Concentrix Corp..vcf"
+      ],
+      "id": "bangi-kumar-concentrix-corp-565199",
+      "companiesReached": []
+    },
+    {
+      "name": "Banners , Big Cheques Printing Sheshadripuram",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919535307827"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Banners , Big Cheques Printing Sheshadripuram.vcf"
+      ],
+      "id": "banners-big-cheques-printing-sheshadripuram-307827",
+      "companiesReached": []
+    },
+    {
+      "name": "Bhakti creations Awards , Gifting Cottonpete",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919845290249"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Bhakti creations",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "LEAF 2 PLATE ( Areca leaf disposable plates & siali sal leaf plates ) ಅಡಿಕೆ ಹಾಳೆ ತಟ್ಟೆ\n091138 39557\n\n https://g.co/kgs/KQZHSBt · VC Eco products (Areca & paper plates,cups manufacturers)\n091489 26895\n\n https://g.co/kgs/rU17WNm",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Bhakti creations Awards , Gifting Cottonpete.vcf"
+      ],
+      "id": "bhakti-creations-awards-gifting-cottonpete-290249",
+      "companiesReached": []
+    },
+    {
+      "name": "Bhavesh Bold Elephant Print On Demand Mumbai",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918655196961"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-09-04",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Does single pcs , acid wash good quality tshirts",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Bhavesh Bold Elephant Print On Demand Mumbai.vcf"
+      ],
+      "id": "bhavesh-bold-elephant-print-on-demand-mumbai-196961",
+      "companiesReached": []
+    },
+    {
+      "name": "Brijesh Kumar Sir SOD pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919844763630"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Brijesh Kumar Sir SOD pu.vcf"
+      ],
+      "id": "brijesh-kumar-sir-sod-pu-763630",
+      "companiesReached": []
+    },
+    {
+      "name": "Catalogue Stand Pahad Gunj Dhru Batra",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919999094345"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "This guy is from Delhi and has provided us the bottle . Cost 500 per piece.",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Catalogue Stand Pahad Gunj Dhru Batra.vcf"
+      ],
+      "id": "catalogue-stand-pahad-gunj-dhru-batra-094345",
+      "companiesReached": []
+    },
+    {
+      "name": "Chandan Internship Intrested 2nd Yr",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-01",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Chandan Internship Intrested 2nd Yr.vcf"
+      ],
+      "id": "chandan-internship-intrested-2nd-yr",
+      "companiesReached": []
+    },
+    {
+      "name": "Chandra",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919443454275"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Chandra.vcf"
+      ],
+      "id": "chandra-454275",
+      "companiesReached": []
+    },
+    {
+      "name": "Class Coordinator Sapna Ma'am Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918105254854"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Data science club ! · Also can get project lists and conferences to attend",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf",
+        "Class Coordinator Sapna Ma'am Pu.vcf"
+      ],
+      "id": "class-coordinator-sapna-ma-am-pu-254854",
+      "companiesReached": []
+    },
+    {
+      "name": "Custom Shape Sticker , Packaging Material Box- , Lamination Gopi SS Lamination Sultanpete",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919742740111"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "https://www.facebook.com/share/r/19qGZVewRw/ · Tiruppur imp vendor for \nWater bottles !",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -12,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Custom Shape Sticker , Packaging Material Box- , Lamination Gopi SS Lamination Sultanpete.vcf"
+      ],
+      "id": "custom-shape-sticker-packaging-material-box-lamination-gopi-ss-laminat-740111",
+      "companiesReached": []
+    },
+    {
+      "name": "Deepak Front End Intern (Capgemini, Infosis)",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918296241223"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Deepak Front End Intern (Capgemini, Infosis).vcf"
+      ],
+      "id": "deepak-front-end-intern-capgemini-infosis-241223",
+      "companiesReached": []
+    },
+    {
+      "name": "Dev Raj Dsa Core Committee",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919591546214"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Y combinators - incubation cell LA BASED U.S",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Dev Raj Dsa Core Committee.vcf"
+      ],
+      "id": "dev-raj-dsa-core-committee-546214",
+      "companiesReached": []
+    },
+    {
+      "name": "Dharani Iitm",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918660501056"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Dharani Iitm.vcf"
+      ],
+      "id": "dharani-iitm-501056",
+      "companiesReached": []
+    },
+    {
+      "name": "Dhiman Kii Prints (Brother Is Owner)",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919875900467"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Dhiman Kii Prints (Brother Is Owner).vcf"
+      ],
+      "id": "dhiman-kii-prints-brother-is-owner-900467",
+      "companiesReached": []
+    },
+    {
+      "name": "Dileep Nithin Friend",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919944856788"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Food business & trying for badminton institute",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Dileep Nithin Friend.vcf"
+      ],
+      "id": "dileep-nithin-friend-856788",
+      "companiesReached": []
+    },
+    {
+      "name": "Dixcy Fabric Gowthaman Ludhiana",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919080103535",
+        "919994442224"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Dixcy Fabric Gowthaman Ludhiana.vcf"
+      ],
+      "id": "dixcy-fabric-gowthaman-ludhiana-103535",
+      "companiesReached": []
+    },
+    {
+      "name": "Dixcy Gowtham S",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919110812337"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Dixcy Gowtham S.vcf"
+      ],
+      "id": "dixcy-gowtham-s-812337",
+      "companiesReached": []
+    },
+    {
+      "name": "Dsa Dean Pu Head Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919648774394"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf"
+      ],
+      "id": "dsa-dean-pu-head-pu-774394",
+      "companiesReached": []
+    },
+    {
+      "name": "Exporters India Lead Generation & Conversation Agency",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918585910146"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "To call soon",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Exporters India Lead Generation & Conversation Agency.vcf"
+      ],
+      "id": "exporters-india-lead-generation-conversation-agency-910146",
+      "companiesReached": []
+    },
+    {
+      "name": "Farhan Nafs Motors Kammanahalli",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918861083251"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-02-24",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Farhan Nafs Motors Kammanahalli.vcf"
+      ],
+      "id": "farhan-nafs-motors-kammanahalli-083251",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9999502096"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Faux Leather Jackets Supplier",
+      "relationship": "Apparel supplier",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Faux-leather jackets supplier.",
+      "id": "faux-leather-jackets-supplier-502096",
+      "companiesReached": []
+    },
+    {
+      "name": "Ganesh Porter Guy -Location For Yash Vendor",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918970576959"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-03-22",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Call & coordinate",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ganesh Porter Guy -Location For Yash Vendor.vcf"
+      ],
+      "id": "ganesh-porter-guy-location-for-yash-vendor-576959",
+      "companiesReached": []
+    },
+    {
+      "name": "Ganesh SVIT Films",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918296192963"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ganesh SVIT Films.vcf"
+      ],
+      "id": "ganesh-svit-films-192963",
+      "companiesReached": []
+    },
+    {
+      "name": "Gauravi Innovation Lab",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918095816957"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Events lead · https://linktr.ee/qdprints.com",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Gauravi Innovation Lab.vcf"
+      ],
+      "id": "gauravi-innovation-lab-816957",
+      "companiesReached": []
+    },
+    {
+      "name": "Gopal Gowda Notary Advocate Yelhanka Nes",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917829467128"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Custom suits shivaji nagar · https://www.instagram.com/varun_annadani?igsh=cjd2YThwa3FxMDZk",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "2 contacts.vcf"
+      ],
+      "id": "gopal-gowda-notary-advocate-yelhanka-nes-467128",
+      "companiesReached": []
+    },
+    {
+      "name": "Gopal Krishnan Scoot Tiruppur",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "916380952304"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Gopal Krishnan Scoot Tiruppur.vcf"
+      ],
+      "id": "gopal-krishnan-scoot-tiruppur-952304",
+      "companiesReached": []
+    },
+    {
+      "name": "Gowtham Ani Arts Flex , Banner Printing Nes Yelhanka",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Gowtham Ani Arts Flex , Banner Printing Nes Yelhanka.vcf"
+      ],
+      "id": "gowtham-ani-arts-flex-banner-printing-nes-yelhanka",
+      "companiesReached": []
+    },
+    {
+      "name": "Guna Sir Jersey Printing (Mani Swami Ref.)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Guna Sir Jersey Printing (Mani Swami Ref.).vcf"
+      ],
+      "id": "guna-sir-jersey-printing-mani-swami-ref",
+      "companiesReached": []
+    },
+    {
+      "name": "Habib Rayyan Ref.",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "916366699999"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Habib Rayyan Ref..vcf"
+      ],
+      "id": "habib-rayyan-ref-699999",
+      "companiesReached": []
+    },
+    {
+      "name": "Hardik Video Editing Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917406541744"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Hardik Video Editing Pu.vcf"
+      ],
+      "id": "hardik-video-editing-pu-541744",
+      "companiesReached": []
+    },
+    {
+      "name": "Hemant Eshwar Wedding CARDS",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919901804023"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Hemant Eshwar Wedding CARDS.vcf"
+      ],
+      "id": "hemant-eshwar-wedding-cards-804023",
+      "companiesReached": []
+    },
+    {
+      "name": "Hidayathulla Khan Uncle (Rayyan Dad / Printing Press)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919886991235"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Printing press / poltics",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Hidayathulla Khan Uncle (Rayyan Dad  Printing Press).vcf"
+      ],
+      "id": "hidayathulla-khan-uncle-rayyan-dad-printing-press-991235",
+      "companiesReached": []
+    },
+    {
+      "name": "Himanshu Technosport Stockist Zealous Ventures Tiruppur",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919952222261"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Zealous Ventures",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Techno sport Tiruppur · Polyester best fabric · Paper- Santosh transasia sales sindicate sultanpete -good shed road \nMarudhar paper-alsur  , devatha papers- kamaraj road \n\nPrinting: digital -sultanpete,\n9036080468 Usha digital printing \n \nOffset - rayyan dad \n\nLamination- rayyan dad \n\nFolding/ creasing- rayyan dad\n\nCutting - sultanpete, shivaji\n\nPackaging - self",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -15,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Himanshu Technosport Stockist Zealous Ventures Tiruppur.vcf"
+      ],
+      "id": "himanshu-technosport-stockist-zealous-ventures-tiruppur-222261",
+      "companiesReached": []
+    },
+    {
+      "name": "Hirek Shah Strate College (School Of Design ) HOD",
+      "relationship": "Academic / faculty network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919158579403"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-01-04",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Hirek Shah Strate College (School Of Design ) HOD.vcf"
+      ],
+      "id": "hirek-shah-strate-college-school-of-design-hod-579403",
+      "companiesReached": []
+    },
+    {
+      "name": "IL Parthiban Krishnan",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919986073414"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Manufacturer in Mumbai , wowen cloth material , could give material for very cheap at times free if required , wants a website for free in return · https://newhorizoncollegeofengineering.in/events-iste/ · Big lead",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "IL Parthiban Krishnan.vcf",
+        "Parthiban Krishnan Shirts Vendor.vcf"
+      ],
+      "id": "il-parthiban-krishnan-073414",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "918790657258",
+        "7207660322"
+      ],
+      "emails": [
+        "pgpyl@isb.edu"
+      ],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "ISB PGPYL Admissions",
+      "relationship": "Education / admissions contact",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "ISB PGPYL admissions contact details and application link saved in the chat.",
+      "id": "isb-pgpyl-admissions-657258",
+      "companiesReached": []
+    },
+    {
+      "name": "Jacob Katikala SIF parrogate Indore Inner Wear",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919632200144"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Jacob Katikala SIF parrogate Indore Inner Wear.vcf"
+      ],
+      "id": "jacob-katikala-sif-parrogate-indore-inner-wear-200144",
+      "companiesReached": []
+    },
+    {
+      "name": "Jagan Sir Math Faculty PU",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919894721323"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-02",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Mat - Numerical methods & \nOptimization techniques",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "3 contacts.vcf"
+      ],
+      "id": "jagan-sir-math-faculty-pu-721323",
+      "companiesReached": []
+    },
+    {
+      "name": "Jayanth Dsa Web designing Internship",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Jayanth Dsa Web designing Internship.vcf"
+      ],
+      "id": "jayanth-dsa-web-designing-internship",
+      "companiesReached": []
+    },
+    {
+      "name": "Kala Attha",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917598982008"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Coimbatore!",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Kala Attha.vcf"
+      ],
+      "id": "kala-attha-982008",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9787377348"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Kalai",
+      "relationship": "SEO / AEO / GEO platform contact",
+      "tier": "secondary",
+      "lastTouch": "2026-05-10",
+      "notes": "Runs or works with a platform in SEO, AEO, and GEO.",
+      "id": "kalai-377348",
+      "companiesReached": []
+    },
+    {
+      "name": "Kannan Sir MD manufacturing Unit (TBH) Santhosh Ref. Merchandise",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919788338316"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Kannan Sir MD manufacturing Unit (TBH) Santhosh Ref. Merchandise.vcf"
+      ],
+      "id": "kannan-sir-md-manufacturing-unit-tbh-santhosh-ref-merchandise-338316",
+      "companiesReached": []
+    },
+    {
+      "name": "Karthikeyan Gokula Varshni Sticker",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918838418609",
+        "918220280552"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Karthikeyan Gokula Varshni Sticker.vcf"
+      ],
+      "id": "karthikeyan-gokula-varshni-sticker-418609",
+      "companiesReached": []
+    },
+    {
+      "name": "Kartik Social Networker",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919620871515"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "9999502096- faux leather jackets\n9894782028- srinivas original leather jackets",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Kartik Social Networker.vcf"
+      ],
+      "id": "kartik-social-networker-871515",
+      "companiesReached": []
+    },
+    {
+      "name": "Kavitha Ma'am Math Summer Term",
+      "relationship": "Academic / faculty network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919686887295"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-02",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Mat - Numerical methods & \nOptimization techniques",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "3 contacts.vcf"
+      ],
+      "id": "kavitha-ma-am-math-summer-term-887295",
+      "companiesReached": []
+    },
+    {
+      "name": "Kiran Nokia Manyatha Tech Park",
+      "relationship": "Company / professional network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "9611588557"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Kiran Nokia Manyatha Tech Park.vcf"
+      ],
+      "id": "kiran-nokia-manyatha-tech-park-588557",
+      "companiesReached": []
+    },
+    {
+      "name": "kishan Video Editor (Vikas Ref.)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919742746532"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Video editor",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "kishan Video Editor (Vikas Ref.).vcf"
+      ],
+      "id": "kishan-video-editor-vikas-ref-746532",
+      "companiesReached": []
+    },
+    {
+      "name": "Kk ❣️💫",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919686583855",
+        "917892209248"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Trading!",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Kk ❣️💫.vcf"
+      ],
+      "id": "kk-583855",
+      "companiesReached": []
+    },
+    {
+      "name": "Koushik Python Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919916704061"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf"
+      ],
+      "id": "koushik-python-pu-704061",
+      "companiesReached": []
+    },
+    {
+      "name": "Lalitha Ma'am Ml Research Paper",
+      "relationship": "Academic / faculty network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919865661521"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Research papers!",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Lalitha Ma'am Ml Research Paper.vcf"
+      ],
+      "id": "lalitha-ma-am-ml-research-paper-661521",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9113839557"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Leaf 2 Plate",
+      "relationship": "Areca-leaf tableware manufacturer",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Areca and sal-leaf disposable plates supplier.",
+      "id": "leaf-2-plate-839557",
+      "companiesReached": []
+    },
+    {
+      "name": "Lions Club",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918123972044"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Lions Club.vcf"
+      ],
+      "id": "lions-club-972044",
+      "companiesReached": []
+    },
+    {
+      "name": "Ludhiana Polyester Sahil Jain Tshirts Bharat fab",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919988272484"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Bharat fab",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ludhiana Polyester Sahil Jain Tshirts Bharat fab.vcf"
+      ],
+      "id": "ludhiana-polyester-sahil-jain-tshirts-bharat-fab-272484",
+      "companiesReached": []
+    },
+    {
+      "name": "mahalakshmi Indiamart Paid Leads",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919113027314"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "mahalakshmi",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "mahalakshmi Indiamart Paid Leads.vcf"
+      ],
+      "id": "mahalakshmi-indiamart-paid-leads-027314",
+      "companiesReached": []
+    },
+    {
+      "name": "Mahesh Notary Advocate Asst. Nes",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919036963273"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Custom suits shivaji nagar · https://www.instagram.com/varun_annadani?igsh=cjd2YThwa3FxMDZk",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "2 contacts.vcf"
+      ],
+      "id": "mahesh-notary-advocate-asst-nes-963273",
+      "companiesReached": []
+    },
+    {
+      "name": "Mala Reddy Uncle Kii Prints",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919849209693"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Son is CFA \nalso into real estate",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mala Reddy Uncle Kii Prints.vcf"
+      ],
+      "id": "mala-reddy-uncle-kii-prints-209693",
+      "companiesReached": []
+    },
+    {
+      "id": "mama-it-ref",
+      "name": "Mama IT ref",
+      "relationship": "Sri Ram Mama IT network",
+      "status": "pending",
+      "companiesReached": [],
+      "lastTouch": "",
+      "nextAction": "Initial conversation — not yet started",
+      "notes": "Yet to talk",
+      "tier": "secondary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "name": "Mani Swami Ayyappa (B'lore Apparels Contact)",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919108000223"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "B'lore apparel vendors",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mani Swami Ayyappa (B'lore Apparels Contact).vcf"
+      ],
+      "id": "mani-swami-ayyappa-b-lore-apparels-contact-000223",
+      "companiesReached": []
+    },
+    {
+      "name": "Manjunath Bro Performance Marketing & Printigly Printing Hub",
+      "relationship": "Marketing professional",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-08-30",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "+91 72049 10047 · Good for QD-PRINTS performance marketing have to check ROI & analytics · Also good with development - crm , phone caller connected data base , wooh commerce integrations · https://woocommerce.com/",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Manjunath Bro Performance Marketing & Printigly Printing Hub.vcf"
+      ],
+      "id": "manjunath-bro-performance-marketing-printigly-printing-hub",
+      "companiesReached": []
+    },
+    {
+      "name": "Manoj Product Photo Shoot Cameraman Brownie Circle",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918123433763"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "gowthammerch@gmail.com",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Manoj Product Photo Shoot Cameraman Brownie Circle.vcf"
+      ],
+      "id": "manoj-product-photo-shoot-cameraman-brownie-circle-433763",
+      "companiesReached": []
+    },
+    {
+      "id": "manya",
+      "name": "Manya",
+      "relationship": "Personal referral",
+      "status": "pending",
+      "companiesReached": [],
+      "lastTouch": "",
+      "nextAction": "Reach out",
+      "notes": "Yet to talk",
+      "tier": "secondary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "name": "Mediagarh - Best Education Marketing Agency (Jodhpur)",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919761692241"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Mediagarh - Best Education Marketing Agency (Jodhpur)",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mediagarh - Best Education Marketing Agency (Jodhpur).vcf"
+      ],
+      "id": "mediagarh-best-education-marketing-agency-jodhpur-692241",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9003224800"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Mega Digital Flex & Vinyl Printing",
+      "relationship": "Printing vendor",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Digital flex and vinyl printing vendor.",
+      "id": "mega-digital-flex-vinyl-printing-224800",
+      "companiesReached": []
+    },
+    {
+      "name": "Milan Ventures Cult Gym Real-estate",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Milan Ventures Cult Gym Real-estate.vcf"
+      ],
+      "id": "milan-ventures-cult-gym-real-estate",
+      "companiesReached": []
+    },
+    {
+      "name": "Millionaize Prabhansh Kharkwal",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918449123811"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Millionaize Prabhansh Kharkwal.vcf"
+      ],
+      "id": "millionaize-prabhansh-kharkwal-123811",
+      "companiesReached": []
+    },
+    {
+      "name": "Mohan (Sales Qikink) Tirpur (Parthi Sir Ref.) Bulk Sales",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919786813135"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "GP YARNS\nhttps://maps.app.goo.gl/rJPznKmqcMHTHxr3A?g_st=iw",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mohan (Sales Qikink) Tirpur (Parthi Sir Ref.) Bulk Sales.vcf"
+      ],
+      "id": "mohan-sales-qikink-tirpur-parthi-sir-ref-bulk-sales-813135",
+      "companiesReached": []
+    },
+    {
+      "name": "Mohan Cherian MBA Interns PU",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919663627995"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mohan Cherian MBA Interns PU.vcf"
+      ],
+      "id": "mohan-cherian-mba-interns-pu-627995",
+      "companiesReached": []
+    },
+    {
+      "name": "Mohan Raj Shell Petrol Bunk Yeshwantpur",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919900962339"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-04-23",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Yeshwanpur shell petrol bunk owner, has 4 more bunks",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mohan Raj Shell Petrol Bunk Yeshwantpur.vcf"
+      ],
+      "id": "mohan-raj-shell-petrol-bunk-yeshwantpur-962339",
+      "companiesReached": []
+    },
+    {
+      "name": "Monika CR",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917676462340"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Lead rvce yet to pitch",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Monika CR.vcf"
+      ],
+      "id": "monika-cr-462340",
+      "companiesReached": []
+    },
+    {
+      "name": "Mr Cheney Linno Fab Imports Apparel Sourcing",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "9113567550747"
+      ],
+      "emails": [
+        "cheney@linnoyee.com"
+      ],
+      "urls": [],
+      "organization": "Linno International",
+      "title": "Fabrics",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Chinese imports vendor",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -9,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Mr Cheney Linno Fab Imports Apparel Sourcing.vcf"
+      ],
+      "id": "mr-cheney-linno-fab-imports-apparel-sourcing-550747",
+      "companiesReached": []
+    },
+    {
+      "name": "Nagulan Tiruppur",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919092225161"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nagulan Tiruppur.vcf"
+      ],
+      "id": "nagulan-tiruppur-225161",
+      "companiesReached": []
+    },
+    {
+      "name": "Naisha E NCC",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918296225910"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Naisha E NCC.vcf"
+      ],
+      "id": "naisha-e-ncc-225910",
+      "companiesReached": []
+    },
+    {
+      "name": "Nandhana Garments Muruganandam Tpur, M.D.",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919791422227"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nandhana Garments Muruganandam Tpur, M.D..vcf"
+      ],
+      "id": "nandhana-garments-muruganandam-tpur-m-d-422227",
+      "companiesReached": []
+    },
+    {
+      "name": "Nanju Swamy Caps Printing B'lore",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919844831103"
+      ],
+      "emails": [
+        "nanjundaswamy82@gmail.com"
+      ],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "This guy is from bangalore for caps and all items",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nanju Swamy Caps Printing B'lore.vcf",
+        "Nanjundaswamy mak pm Basavaraju.vcf"
+      ],
+      "id": "nanju-swamy-caps-printing-b-lore-831103",
+      "companiesReached": []
+    },
+    {
+      "name": "Natrajan Ayyapa (Lodges Tamilnadu)",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919976987501"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Good business knowledge and network has built team for his business and ready to offer help anytime",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Natrajan Ayyapa (Lodges Tamilnadu).vcf"
+      ],
+      "id": "natrajan-ayyapa-lodges-tamilnadu-987501",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "8903721904"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Nidhish",
+      "relationship": "Multi-domain marketing specialist",
+      "tier": "secondary",
+      "lastTouch": "2026-05-10",
+      "notes": "Works across multiple marketing domains.",
+      "id": "nidhish-721904",
+      "companiesReached": []
+    },
+    {
+      "name": "Nikhil Free Lancer SAAS Developer",
+      "relationship": "Technology professional",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "9148848190"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-04-17",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "091488 48190",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nikhil Free Lancer SAAS Developer.vcf"
+      ],
+      "id": "nikhil-free-lancer-saas-developer-848190",
+      "companiesReached": []
+    },
+    {
+      "name": "Nishanth Banner Printing Best Price",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919663321459"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-04",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Vinyl Banners & cloth banner best price",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nishanth Banner Printing Best Price.vcf"
+      ],
+      "id": "nishanth-banner-printing-best-price-321459",
+      "companiesReached": []
+    },
+    {
+      "name": "Nisitha Web Developer Pu Internship",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919019058876"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Web developer",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nisitha Web Developer Pu Internship.vcf"
+      ],
+      "id": "nisitha-web-developer-pu-internship-058876",
+      "companiesReached": []
+    },
+    {
+      "name": "Nithin Indus League",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917358058097"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-04-13",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Nithin Indus League.vcf"
+      ],
+      "id": "nithin-indus-league-058097",
+      "companiesReached": []
+    },
+    {
+      "name": "Noel Alban Bhaiya Designer",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917075170333"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Very high profile clients",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Noel Alban Bhaiya Designer.vcf"
+      ],
+      "id": "noel-alban-bhaiya-designer-170333",
+      "companiesReached": []
+    },
+    {
+      "name": "Ojhallll",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917349595831"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "University's \nOfficiall Marketing Club President \nElfortuna",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ojhallll.vcf"
+      ],
+      "id": "ojhallll-595831",
+      "companiesReached": []
+    },
+    {
+      "name": "Om shree Offset Printers Cottonpete",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919916266271"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-04",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Best price offset printers",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Om shree Offset Printers Cottonpete.vcf"
+      ],
+      "id": "om-shree-offset-printers-cottonpete-266271",
+      "companiesReached": []
+    },
+    {
+      "name": "Om Vijaylaxmi HD Print Sunil Kumar",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919944415218"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Tirpur ! · Landmark hotel",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Om Vijaylaxmi HD Print Sunil Kumar.vcf"
+      ],
+      "id": "om-vijaylaxmi-hd-print-sunil-kumar-415218",
+      "companiesReached": []
+    },
+    {
+      "name": "Ovs Shiva Subramanian",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919047376626",
+        "919952344423"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ovs Shiva Subramanian.vcf"
+      ],
+      "id": "ovs-shiva-subramanian-376626",
+      "companiesReached": []
+    },
+    {
+      "name": "Pallav Gst Registration (Yash Ref.)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919916144870"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Pallav Gst Registration (Yash Ref.).vcf"
+      ],
+      "id": "pallav-gst-registration-yash-ref-144870",
+      "companiesReached": []
+    },
+    {
+      "name": "Parthi (GP YARNS )LANDMAARK Hotel Tirupur",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919894300620"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Landmaark Hotels\nNoyyal Road\nhttp://landmaarkhotels.com",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Parthi (GP YARNS )LANDMAARK Hotel Tirupur.vcf"
+      ],
+      "id": "parthi-gp-yarns-landmaark-hotel-tirupur-300620",
+      "companiesReached": []
+    },
+    {
+      "name": "Pavani Gokul Anna",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919591326289"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-07-19",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Gokul anna - bosh",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "6 contacts.vcf",
+        "Pavani Gokul Anna.vcf"
+      ],
+      "id": "pavani-gokul-anna-326289",
+      "companiesReached": []
+    },
+    {
+      "name": "Piyush Ad Copy Writer",
+      "relationship": "Marketing professional",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917014616178"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-01-26",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Performance marketing, creative strategy  , ad copy writer",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Piyush Ad Copy Writer.vcf"
+      ],
+      "id": "piyush-ad-copy-writer-616178",
+      "companiesReached": []
+    },
+    {
+      "name": "Prabhu Kjc",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917672065391"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "KJC college embasidor",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Prabhu Kjc.vcf"
+      ],
+      "id": "prabhu-kjc-065391",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9131558984"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Prachi — Performance Marketer",
+      "relationship": "Performance-marketing specialist",
+      "tier": "secondary",
+      "lastTouch": "2026-05-10",
+      "notes": "Performance marketer saved directly in the chat.",
+      "id": "prachi-performance-marketer-558984",
+      "companiesReached": []
+    },
+    {
+      "name": "Prachi Aunty Pavani Som Asst.Dean",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919972400434"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "6 contacts.vcf"
+      ],
+      "id": "prachi-aunty-pavani-som-asst-dean-400434",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9341211116"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Prakash Sir — Vasavi Files & Folders",
+      "relationship": "Paper and packaging supplier",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Cottonpete supplier for paper, packaging, and custom cutting.",
+      "id": "prakash-sir-vasavi-files-folders-211116",
+      "companiesReached": []
+    },
+    {
+      "name": "Pramodh Voya Manyatha",
+      "relationship": "Company / professional network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918105923070"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Voya corp. Manyatha",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Pramodh Voya Manyatha.vcf"
+      ],
+      "id": "pramodh-voya-manyatha-923070",
+      "companiesReached": []
+    },
+    {
+      "name": "Prassanna Tiruppur ( Bulk Tshirts Vendor) Nana Ref. Cricketer",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-02-25",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "+91 9943989555 · Can show ready made garments in Tiruppur has invited",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Prassanna Tiruppur ( Bulk Tshirts Vendor) Nana Ref. Cricketer.vcf"
+      ],
+      "id": "prassanna-tiruppur-bulk-tshirts-vendor-nana-ref-cricketer",
+      "companiesReached": []
+    },
+    {
+      "id": "prateek",
+      "name": "Prateek",
+      "relationship": "Personal referral",
+      "status": "pending",
+      "companiesReached": [],
+      "lastTouch": "",
+      "nextAction": "Reach out",
+      "notes": "Yet to talk",
+      "tier": "secondary",
+      "source": "manual",
+      "sourceFiles": [],
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "classificationReason": "Existing manually curated dashboard reference."
+    },
+    {
+      "name": "Pratham (rohan Ref. )",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919535905387"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Pratham (rohan Ref. ).vcf"
+      ],
+      "id": "pratham-rohan-ref-905387",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9743368403"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Prem — Performance Marketing",
+      "relationship": "Performance-marketing specialist",
+      "tier": "secondary",
+      "lastTouch": "2026-05-10",
+      "notes": "Chat notes 2–3 years of performance-marketing experience.",
+      "id": "prem-performance-marketing-368403",
+      "companiesReached": []
+    },
+    {
+      "name": "Prem Rotract Club President Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Prem Rotract Club President Pu.vcf"
+      ],
+      "id": "prem-rotract-club-president-pu",
+      "companiesReached": []
+    },
+    {
+      "name": "PRINTAMAZE Mugs Vendor",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919609573220"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "PRINTAMAZE",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "PRINTAMAZE Mugs Vendor.vcf"
+      ],
+      "id": "printamaze-mugs-vendor-573220",
+      "companiesReached": []
+    },
+    {
+      "name": "Printo Praveen Indranagar Branch",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "8553339155"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-04",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Potential client",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Printo Praveen Indranagar Branch.vcf"
+      ],
+      "id": "printo-praveen-indranagar-branch-339155",
+      "companiesReached": []
+    },
+    {
+      "name": "Priyank Soni Multimedia Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918875313414"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Priyank Soni Multimedia Pu.vcf"
+      ],
+      "id": "priyank-soni-multimedia-pu-313414",
+      "companiesReached": []
+    },
+    {
+      "name": "Purush Photography Dsa",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917989373372"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Purush Photography Dsa.vcf"
+      ],
+      "id": "purush-photography-dsa-373372",
+      "companiesReached": []
+    },
+    {
+      "name": "Raj Sir Cards Printing Best Quality & Price",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919821992064"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Raj Mandavia",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Raj Sir Cards Printing Best Quality & Price.vcf"
+      ],
+      "id": "raj-sir-cards-printing-best-quality-price-992064",
+      "companiesReached": []
+    },
+    {
+      "name": "Rajkumar Wedding Cards Sultanpete",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918041476591"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Rajkumar Wedding Cards Sultanpete.vcf"
+      ],
+      "id": "rajkumar-wedding-cards-sultanpete-476591",
+      "companiesReached": []
+    },
+    {
+      "name": "Raju Profesional Courier Near Sarfraz Badges Ref. Location",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919902649225"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -5,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Raju Profesional Courier Near Sarfraz Badges Ref. Location.vcf"
+      ],
+      "id": "raju-profesional-courier-near-sarfraz-badges-ref-location-649225",
+      "companiesReached": []
+    },
+    {
+      "name": "Rakesh Sir - Construction , Real Estate",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919880670766"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Rakesh Sir - Construction , Real Estate.vcf"
+      ],
+      "id": "rakesh-sir-construction-real-estate-670766",
+      "companiesReached": []
+    },
+    {
+      "name": "Raman Ji Ani Art Banner Printing",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919341952442"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Best for big cheques",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Raman Ji Ani Art Banner Printing.vcf"
+      ],
+      "id": "raman-ji-ani-art-banner-printing-952442",
+      "companiesReached": []
+    },
+    {
+      "name": "Ramchandra Mini Truck Transport Sultanpete",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "9741673224"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Mega Digital Flex & Vinyl Printing\n090032 24800\n\n https://www.google.com/search?client=ms-android-nothing-terr1-rso3&sca_esv=08810a66cef76e77&cs=1&hl=en-GB&output=search&kgmid=%2Fg%2F11cmywdrqq&q=Mega%20Digital%20Flex%20%26%20Vinyl%20Printing&shndl=30&source=sh%2Fx%2Floc%2Fact%2Fm1%2F4&kgs=72f89d5cdd64d213 · Vendor Banners: \n6/sqft white background \n10/sqft blackout background",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -12,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ramchandra Mini Truck Transport Sultanpete.vcf"
+      ],
+      "id": "ramchandra-mini-truck-transport-sultanpete-673224",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [],
+      "emails": [
+        "ramesh@huppme.com"
+      ],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Ramesh — Huppme",
+      "relationship": "E-commerce / apparel business contact",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Chat note suggests approaching Huppme for its Hogwarts T-shirt page.",
+      "id": "ramesh-huppme",
+      "companiesReached": []
+    },
+    {
+      "name": "Ravin Sir Toram MD",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919894664599"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ravin Sir Toram MD.vcf"
+      ],
+      "id": "ravin-sir-toram-md-664599",
+      "companiesReached": []
+    },
+    {
+      "name": "Rectangular Name Badges Delhi",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919711338943"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "aartibhoj30",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Supplier · PLease send your details on ramesh@huppme.com · Can approach for t shirts for thier Hogwarts page · https://huppme.com/products/hogwarts-house-t-shirts-for-potter-heads",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -7,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Rectangular Name Badges Delhi.vcf"
+      ],
+      "id": "rectangular-name-badges-delhi-338943",
+      "companiesReached": []
+    },
+    {
+      "name": "Rishabh Agarwal Techno Sport Manufacturing Tirupur",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918870100808"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Rishabh Agarwal Techno Sport Manufacturing Tirupur.vcf"
+      ],
+      "id": "rishabh-agarwal-techno-sport-manufacturing-tirupur-100808",
+      "companiesReached": []
+    },
+    {
+      "name": "Rishith Pavani",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919663714688"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "6 contacts.vcf"
+      ],
+      "id": "rishith-pavani-714688",
+      "companiesReached": []
+    },
+    {
+      "name": "Rohan Fashion Club Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918317473150"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Rohan Fashion Club Pu.vcf"
+      ],
+      "id": "rohan-fashion-club-pu-473150",
+      "companiesReached": []
+    },
+    {
+      "name": "Roshan Varun Frnd",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919886425089"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Preparing for mba for CAT, completed eng. From BMS",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Roshan Varun Frnd.vcf"
+      ],
+      "id": "roshan-varun-frnd-425089",
+      "companiesReached": []
+    },
+    {
+      "name": "RP Rao MLC treads Uniforms/Shirts/Banglore Factory",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919945927367"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Uniform manufacturing by MLC treads",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Hari haran deputy coe \nAmir current status update",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "RP Rao MLC treads UniformsShirtsBanglore Factory.vcf"
+      ],
+      "id": "rp-rao-mlc-treads-uniforms-shirts-banglore-factory-927367",
+      "companiesReached": []
+    },
+    {
+      "name": "RUSHIKESH CSM Senior Ncc",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919449515698"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "RUSHIKESH CSM Senior Ncc.vcf"
+      ],
+      "id": "rushikesh-csm-senior-ncc-515698",
+      "companiesReached": []
+    },
+    {
+      "name": "Sachin Sree Krishna Graphics I'd Cards Photos",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919686783157"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Maggnes Enterprises",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Id cards !",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sachin Sree Krishna Graphics I'd Cards Photos.vcf"
+      ],
+      "id": "sachin-sree-krishna-graphics-i-d-cards-photos-783157",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [],
+      "emails": [
+        "principal@saividya.ac.in"
+      ],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Sai Vidya Institute Principal",
+      "relationship": "Academic leadership contact",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Principal’s email saved in the important-contacts chat.",
+      "id": "sai-vidya-institute-principal",
+      "companiesReached": []
+    },
+    {
+      "name": "Sanchita Build Club",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919264649248"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sanchita Build Club.vcf"
+      ],
+      "id": "sanchita-build-club-649248",
+      "companiesReached": []
+    },
+    {
+      "name": "Sarfraz Ref. Batches Printing",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918618493010"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Rajiv sir -badges",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -5,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sarfraz Ref. Batches Printing.vcf"
+      ],
+      "id": "sarfraz-ref-batches-printing-493010",
+      "companiesReached": []
+    },
+    {
+      "name": "Sathvik Anna Pavani WhatsApp Number",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919742575587"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "6 contacts.vcf"
+      ],
+      "id": "sathvik-anna-pavani-whatsapp-number-575587",
+      "companiesReached": []
+    },
+    {
+      "name": "Shailesh Performance Marketing",
+      "relationship": "Marketing professional",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "916204932231"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shailesh Performance Marketing.vcf"
+      ],
+      "id": "shailesh-performance-marketing-932231",
+      "companiesReached": []
+    },
+    {
+      "name": "Shalini Content Creator",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917026905901"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Content creator · https://www.instagram.com/funda_hudugi?igsh=aGg4czBzMGlycGUw · Content creator",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shalini Content Creator.vcf"
+      ],
+      "id": "shalini-content-creator-905901",
+      "companiesReached": []
+    },
+    {
+      "name": "Shankar Qikink Tiruppur (Parthi Sir Ref.)",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919786913135"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "https://search.app?link=https%3A%2F%2Fqikink.com%2F&utm_campaign=aga&utm_source=agsadl1%2Csh%2Fx%2Fgs%2Fm2%2F4",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shankar Qikink Tiruppur (Parthi Sir Ref.).vcf"
+      ],
+      "id": "shankar-qikink-tiruppur-parthi-sir-ref-913135",
+      "companiesReached": []
+    },
+    {
+      "name": "Shararth Media Team Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918943295474"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shararth Media Team Pu.vcf"
+      ],
+      "id": "shararth-media-team-pu-295474",
+      "companiesReached": []
+    },
+    {
+      "name": "Shashi Color Cards Cottonpete Bag Packaging Printing",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "9964344977"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shashi Color Cards Cottonpete Bag Packaging Printing.vcf"
+      ],
+      "id": "shashi-color-cards-cottonpete-bag-packaging-printing-344977",
+      "companiesReached": []
+    },
+    {
+      "name": "Shilpa Ma'am Math 4CAI 1",
+      "relationship": "Academic / faculty network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918904498923"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-02",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Mat - Numerical methods & \nOptimization techniques",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "3 contacts.vcf"
+      ],
+      "id": "shilpa-ma-am-math-4cai-1-498923",
+      "companiesReached": []
+    },
+    {
+      "name": "Shiny Sam Pavani",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918867280470"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "6 contacts.vcf"
+      ],
+      "id": "shiny-sam-pavani-280470",
+      "companiesReached": []
+    },
+    {
+      "name": "Shreshtha Akka Pavani",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919113035970"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "6 contacts.vcf"
+      ],
+      "id": "shreshtha-akka-pavani-035970",
+      "companiesReached": []
+    },
+    {
+      "name": "Shrid Marketing Guy",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917065897796"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Shrid Marketing Guy.vcf"
+      ],
+      "id": "shrid-marketing-guy-897796",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [],
+      "emails": [
+        "silverlineelectro2015@gmail.com"
+      ],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Silverline Electronics",
+      "relationship": "Electronics business contact",
+      "tier": "secondary",
+      "lastTouch": "2026-01-21",
+      "notes": "Business email saved directly in the chat.",
+      "id": "silverline-electronics",
+      "companiesReached": []
+    },
+    {
+      "name": "Sk DSA Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "916366022730"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Management related job",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sk DSA Pu.vcf"
+      ],
+      "id": "sk-dsa-pu-022730",
+      "companiesReached": []
+    },
+    {
+      "name": "Smrithi Akka",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917899833502"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Internship in ai ml!",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Smrithi Akka.vcf"
+      ],
+      "id": "smrithi-akka-833502",
+      "companiesReached": []
+    },
+    {
+      "name": "Sree Krishna Batchss And ID Card Printers",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919343736369"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Best price - badges , I'd cards",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sree Krishna Batchss And ID Card Printers.vcf"
+      ],
+      "id": "sree-krishna-batchss-and-id-card-printers-736369",
+      "companiesReached": []
+    },
+    {
+      "name": "Sri Hanuman Wedding Cards Wholesaler",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918660702720"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sri Hanuman Wedding Cards Wholesaler.vcf"
+      ],
+      "id": "sri-hanuman-wedding-cards-wholesaler-702720",
+      "companiesReached": []
+    },
+    {
+      "name": "Sri ram Mama (Chennai) Model N",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919502288777"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-02-23",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Model N",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sri ram Mama (Chennai) Model N.vcf"
+      ],
+      "id": "sri-ram-mama-chennai-model-n-288777",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9894782028"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Srinivas — Leather Jackets",
+      "relationship": "Apparel supplier",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Original-leather jackets supplier.",
+      "id": "srinivas-leather-jackets-782028",
+      "companiesReached": []
+    },
+    {
+      "name": "Ss Binding - Pinning , Printing Digital , Offset",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "9886311714"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Pinning best vendor",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ss Binding - Pinning , Printing Digital , Offset.vcf"
+      ],
+      "id": "ss-binding-pinning-printing-digital-offset-311714",
+      "companiesReached": []
+    },
+    {
+      "name": "Sukumar Omkar Coordinator",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "916362151059"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Sukumar Omkar Coordinator.vcf"
+      ],
+      "id": "sukumar-omkar-coordinator-151059",
+      "companiesReached": []
+    },
+    {
+      "name": "Suman Ojhal Ref. Marketing",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918927062251"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Suman Ojhal Ref. Marketing.vcf"
+      ],
+      "id": "suman-ojhal-ref-marketing-062251",
+      "companiesReached": []
+    },
+    {
+      "name": "Suresh Areca & All Table Ware Manufacturing (Cottonpete)",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919845088241"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -9,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Suresh Areca & All Table Ware Manufacturing (Cottonpete).vcf"
+      ],
+      "id": "suresh-areca-all-table-ware-manufacturing-cottonpete-088241",
+      "companiesReached": []
+    },
+    {
+      "name": "Suresh SS FASHION Tirupur",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919688423722"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "null;",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Suresh SS FASHION Tirupur.vcf"
+      ],
+      "id": "suresh-ss-fashion-tirupur-423722",
+      "companiesReached": []
+    },
+    {
+      "name": "Suriya Tiruppur T Shirts Vendor Prakash",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919095322633"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -6,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Suriya Tiruppur T Shirts Vendor Prakash.vcf"
+      ],
+      "id": "suriya-tiruppur-t-shirts-vendor-prakash-322633",
+      "companiesReached": []
+    },
+    {
+      "name": "Swathi Pavani",
+      "relationship": "Academic / faculty network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917019320701"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Reaching 100k followers on ig , content creator , business ideas research, radio jockey",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Swathi Pavani.vcf"
+      ],
+      "id": "swathi-pavani-320701",
+      "companiesReached": []
+    },
+    {
+      "name": "Syed Basim Bes 2 CAI 1",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919880711004"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Bahrain from the gulf",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Syed Basim Bes 2 CAI 1.vcf"
+      ],
+      "id": "syed-basim-bes-2-cai-1-711004",
+      "companiesReached": []
+    },
+    {
+      "name": "Syed Yunus Plentra PLA",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919148717390"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Syed Yunus Plentra PLA.vcf"
+      ],
+      "id": "syed-yunus-plentra-pla-717390",
+      "companiesReached": []
+    },
+    {
+      "name": "Tathwa Printers | Brochure, Vinyl, Sticker, Pamphlet, Flyer, ID Card, Flex , Banner, No Parking Board, Bill Book Printers",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "916364036606"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "Tathwa Printers | Brochure, Vinyl, Sticker, Pamphlet, Flyer, ID Card, Flex , Banner, No Parking Board, Bill Book Printers",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Yelhanka new town",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -9,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Tathwa Printers  Brochure, Vinyl, Sticker, Pamphlet, Flyer, ID Card, Flex , Banner, No Parking Board, Bill Book Printers.vcf"
+      ],
+      "id": "tathwa-printers-brochure-vinyl-sticker-pamphlet-flyer-id-card-flex-ban-036606",
+      "companiesReached": []
+    },
+    {
+      "name": "TBH Santhosh Revanth Knits",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919894938576"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "TBH Santhosh Revanth Knits.vcf"
+      ],
+      "id": "tbh-santhosh-revanth-knits-938576",
+      "companiesReached": []
+    },
+    {
+      "name": "Tharun Loco Bear Corporate Planner",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918147142020"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-12-25",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Tharun Loco Bear Corporate Planner.vcf"
+      ],
+      "id": "tharun-loco-bear-corporate-planner-142020",
+      "companiesReached": []
+    },
+    {
+      "name": "Tiruppur Waterbottle Printing Vendor",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919438387938"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "ARIMA ENTERPRISES",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -9,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Tiruppur Waterbottle Printing Vendor.vcf"
+      ],
+      "id": "tiruppur-waterbottle-printing-vendor-387938",
+      "companiesReached": []
+    },
+    {
+      "name": "Toram Kadhar Sir Tirppur",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919500919463"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Toram Kadhar Sir Tirppur.vcf"
+      ],
+      "id": "toram-kadhar-sir-tirppur-919463",
+      "companiesReached": []
+    },
+    {
+      "name": "Toram Sakthivel Fabric",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919003437039",
+        "919994353637"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Toram Sakthivel Fabric.vcf"
+      ],
+      "id": "toram-sakthivel-fabric-437039",
+      "companiesReached": []
+    },
+    {
+      "name": "tychicus david Eng Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917708913311"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "7 contacts.vcf"
+      ],
+      "id": "tychicus-david-eng-pu-913311",
+      "companiesReached": []
+    },
+    {
+      "name": "Ulla Sir Ece1001",
+      "relationship": "Academic / faculty network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917406994135"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Use as profesor for research papers",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ulla Sir Ece1001.vcf"
+      ],
+      "id": "ulla-sir-ece1001-994135",
+      "companiesReached": []
+    },
+    {
+      "name": "Ullas Ck Dsa Editor Pu",
+      "relationship": "University / peer network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919353230673"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Speaker /anchor · Video recorder · Editor",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ullas Ck Dsa Editor Pu.vcf"
+      ],
+      "id": "ullas-ck-dsa-editor-pu-230673",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9036080468"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Usha Digital Printing",
+      "relationship": "Printing vendor",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Digital printing contact in Sultanpete.",
+      "id": "usha-digital-printing-080468",
+      "companiesReached": []
+    },
+    {
+      "name": "V3resh Koli Madura",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919164206531"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "V3resh Koli Madura.vcf"
+      ],
+      "id": "v3resh-koli-madura-206531",
+      "companiesReached": []
+    },
+    {
+      "name": "Vaansh Nmit Friend S Hackathon",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Jersey with Stitching and Readymade's contact details are https://card.link/items/sv4SoEo/?exchange=false",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vaansh Nmit Friend S  Hackathon.vcf"
+      ],
+      "id": "vaansh-nmit-friend-s-hackathon",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "9148926895"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "VC Eco Products",
+      "relationship": "Areca and paper tableware manufacturer",
+      "tier": "secondary",
+      "lastTouch": "2025-11-06",
+      "notes": "Areca and paper plates/cups manufacturer.",
+      "id": "vc-eco-products-926895",
+      "companiesReached": []
+    },
+    {
+      "name": "Veer Singh Weeding Cards Sultanpete",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919901332470"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Veer Singh Weeding Cards Sultanpete.vcf"
+      ],
+      "id": "veer-singh-weeding-cards-sultanpete-332470",
+      "companiesReached": []
+    },
+    {
+      "name": "Vijay Sai Mama",
+      "relationship": "Warm personal / referred contact",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919486661900"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 1,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vijay Sai Mama.vcf"
+      ],
+      "id": "vijay-sai-mama-661900",
+      "companiesReached": []
+    },
+    {
+      "name": "Vineeth Events Industry",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917022878475"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vineeth Events Industry.vcf"
+      ],
+      "id": "vineeth-events-industry-878475",
+      "companiesReached": []
+    },
+    {
+      "name": "Vinoth Kumar QC- The Bear House",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918508424409"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vinoth Kumar QC- The Bear House.vcf"
+      ],
+      "id": "vinoth-kumar-qc-the-bear-house-424409",
+      "companiesReached": []
+    },
+    {
+      "name": "Virtue Impex Company Scissors",
+      "relationship": "Vendor / business network",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919833833086"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-06-25",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Import items dealer",
+      "classificationReason": "Primarily a vendor, supplier, or operational business contact.",
+      "classificationScore": -3,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Virtue Impex Company Scissors.vcf"
+      ],
+      "id": "virtue-impex-company-scissors-833086",
+      "companiesReached": []
+    },
+    {
+      "name": "Vishnu Nanjal - Full Andhra Real Estate, Schools In Ap",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918121212695"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Best network in AP can connect to any builder , real estate , schools , can help build agency and clients business in any field",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vishnu Nanjal - Full Andhra Real Estate, Schools In Ap.vcf"
+      ],
+      "id": "vishnu-nanjal-full-andhra-real-estate-schools-in-ap-212695",
+      "companiesReached": []
+    },
+    {
+      "name": "Vishwanath Yamanappa P U",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919844891153"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Examinations head SOCE",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 2,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vishwanath Yamanappa P U.vcf"
+      ],
+      "id": "vishwanath-yamanappa-p-u-891153",
+      "companiesReached": []
+    },
+    {
+      "status": "pending",
+      "phones": [
+        "7974437308"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "classificationReason": "Chat-only contact retained for later review.",
+      "classificationScore": 0,
+      "source": "whatsapp-chat",
+      "sourceFiles": [
+        "WhatsApp Chat with IMPORTANT CONTACTS.txt"
+      ],
+      "name": "Vivek — SEO / GEO / AEO",
+      "relationship": "Search-marketing specialist",
+      "tier": "secondary",
+      "lastTouch": "2026-05-10",
+      "notes": "SEO, GEO, and AEO practitioner.",
+      "id": "vivek-seo-geo-aeo-437308",
+      "companiesReached": []
+    },
+    {
+      "name": "Vybhav.s Cult Yashmax",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "919980065655"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2026-07-23",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Reach out to his office asap asked for meeting for meta ads",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Vybhav.s Cult Yashmax.vcf"
+      ],
+      "id": "vybhav-s-cult-yashmax-065655",
+      "companiesReached": []
+    },
+    {
+      "name": "Ware House Delhi Electrical Items",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "918360119583",
+        "918360101455"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "Electronics ware house · Wholesaler",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Ware House Delhi Electrical Items.vcf"
+      ],
+      "id": "ware-house-delhi-electrical-items-119583",
+      "companiesReached": []
+    },
+    {
+      "name": "Zeeshan Sir Pla",
+      "relationship": "Important-contact archive",
+      "tier": "secondary",
+      "status": "pending",
+      "phones": [
+        "917338208303"
+      ],
+      "emails": [],
+      "urls": [],
+      "organization": "",
+      "title": "",
+      "lastTouch": "2025-11-06",
+      "nextAction": "Review and promote to Primary if job-relevant",
+      "notes": "",
+      "classificationReason": "Archived important contact; keep in the review pool.",
+      "classificationScore": 0,
+      "source": "whatsapp-vcard",
+      "sourceFiles": [
+        "Zeeshan Sir Pla.vcf"
+      ],
+      "id": "zeeshan-sir-pla-208303",
+      "companiesReached": []
+    }
+  ],
+  "outcomes": [],
+  "whatsapp": {
+    "status": "imported",
+    "importPath": "imports/whatsapp-chat/",
+    "sourceArchive": "../Reference Basis/WhatsApp Chat with IMPORTANT CONTACTS.zip",
+    "sourceFiles": {
+      "archiveEntries": 204,
+      "vcfFiles": 192,
+      "embeddedVcards": 206,
+      "chatLog": "WhatsApp Chat with IMPORTANT CONTACTS.txt",
+      "chatMessages": 693,
+      "images": 8,
+      "documents": 1,
+      "nestedArchives": 1,
+      "nestedArchiveNote": "Historical export through 2026-06-26; outer archive is the current superset."
+    },
+    "counts": {
+      "importedUnique": 225,
+      "totalReferences": 232,
+      "primary": 29,
+      "secondary": 203
+    },
+    "message": "206 vCards plus chat-only contacts analyzed; 232 deduplicated references available."
+  }
+}

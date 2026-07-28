@@ -1,0 +1,34 @@
+{
+  "profileHeadline": "Talent Acquisition at McKinsey & Company",
+  "profileLocation": "Noida, Uttar Pradesh, India",
+  "profileFacts": [
+    "The authenticated LinkedIn profile confirms he currently works in Talent Acquisition at McKinsey & Company.",
+    "He is based in Noida and is a current India recruiting contact.",
+    "McKinsey India's official careers page confirms student career paths and offices including Bengaluru."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T12:55:00.000Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_MCKINSEY_INDIA_TA_CONTACT_CONFIRMED",
+    "note": "Current India recruiter; message asks for the correct student route without assuming a specific requisition."
+  },
+  "roleVerification": {
+    "title": "McKinsey India student and undergraduate career paths",
+    "result": "CURRENT_STUDENT_PIPELINE_NO_SPECIFIC_INDIA_REQ_CONFIRMED",
+    "url": "https://www.mckinsey.com/in/careers-in-india",
+    "note": "McKinsey India's official page confirms student career paths and Bengaluru, Chennai, Gurugram, Kolkata, and Mumbai offices. The source's specific Bengaluru Digital Business Analyst claim was not confirmed and is omitted.",
+    "verifiedAt": "2026-07-26T12:55:00.000Z"
+  },
+  "liveRole": "McKinsey India student consulting, tech, or internal-role pipeline — correct route requested",
+  "connectionNote": "Hi Subrat — your McKinsey India recruiting work stood out. I’m a 2026 AI/ML grad and founder exploring student consulting and tech paths. Open to connecting?",
+  "connectionNoteEdited": true,
+  "initialDm": "Hi Subrat — your McKinsey India recruiting work stood out. I’m a 2026 AI/ML grad and founder; a ₹40K experiment cut CPL 54% and built a ₹2.75Cr pipeline. McKinsey India’s careers page confirms student paths and a Bengaluru office, but I found no specific India req to cite. Which student route best fits an engineering founder?",
+  "initialDmEdited": true,
+  "followUpDm": "Quick follow-up, Subrat: I can share a one-page case combining research, structured problem-solving and the ₹40K-to-₹2.75Cr experiment. If no student role is open now, which McKinsey India application path or deadline should I follow?",
+  "followUpDmEdited": true,
+  "priorityScore": 87,
+  "priorityReason": "current McKinsey India TA contact; verified student pipeline and Bengaluru office; strong consulting-style operator evidence"
+}

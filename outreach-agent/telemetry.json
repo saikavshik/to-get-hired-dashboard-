@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-07-28T11:38:42.796Z",
+  "source": "Lead_Gen_Outreach_July2026.md",
+  "monitoredDirectory": "Linked In -Outreach -DM & IDs",
+  "totals": {
+    "queued": 0,
+    "draftReady": 31,
+    "draftCreated": 1,
+    "actionable": 31,
+    "sent": 0,
+    "followUpEligible": 0,
+    "followUpSent": 0,
+    "replied": 0,
+    "interviews": 0,
+    "errors": 0,
+    "staleContacts": 2
+  },
+  "email": {
+    "total": 1,
+    "queued": 0,
+    "draftReady": 0,
+    "draftCreated": 1,
+    "sent": 0,
+    "replied": 0,
+    "errors": 0
+  },
+  "linkedin": {
+    "total": 38,
+    "queued": 0,
+    "draftReady": 31,
+    "sent": 0,
+    "followUpEligible": 0,
+    "followUpSent": 0,
+    "replied": 0,
+    "errors": 0,
+    "staleContacts": 2
+  },
+  "rules": {
+    "followUp": "sentAt exists + no reply + no error + 24 hours elapsed + no prior follow-up",
+    "externalSend": "Requires action-time user confirmation in LinkedIn or email.",
+    "connectionNoteMaxCharacters": 200,
+    "initialDmTargetCharacters": 400
+  }
+}

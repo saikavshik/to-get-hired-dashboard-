@@ -1,0 +1,28 @@
+{
+  "profileHeadline": "Co-Founder at Future4 Global LLP | Ex-Nissan, EY, Hiyamee",
+  "profileLocation": "Kochi, Kerala, India",
+  "profileFacts": [
+    "Current LinkedIn headline identifies him as Co-Founder at Future4 Global LLP.",
+    "EY is explicitly listed as a former employer.",
+    "The source’s current EY Talent Acquisition Consultant classification is stale."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:44:43.158Z"
+  },
+  "contactVerification": {
+    "result": "STALE_EMPLOYER",
+    "note": "Suppressed from EY recruiter outreach because the current profile identifies a different employer and marks EY as former."
+  },
+  "roleVerification": {
+    "title": "EY GDS India entry-level AI and Data route",
+    "result": "CONTACT_NOT_CURRENT_FOR_EMPLOYER",
+    "url": "https://www.ey.com/en_in/careers/student-entry-level-programs",
+    "note": "No role is cited in outreach because the contact is no longer presented as an EY recruiter.",
+    "verifiedAt": "2026-07-26T11:44:43.158Z"
+  },
+  "liveRole": "Suppressed — source employer is stale",
+  "priorityScore": 0,
+  "priorityReason": "stale EY employer classification"
+}

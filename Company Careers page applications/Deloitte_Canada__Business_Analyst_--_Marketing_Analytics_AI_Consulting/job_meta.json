@@ -1,0 +1,53 @@
+{
+  "id": 19,
+  "company": "Deloitte Canada",
+  "role": "Business Analyst -- Marketing Analytics / AI Consulting",
+  "url": "https://jobs2.deloitte.com/ca/en/search-results?keywords=marketing+analytics+AI",
+  "resolved_posting_url": "https://jobs2.deloitte.com/ca/en/search-results?keywords=marketing+analytics+AI",
+  "resolved_title": "Business Analyst -- Marketing Analytics / AI Consulting",
+  "match_score": 0.0,
+  "platform": "generic",
+  "scrape_status": "fallback_metadata",
+  "scraped_at": "2026-06-14T06:06:32Z",
+  "location": "Toronto, Canada",
+  "salary": "CAD 65,000-85,000/yr (~39-51 LPA)",
+  "job_type": "AI + MarTech",
+  "screening_questions": [
+    {
+      "question": "Years of relevant experience",
+      "answer": "0-2 years (founder + consulting since 2023)"
+    },
+    {
+      "question": "Highest education",
+      "answer": "B.Tech Computer Science Engineering (AI/ML), Presidency University, 2026"
+    },
+    {
+      "question": "Work authorization",
+      "answer": "Indian citizen. Open to remote from India. Seeking visa sponsorship for international roles."
+    },
+    {
+      "question": "Willing to relocate",
+      "answer": "Yes for the right role; prefer remote where offered."
+    },
+    {
+      "question": "Expected compensation",
+      "answer": "Top of stated band (CAD 65,000-85,000/yr (~39-51 LPA)) given Rs. 2.75 Cr+ pipeline on Rs. 40K test spend track record and Rs. 2.75 Cr+ pipeline delivered."
+    },
+    {
+      "question": "Notice period / availability",
+      "answer": "Available immediately upon graduation (2026)."
+    },
+    {
+      "question": "Why this role",
+      "answer": "Deloitte Canada's AI and Digital Marketing consulting practice is one of the largest in North America. AI/ML + go-to-market strategy is their core demand. CV-aligned | 0-2 yrs | B.Tech | official career page."
+    },
+    {
+      "question": "Platform notes",
+      "answer": "ATS platform detected: generic. Prepare knockout answers before applying."
+    }
+  ],
+  "profile_version": "ai-gtm-product-growth-operator-v4",
+  "last_updated": "2026-06-20T16:26:46.593127+00:00",
+  "job_id": 19,
+  "source": "career_page"
+}

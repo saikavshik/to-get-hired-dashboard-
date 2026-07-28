@@ -1,0 +1,28 @@
+{
+  "profileHeadline": "PwC | GenAI | HR Transformation | Digital Enablement | Automation | Change Management",
+  "profileLocation": "Gurugram, Haryana, India",
+  "profileFacts": [
+    "Current LinkedIn profile confirms PwC India.",
+    "Headline centers on GenAI, HR transformation, digital enablement, automation, and change management.",
+    "The visible profile does not identify him as a recruiter or talent-acquisition owner."
+  ],
+  "profileVerification": {
+    "result": "CURRENT_PROFILE_CONFIRMED",
+    "source": "Authenticated LinkedIn profile",
+    "verifiedAt": "2026-07-26T11:44:43.158Z"
+  },
+  "contactVerification": {
+    "result": "CURRENT_NON_RECRUITER",
+    "note": "Retained as a possible advisory/network contact, but suppressed from the recruiter outreach queue."
+  },
+  "roleVerification": {
+    "title": "Associate - Technology Consulting, Bengaluru, 266325WD",
+    "result": "STALE_SPECIFIC_REQ",
+    "url": "https://www.pwc.in/careers/job-search.html",
+    "note": "The specific requisition could not be confirmed on PwC India’s current official careers portal. PwC currently publishes separate student/campus and experienced-career routes.",
+    "verifiedAt": "2026-07-26T11:44:43.158Z"
+  },
+  "liveRole": "PwC India student and campus roles — use official careers portal",
+  "priorityScore": 35,
+  "priorityReason": "current PwC practitioner but not verified as a recruiter; advisory contact only"
+}

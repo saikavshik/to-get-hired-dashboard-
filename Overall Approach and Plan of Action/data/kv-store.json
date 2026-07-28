@@ -1,0 +1,18 @@
+{
+  "references": {
+    "overrides": {},
+    "new": []
+  },
+  "activity:events": [
+    {
+      "at": "2026-07-26T12:01:35.088Z",
+      "agent": "cursor",
+      "channel": "references",
+      "vertical": "references",
+      "status": "completed",
+      "message": "Mobile Ops hub implementation complete"
+    }
+  ],
+  "references:overrides": {},
+  "references:new": []
+}
